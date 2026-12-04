@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-03T22:06:03.024420+00:00",
+  "generated_at": "2026-12-04T10:40:55.960544+00:00",
   "last_run": {
     "tw": "2026-12-03T13:20:45.711979+00:00",
     "tw_eod": "2026-12-03T13:20:45.711979+00:00",
     "tw_intraday": "2026-10-21T04:19:39.406345+00:00",
-    "us": "2026-12-03T22:06:03.024420+00:00",
-    "us_eod": "2026-12-03T22:06:03.024420+00:00",
+    "us": "2026-12-04T10:40:55.960544+00:00",
+    "us_eod": "2026-12-04T10:40:55.960544+00:00",
     "us_intraday": "2026-08-31T02:38:16.095797+00:00"
   },
   "market_regime": {
-    "generated_at": "2026-12-03T22:07:34.183986+00:00",
+    "generated_at": "2026-12-04T10:42:06.977293+00:00",
     "markets": {
       "tw": {
         "indexes": [
           {
-            "above_all_mas": true,
-            "as_of": "2026-12-02",
-            "close": 41252.01171875,
+            "above_all_mas": false,
+            "as_of": "2026-12-04",
+            "close": 40963.4609375,
             "indicators": {
               "big_bull_low": null,
-              "close": 41252.01171875,
-              "d": 60.82638701979664,
-              "d_prev": 53.98247245085602,
+              "close": 40963.4609375,
+              "d": 70.63354456026971,
+              "d_prev": 67.27758638804859,
               "high_20d": 44257.1484375,
-              "high_5d": 41540.0390625,
-              "k": 74.5142161576779,
-              "k_prev": 71.49929828492697,
-              "ma10": 39196.133984375,
-              "ma20": 40498.1279296875,
-              "ma240": 39819.87693684896,
-              "ma5": 40474.29765625,
-              "macd": -1197.7290672280433,
-              "macd_hist": 423.88920149474643,
-              "macd_prev": -1385.8980465524437,
-              "macd_signal": -1621.6182687227897,
-              "macd_signal_prev": -1727.5905690964762,
-              "obv": 239211100.0,
-              "obv_ma20": 232346870.0,
-              "obv_ma5": 237454260.0,
-              "pct_of_high_20d": 0.9320982750844452,
-              "prev2_low": 39904.0703125,
-              "prev_3d_low": 38890.53125,
-              "prev_5d_low": 36681.8984375,
-              "prev_close": 41540.0390625,
+              "high_5d": 42043.08984375,
+              "k": 77.34546090471196,
+              "k_prev": 80.1799851245525,
+              "ma10": 40050.77109375,
+              "ma20": 40584.6375,
+              "ma240": 39933.33505859375,
+              "ma5": 41383.63046875,
+              "macd": -872.9371485141819,
+              "macd_hist": 495.2536447445359,
+              "macd_prev": -973.5479473330997,
+              "macd_signal": -1368.1907932587178,
+              "macd_signal_prev": -1492.004204444852,
+              "obv": 240195900.0,
+              "obv_ma20": 231009440.0,
+              "obv_ma5": 238853660.0,
+              "pct_of_high_20d": 0.9255784067369061,
+              "prev2_low": 40884.1484375,
+              "prev_3d_low": 40884.1484375,
+              "prev_5d_low": 38890.53125,
+              "prev_close": 42043.08984375,
               "prev_high_20d": 44257.1484375,
-              "prev_ma10": 39090.423828125,
-              "prev_ma20": 40582.9728515625,
-              "prev_ma240": 39763.79788411458,
-              "prev_ma5": 39862.98125,
+              "prev_ma10": 39557.75390625,
+              "prev_ma20": 40521.546484375,
+              "prev_ma240": 39879.241015625,
+              "prev_ma5": 41052.55390625,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": -0.03950969725021214,
+              "return_20d": 0.03178257353187153,
               "same_time_vol_ratio": null,
-              "today_return": -0.00693372828361194,
-              "vol_ratio": 1.0456356832868468,
-              "volume": 4774200.0,
+              "today_return": -0.025679104705728317,
+              "vol_ratio": 0.0,
+              "volume": 0.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 39196.133984375,
-            "ma20": 40498.1279296875,
-            "ma240": 39819.87693684896,
-            "ma5": 40474.29765625,
+            "ma10": 40050.77109375,
+            "ma20": 40584.6375,
+            "ma240": 39933.33505859375,
+            "ma5": 41383.63046875,
             "name": "\u52a0\u6b0a\u6307\u6578",
             "status": "ok",
             "symbol": "^TWII",
-            "today_return": -0.00693372828361194
+            "today_return": -0.025679104705728317
           },
           {
             "error": "no OHLCV data for ^TWOII",
@@ -76,21 +76,21 @@
           }
         ],
         "strategy": {
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-04",
           "benchmark": "0050.TW",
           "benchmark_name": "\u5143\u5927\u53f0\u706350",
-          "close": 97.30000305175781,
-          "drawdown_120d": -0.16480684075744367,
+          "close": 96.4000015258789,
+          "drawdown_120d": -0.17253217574352875,
           "label": "\u7a7a\u982d / \u6025\u8dcc",
-          "ma10": 92.5,
-          "ma20": 95.14999923706054,
-          "ma240": 92.21541655858358,
-          "ma5": 95.47000122070312,
-          "ma60": 104.71500002543131,
+          "ma10": 94.59500045776367,
+          "ma20": 95.44749908447265,
+          "ma240": 92.50354154904683,
+          "ma5": 97.54000091552734,
+          "ma60": 104.34499994913737,
           "market": "tw",
-          "prev_ma5": 94.07000122070312,
+          "prev_ma5": 96.74000091552735,
           "reason": "0050.TW \u8ddd 120 \u65e5\u9ad8\u9ede\u56de\u64a4\u9054 12% \u4ee5\u4e0a\uff0c\u4fdd\u7559\u73fe\u91d1\u3001\u964d\u4f4e\u8ffd\u50f9\u3002",
-          "return_60d": -0.08380408806246853,
+          "return_60d": -0.12283894278946905,
           "strategy": "bear_crash",
           "thresholds": {
             "bear_downtrend_close_below_ma240": true,
@@ -124,9 +124,9 @@
               "macd_prev": -80.10392434609912,
               "macd_signal": -93.26512535673737,
               "macd_signal_prev": -99.50434153744027,
-              "obv": 172493039000.0,
-              "obv_ma20": 179940316950.0,
-              "obv_ma5": 169484605800.0,
+              "obv": 174889820000.0,
+              "obv_ma20": 180060156000.0,
+              "obv_ma5": 169963962000.0,
               "pct_of_high_20d": 0.9719924842144793,
               "prev2_low": 7350.22998046875,
               "prev_3d_low": 7304.93994140625,
@@ -142,8 +142,8 @@
               "return_20d": -0.036760840360277824,
               "same_time_vol_ratio": null,
               "today_return": 0.0006377582996981435,
-              "vol_ratio": 0.5814147435179532,
-              "volume": 3076759000.0,
+              "vol_ratio": 1.0114293359114568,
+              "volume": 5473540000.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
@@ -164,11 +164,11 @@
             "indicators": {
               "big_bull_low": 15270.2802734375,
               "close": 24773.01953125,
-              "d": 66.93563893090989,
+              "d": 66.93562120539478,
               "d_prev": 59.09007115168616,
               "high_20d": 25466.189453125,
               "high_5d": 24800.05078125,
-              "k": 82.62677448935736,
+              "k": 82.62672131281201,
               "k_prev": 75.90423291418078,
               "ma10": 24077.662109375,
               "ma20": 24461.33154296875,
@@ -179,9 +179,9 @@
               "macd_prev": -415.0184193068417,
               "macd_signal": -499.8228238963483,
               "macd_signal_prev": -536.5278398958905,
-              "obv": 398628465000.0,
-              "obv_ma20": 400294803250.0,
-              "obv_ma5": 389508873000.0,
+              "obv": 400006310000.0,
+              "obv_ma20": 400363695500.0,
+              "obv_ma5": 389784442000.0,
               "pct_of_high_20d": 0.9727807757359654,
               "prev2_low": 24491.310546875,
               "prev_3d_low": 24238.25,
@@ -197,8 +197,8 @@
               "return_20d": -0.03743670929544174,
               "same_time_vol_ratio": null,
               "today_return": 0.0034027191216865482,
-              "vol_ratio": 0.9987434875873367,
-              "volume": 9905665000.0,
+              "vol_ratio": 1.129817559683347,
+              "volume": 11283510000.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
@@ -215,29 +215,29 @@
           {
             "above_all_mas": false,
             "as_of": "2026-12-03",
-            "close": 10002.2939453125,
+            "close": 10002.2900390625,
             "indicators": {
               "big_bull_low": null,
-              "close": 10002.2939453125,
-              "d": 59.41682839670598,
+              "close": 10002.2900390625,
+              "d": 59.416811567666485,
               "d_prev": 51.43909455018728,
               "high_20d": 10564.1103515625,
-              "high_5d": 10002.2939453125,
-              "k": 75.37229608974339,
+              "high_5d": 10002.2900390625,
+              "k": 75.3722456026249,
               "k_prev": 65.37866118372955,
-              "ma10": 9316.1423828125,
-              "ma20": 9585.9251953125,
-              "ma240": 10436.144439697266,
-              "ma5": 9627.5408203125,
-              "macd": -354.7872448674061,
-              "macd_hist": 132.78731204701728,
+              "ma10": 9316.1419921875,
+              "ma20": 9585.925,
+              "ma240": 10436.144423421223,
+              "ma5": 9627.5400390625,
+              "macd": -354.78755647709113,
+              "macd_hist": 132.78706275926925,
               "macd_prev": -425.6094679528396,
-              "macd_signal": -487.5745569144234,
+              "macd_signal": -487.5746192363604,
               "macd_signal_prev": -520.7713849261777,
               "obv": 0.0,
               "obv_ma20": 0.0,
               "obv_ma5": 0.0,
-              "pct_of_high_20d": 0.9468183890972983,
+              "pct_of_high_20d": 0.9468180193311874,
               "prev2_low": 9545.1201171875,
               "prev_3d_low": 9321.9404296875,
               "prev_5d_low": 8129.240234375,
@@ -249,23 +249,23 @@
               "prev_ma5": 9382.0541015625,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": -0.025938797717339424,
+              "return_20d": -0.025939178122733608,
               "same_time_vol_ratio": null,
-              "today_return": 0.03900508458087626,
+              "today_return": 0.03900467881259617,
               "vol_ratio": null,
               "volume": 0.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 9316.1423828125,
-            "ma20": 9585.9251953125,
-            "ma240": 10436.144439697266,
-            "ma5": 9627.5408203125,
+            "ma10": 9316.1419921875,
+            "ma20": 9585.925,
+            "ma240": 10436.144423421223,
+            "ma5": 9627.5400390625,
             "name": "\u8cbb\u534a",
             "status": "ok",
             "symbol": "^SOX",
-            "today_return": 0.03900508458087626
+            "today_return": 0.03900467881259617
           }
         ],
         "strategy": {
@@ -63668,9 +63668,9 @@
         "macd_prev": -8.866793574878571,
         "macd_signal": -10.146128130164003,
         "macd_signal_prev": -10.640996876368257,
-        "obv": -58399863.0,
-        "obv_ma20": -47114308.15,
-        "obv_ma5": -66244252.6,
+        "obv": -58342300.0,
+        "obv_ma20": -47111430.0,
+        "obv_ma5": -66232740.0,
         "pct_of_high_20d": 0.7828499653494921,
         "prev2_low": 41.13999938964844,
         "prev_3d_low": 40.810001373291016,
@@ -63686,8 +63686,8 @@
         "return_20d": -0.2621899914882114,
         "same_time_vol_ratio": null,
         "today_return": 0.01697673354037965,
-        "vol_ratio": 0.5648361037689167,
-        "volume": 8190037.0,
+        "vol_ratio": 0.5686931249127319,
+        "volume": 8247600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -63717,13 +63717,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.56 return=1.70%",
+          "detail": "vol_ratio=0.57 return=1.70%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-66244253 OBV_MA20=-47114308",
+          "detail": "OBV_MA5=-66232740 OBV_MA20=-47111430",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -63797,7 +63797,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.56 return=1.70%",
+          "detail": "vol_ratio=0.57 return=1.70%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -63916,7 +63916,7 @@
           }
         ],
         "pb": 44.969532,
-        "pe": 38.624725,
+        "pe": 39.059685,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -63959,9 +63959,9 @@
         "macd_prev": 2.649157972976468,
         "macd_signal": 2.8393239366244187,
         "macd_signal_prev": 3.0365075174824194,
-        "obv": 1399060729.0,
-        "obv_ma20": 1496575446.45,
-        "obv_ma5": 1471824905.8,
+        "obv": 1398613900.0,
+        "obv_ma20": 1496553105.0,
+        "obv_ma5": 1471735540.0,
         "pct_of_high_20d": 0.9673955425815706,
         "prev2_low": 348.45001220703125,
         "prev_3d_low": 348.45001220703125,
@@ -63977,8 +63977,8 @@
         "return_20d": -0.007610665182073428,
         "same_time_vol_ratio": null,
         "today_return": -0.011682592850565165,
-        "vol_ratio": 0.7428746891570653,
-        "volume": 33063171.0,
+        "vol_ratio": 0.7525364419308994,
+        "volume": 33510000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -64008,13 +64008,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.74 return=-1.17%",
+          "detail": "vol_ratio=0.75 return=-1.17%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1471824906 OBV_MA20=1496575446",
+          "detail": "OBV_MA5=1471735540 OBV_MA20=1496553105",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -64081,7 +64081,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.74 return=-1.17%",
+          "detail": "vol_ratio=0.75 return=-1.17%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -64199,7 +64199,7 @@
           }
         ],
         "pb": 11.523086,
-        "pe": 34.18011,
+        "pe": 34.56926,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -64242,9 +64242,9 @@
         "macd_prev": 1.9197947545556815,
         "macd_signal": 1.8256456716874225,
         "macd_signal_prev": 1.7735820365191124,
-        "obv": 126675320.0,
-        "obv_ma20": 144497591.0,
-        "obv_ma5": 132541364.0,
+        "obv": 126675300.0,
+        "obv_ma20": 144497590.0,
+        "obv_ma5": 132541360.0,
         "pct_of_high_20d": 0.9573808350596932,
         "prev2_low": 178.01800537109375,
         "prev_3d_low": 175.52099609375,
@@ -64260,8 +64260,8 @@
         "return_20d": 0.032942097405703086,
         "same_time_vol_ratio": null,
         "today_return": -0.011610322067062473,
-        "vol_ratio": 0.5446524782910599,
-        "volume": 3033180.0,
+        "vol_ratio": 0.5446559717867776,
+        "volume": 3033200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -64297,7 +64297,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=132541364 OBV_MA20=144497591",
+          "detail": "OBV_MA5=132541360 OBV_MA20=144497590",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -64469,7 +64469,7 @@
           }
         ],
         "pb": 7.2393394,
-        "pe": 12.161363,
+        "pe": 12.4391775,
         "revenues": [
           {
             "period": "2026-08-31",
@@ -64497,11 +64497,11 @@
       "indicators": {
         "big_bull_low": 256.70001220703125,
         "close": 217.80999755859375,
-        "d": 31.529569955228027,
+        "d": 31.527657572498633,
         "d_prev": 33.075239952288406,
         "high_20d": 246.44000244140625,
         "high_5d": 234.7899932861328,
-        "k": 28.43822996110728,
+        "k": 28.432492812919087,
         "k_prev": 33.271106722414885,
         "ma10": 225.32599792480468,
         "ma20": 231.99949951171874,
@@ -64512,9 +64512,9 @@
         "macd_prev": -5.561210537979747,
         "macd_signal": -5.19827494325017,
         "macd_signal_prev": -4.980892907757004,
-        "obv": -151070268.0,
-        "obv_ma20": -139636958.4,
-        "obv_ma5": -143427033.6,
+        "obv": -151073300.0,
+        "obv_ma20": -139637110.0,
+        "obv_ma5": -143427640.0,
         "pct_of_high_20d": 0.8838256589872434,
         "prev2_low": 221.39999389648438,
         "prev_3d_low": 220.30999755859375,
@@ -64530,8 +64530,8 @@
         "return_20d": -0.12343045193294067,
         "same_time_vol_ratio": null,
         "today_return": -0.022440644741199778,
-        "vol_ratio": 1.040960855397174,
-        "volume": 4020668.0,
+        "vol_ratio": 1.0417049611532099,
+        "volume": 4023700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -64567,7 +64567,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-143427034 OBV_MA20=-139636958",
+          "detail": "OBV_MA5=-143427640 OBV_MA20=-139637110",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -64760,7 +64760,7 @@
           }
         ],
         "pb": 5.208325,
-        "pe": 35.836437,
+        "pe": 34.45292,
         "revenues": [
           {
             "period": "2026-07-31",
@@ -64803,9 +64803,9 @@
         "macd_prev": -13.257154496106295,
         "macd_signal": -11.426595462817158,
         "macd_signal_prev": -11.31492694902735,
-        "obv": 104490602.0,
-        "obv_ma20": 95350690.1,
-        "obv_ma5": 100983420.4,
+        "obv": 104490900.0,
+        "obv_ma20": 95350705.0,
+        "obv_ma5": 100983480.0,
         "pct_of_high_20d": 0.8939627330489281,
         "prev2_low": 356.0299987792969,
         "prev_3d_low": 347.7300109863281,
@@ -64821,8 +64821,8 @@
         "return_20d": -0.09932546414905652,
         "same_time_vol_ratio": null,
         "today_return": 0.040139938243045625,
-        "vol_ratio": 0.6278890010498908,
-        "volume": 3977702.0,
+        "vol_ratio": 0.6279345641040212,
+        "volume": 3978000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -64858,7 +64858,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=100983420 OBV_MA20=95350690",
+          "detail": "OBV_MA5=100983480 OBV_MA20=95350705",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -65094,9 +65094,9 @@
         "macd_prev": -15.029957294382001,
         "macd_signal": -18.312810325742454,
         "macd_signal_prev": -19.522933320985718,
-        "obv": 56545222.0,
-        "obv_ma20": 59209376.1,
-        "obv_ma5": 55875084.4,
+        "obv": 56566000.0,
+        "obv_ma20": 59210415.0,
+        "obv_ma5": 55879240.0,
         "pct_of_high_20d": 0.9419254105520165,
         "prev2_low": 218.25,
         "prev_3d_low": 194.02099609375,
@@ -65112,8 +65112,8 @@
         "return_20d": -0.025843168191190036,
         "same_time_vol_ratio": null,
         "today_return": 0.04799078267356127,
-        "vol_ratio": 0.75698122461709,
-        "volume": 4455422.0,
+        "vol_ratio": 0.7603772158629072,
+        "volume": 4476200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -65149,7 +65149,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=55875084 OBV_MA20=59209376",
+          "detail": "OBV_MA5=55879240 OBV_MA20=59210415",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -65342,7 +65342,7 @@
           }
         ],
         "pb": 10.451687,
-        "pe": 27.264658,
+        "pe": 26.245613,
         "revenues": [
           {
             "period": "2026-07-31",
@@ -65385,9 +65385,9 @@
         "macd_prev": -21.21571138044743,
         "macd_signal": -22.85019631870163,
         "macd_signal_prev": -23.772338692254753,
-        "obv": 223044100.0,
-        "obv_ma20": 227895380.0,
-        "obv_ma5": 217466800.0,
+        "obv": 223326700.0,
+        "obv_ma20": 227909510.0,
+        "obv_ma5": 217523320.0,
         "pct_of_high_20d": 0.870912215922455,
         "prev2_low": 332.3599853515625,
         "prev_3d_low": 326.260009765625,
@@ -65403,8 +65403,8 @@
         "return_20d": -0.06854360515044866,
         "same_time_vol_ratio": null,
         "today_return": 0.038794720163409124,
-        "vol_ratio": 0.6296179447071101,
-        "volume": 5707600.0,
+        "vol_ratio": 0.6597637926230077,
+        "volume": 5990200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -65434,13 +65434,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.63 return=3.88%",
+          "detail": "vol_ratio=0.66 return=3.88%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=217466800 OBV_MA20=227895380",
+          "detail": "OBV_MA5=217523320 OBV_MA20=227909510",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -65514,7 +65514,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.63 return=3.88%",
+          "detail": "vol_ratio=0.66 return=3.88%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -65661,11 +65661,11 @@
       "indicators": {
         "big_bull_low": 468.2099914550781,
         "close": 490.42999267578125,
-        "d": 41.063686010460856,
+        "d": 41.05655750543424,
         "d_prev": 32.406055186553566,
         "high_20d": 585.2999877929688,
         "high_5d": 490.42999267578125,
-        "k": 58.378947658275436,
+        "k": 58.357562143195594,
         "k_prev": 38.492458451886336,
         "ma10": 445.0540008544922,
         "ma20": 476.89300231933595,
@@ -65676,9 +65676,9 @@
         "macd_prev": -25.42515816481381,
         "macd_signal": -23.314686343705752,
         "macd_signal_prev": -23.901301710517316,
-        "obv": 1800908934.0,
-        "obv_ma20": 1827775761.7,
-        "obv_ma5": 1774655826.8,
+        "obv": 1800962000.0,
+        "obv_ma20": 1827778415.0,
+        "obv_ma5": 1774666440.0,
         "pct_of_high_20d": 0.8379121867490201,
         "prev2_low": 434.67999267578125,
         "prev_3d_low": 426.4700012207031,
@@ -65694,8 +65694,8 @@
         "return_20d": 0.0033757393931934665,
         "same_time_vol_ratio": null,
         "today_return": 0.07139266559427915,
-        "vol_ratio": 0.62411247280619,
-        "volume": 28065434.0,
+        "vol_ratio": 0.6252556496985127,
+        "volume": 28118500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -65725,13 +65725,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.62 return=7.14%",
+          "detail": "vol_ratio=0.63 return=7.14%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1774655827 OBV_MA20=1827775762",
+          "detail": "OBV_MA5=1774666440 OBV_MA20=1827778415",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -65805,7 +65805,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.62 return=7.14%",
+          "detail": "vol_ratio=0.63 return=7.14%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -65924,7 +65924,7 @@
           }
         ],
         "pb": 1.8710312,
-        "pe": 14.612904,
+        "pe": 13.992279,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -65967,9 +65967,9 @@
         "macd_prev": -1.7035955037269588,
         "macd_signal": -2.1823093761423307,
         "macd_signal_prev": -2.3644575686280778,
-        "obv": 55698354.0,
-        "obv_ma20": 48443307.7,
-        "obv_ma5": 53612890.8,
+        "obv": 55699800.0,
+        "obv_ma20": 48443380.0,
+        "obv_ma5": 53613180.0,
         "pct_of_high_20d": 0.9511811845106064,
         "prev2_low": 35.75,
         "prev_3d_low": 34.439998626708984,
@@ -65985,8 +65985,8 @@
         "return_20d": 0.016264773795190646,
         "same_time_vol_ratio": null,
         "today_return": 0.04528421091547008,
-        "vol_ratio": 0.6248056784931876,
-        "volume": 2404054.0,
+        "vol_ratio": 0.6251697418364734,
+        "volume": 2405500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -66016,13 +66016,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.62 return=4.53%",
+          "detail": "vol_ratio=0.63 return=4.53%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=53612891 OBV_MA20=48443308",
+          "detail": "OBV_MA5=53613180 OBV_MA20=48443380",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -66096,7 +66096,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.62 return=4.53%",
+          "detail": "vol_ratio=0.63 return=4.53%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -66258,9 +66258,9 @@
         "macd_prev": 0.3827769489854518,
         "macd_signal": 0.2867432416667687,
         "macd_signal_prev": 0.24783348685921652,
-        "obv": 596511530.0,
-        "obv_ma20": 658718336.5,
-        "obv_ma5": 626436926.0,
+        "obv": 596376400.0,
+        "obv_ma20": 658711580.0,
+        "obv_ma5": 626409900.0,
         "pct_of_high_20d": 0.9553660554663499,
         "prev2_low": 251.11000061035156,
         "prev_3d_low": 251.11000061035156,
@@ -66276,8 +66276,8 @@
         "return_20d": -0.027252565625182523,
         "same_time_vol_ratio": null,
         "today_return": -0.014058758807652949,
-        "vol_ratio": 0.7284540316213952,
-        "volume": 34560670.0,
+        "vol_ratio": 0.731198109866437,
+        "volume": 34695800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -66313,7 +66313,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=626436926 OBV_MA20=658718336",
+          "detail": "OBV_MA5=626409900 OBV_MA20=658711580",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -66485,7 +66485,7 @@
           }
         ],
         "pb": 40.260143,
-        "pe": 26.991917,
+        "pe": 28.447834,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -66528,9 +66528,9 @@
         "macd_prev": 27.28367861835028,
         "macd_signal": 25.779686733249278,
         "macd_signal_prev": 25.773979877617876,
-        "obv": 112994276.0,
-        "obv_ma20": 108545143.8,
-        "obv_ma5": 114193495.2,
+        "obv": 112954700.0,
+        "obv_ma20": 108543165.0,
+        "obv_ma5": 114185580.0,
         "pct_of_high_20d": 0.9369126728767058,
         "prev2_low": 408.8999938964844,
         "prev_3d_low": 396.3900146484375,
@@ -66546,8 +66546,8 @@
         "return_20d": 0.4749953507719067,
         "same_time_vol_ratio": null,
         "today_return": -0.05099796101507059,
-        "vol_ratio": 0.7297472035945871,
-        "volume": 4154324.0,
+        "vol_ratio": 0.7364431266742233,
+        "volume": 4193900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -66577,13 +66577,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.73 return=-5.10%",
+          "detail": "vol_ratio=0.74 return=-5.10%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=114193495 OBV_MA20=108545144",
+          "detail": "OBV_MA5=114185580 OBV_MA20=108543165",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -66650,7 +66650,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.73 return=-5.10%",
+          "detail": "vol_ratio=0.74 return=-5.10%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -66798,9 +66798,9 @@
         "macd_prev": -13.65353321616476,
         "macd_signal": -15.434772562242092,
         "macd_signal_prev": -16.218179863825384,
-        "obv": 145938344.0,
-        "obv_ma20": 154218052.2,
-        "obv_ma5": 140919188.8,
+        "obv": 145954600.0,
+        "obv_ma20": 154218865.0,
+        "obv_ma5": 140922440.0,
         "pct_of_high_20d": 0.8833104068827823,
         "prev2_low": 172.64300537109375,
         "prev_3d_low": 168.33999633789062,
@@ -66816,8 +66816,8 @@
         "return_20d": -0.06345150143538425,
         "same_time_vol_ratio": null,
         "today_return": 0.0334253671256417,
-        "vol_ratio": 1.292340719991425,
-        "volume": 8196144.0,
+        "vol_ratio": 1.2947379788913755,
+        "volume": 8212400.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -66853,7 +66853,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=140919189 OBV_MA20=154218052",
+          "detail": "OBV_MA5=140922440 OBV_MA20=154218865",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -67089,9 +67089,9 @@
         "macd_prev": -75.4784849860398,
         "macd_signal": -74.46856871579875,
         "macd_signal_prev": -75.85365746039871,
-        "obv": 16237729.0,
-        "obv_ma20": 19661396.45,
-        "obv_ma5": 15051605.8,
+        "obv": 16238500.0,
+        "obv_ma20": 19661435.0,
+        "obv_ma5": 15051760.0,
         "pct_of_high_20d": 0.8916854130666512,
         "prev2_low": 1292.25,
         "prev_3d_low": 1289.0,
@@ -67107,8 +67107,8 @@
         "return_20d": -0.08559785734506253,
         "same_time_vol_ratio": null,
         "today_return": 0.043287980208868815,
-        "vol_ratio": 0.9233288508078566,
-        "volume": 1776029.0,
+        "vol_ratio": 0.923711168701538,
+        "volume": 1776800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -67144,7 +67144,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=15051606 OBV_MA20=19661396",
+          "detail": "OBV_MA5=15051760 OBV_MA20=19661435",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -67393,9 +67393,9 @@
         "macd_prev": -3.05743179910462,
         "macd_signal": -4.095265470818428,
         "macd_signal_prev": -4.751190220349987,
-        "obv": 840557076.0,
-        "obv_ma20": 813172893.8,
-        "obv_ma5": 821007175.2,
+        "obv": 841503400.0,
+        "obv_ma20": 813220210.0,
+        "obv_ma5": 821196440.0,
         "pct_of_high_20d": 0.9443407629964383,
         "prev2_low": 330.0,
         "prev_3d_low": 318.79998779296875,
@@ -67411,8 +67411,8 @@
         "return_20d": 0.057146291502118585,
         "same_time_vol_ratio": null,
         "today_return": 0.010929608005655123,
-        "vol_ratio": 0.4827771798366026,
-        "volume": 15572576.0,
+        "vol_ratio": 0.5113647708433329,
+        "volume": 16518900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -67442,13 +67442,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.48 return=1.09%",
+          "detail": "vol_ratio=0.51 return=1.09%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=821007175 OBV_MA20=813172894",
+          "detail": "OBV_MA5=821196440 OBV_MA20=813220210",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -67522,7 +67522,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.48 return=1.09%",
+          "detail": "vol_ratio=0.51 return=1.09%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -67641,7 +67641,7 @@
           }
         ],
         "pb": 21.013317,
-        "pe": 17.912283,
+        "pe": 17.838644,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -67684,9 +67684,9 @@
         "macd_prev": -3.0612341522394217,
         "macd_signal": -4.411202699135254,
         "macd_signal_prev": -4.907090889452797,
-        "obv": -7605234.0,
-        "obv_ma20": -15878441.7,
-        "obv_ma5": -13159246.8,
+        "obv": -7603400.0,
+        "obv_ma20": -15878350.0,
+        "obv_ma5": -13158880.0,
         "pct_of_high_20d": 0.9944426148778183,
         "prev2_low": 169.10000610351562,
         "prev_3d_low": 166.42999267578125,
@@ -67702,8 +67702,8 @@
         "return_20d": -0.01937848969367939,
         "same_time_vol_ratio": null,
         "today_return": 0.003875150094774016,
-        "vol_ratio": 0.8354224424208256,
-        "volume": 5793766.0,
+        "vol_ratio": 0.8356758432494981,
+        "volume": 5795600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -67739,7 +67739,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-13159247 OBV_MA20=-15878442",
+          "detail": "OBV_MA5=-13158880 OBV_MA20=-15878350",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -67960,11 +67960,11 @@
       "indicators": {
         "big_bull_low": 208.67999267578125,
         "close": 227.17999267578125,
-        "d": 64.99936368148678,
+        "d": 64.99830371180342,
         "d_prev": 56.66004742164746,
         "high_20d": 227.22000122070312,
         "high_5d": 227.22000122070312,
-        "k": 81.67799620116543,
+        "k": 81.67481629211532,
         "k_prev": 76.09503620333287,
         "ma10": 182.35799865722657,
         "ma20": 183.4375,
@@ -67975,9 +67975,9 @@
         "macd_prev": -5.490357208160759,
         "macd_signal": -11.341099621523927,
         "macd_signal_prev": -13.679218850555472,
-        "obv": 88351977.0,
-        "obv_ma20": 78592088.85,
-        "obv_ma5": 65950235.4,
+        "obv": 88377900.0,
+        "obv_ma20": 78593385.0,
+        "obv_ma5": 65955420.0,
         "pct_of_high_20d": 0.9998239215530899,
         "prev2_low": 208.67999267578125,
         "prev_3d_low": 167.13499450683594,
@@ -67993,8 +67993,8 @@
         "return_20d": 0.1336327325096125,
         "same_time_vol_ratio": null,
         "today_return": 0.006156160286018286,
-        "vol_ratio": 0.666112611547203,
-        "volume": 12930877.0,
+        "vol_ratio": 0.6674034298894932,
+        "volume": 12956800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -68030,7 +68030,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=65950235 OBV_MA20=78592089",
+          "detail": "OBV_MA5=65955420 OBV_MA20=78593385",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -68202,7 +68202,7 @@
           }
         ],
         "pb": 12.697239,
-        "pe": 23.395212,
+        "pe": 23.006947,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -68245,9 +68245,9 @@
         "macd_prev": -29.686881063666988,
         "macd_signal": -37.260692428172625,
         "macd_signal_prev": -40.21112895001222,
-        "obv": 53426941.0,
-        "obv_ma20": 46089407.05,
-        "obv_ma5": 49620528.2,
+        "obv": 53428900.0,
+        "obv_ma20": 46089505.0,
+        "obv_ma5": 49620920.0,
         "pct_of_high_20d": 0.984849914912995,
         "prev2_low": 581.77001953125,
         "prev_3d_low": 569.5,
@@ -68263,8 +68263,8 @@
         "return_20d": 0.008134614675956886,
         "same_time_vol_ratio": null,
         "today_return": 0.016974909005903482,
-        "vol_ratio": 0.9154980291567235,
-        "volume": 3439441.0,
+        "vol_ratio": 0.9159955869103182,
+        "volume": 3441400.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -68300,7 +68300,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=49620528 OBV_MA20=46089407",
+          "detail": "OBV_MA5=49620920 OBV_MA20=46089505",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -68515,9 +68515,9 @@
         "macd_prev": -12.844722864597202,
         "macd_signal": -17.93200084627642,
         "macd_signal_prev": -19.872347387355894,
-        "obv": 161809391.0,
-        "obv_ma20": 155049644.55,
-        "obv_ma5": 159455478.2,
+        "obv": 161812300.0,
+        "obv_ma20": 155049790.0,
+        "obv_ma5": 159456060.0,
         "pct_of_high_20d": 0.990848024081793,
         "prev2_low": 275.19000244140625,
         "prev_3d_low": 265.0899963378906,
@@ -68533,8 +68533,8 @@
         "return_20d": 0.07772555253139868,
         "same_time_vol_ratio": null,
         "today_return": 0.00707076812139662,
-        "vol_ratio": 0.70988549244191,
-        "volume": 2175891.0,
+        "vol_ratio": 0.7108008253745586,
+        "volume": 2178800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -68570,7 +68570,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=159455478 OBV_MA20=155049645",
+          "detail": "OBV_MA5=159456060 OBV_MA20=155049790",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -68806,9 +68806,9 @@
         "macd_prev": -16.760131704904552,
         "macd_signal": -19.41676861113678,
         "macd_signal_prev": -20.548644931966937,
-        "obv": 157237079.0,
-        "obv_ma20": 156553513.95,
-        "obv_ma5": 154951675.8,
+        "obv": 157249800.0,
+        "obv_ma20": 156554150.0,
+        "obv_ma5": 154954220.0,
         "pct_of_high_20d": 0.9061528305615473,
         "prev2_low": 219.67999267578125,
         "prev_3d_low": 205.8800048828125,
@@ -68824,8 +68824,8 @@
         "return_20d": -0.026310228519741963,
         "same_time_vol_ratio": null,
         "today_return": 0.0013485190186584006,
-        "vol_ratio": 0.6152201761478687,
-        "volume": 2159779.0,
+        "vol_ratio": 0.6187316925907413,
+        "volume": 2172500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -68861,7 +68861,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=154951676 OBV_MA20=156553514",
+          "detail": "OBV_MA5=154954220 OBV_MA20=156554150",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -69033,7 +69033,7 @@
           }
         ],
         "pb": 4.693654,
-        "pe": 55.908905,
+        "pe": 54.008003,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -69076,9 +69076,9 @@
         "macd_prev": 1.0765164959470894,
         "macd_signal": -5.142781724748239,
         "macd_signal_prev": -7.505364302652304,
-        "obv": 200647076.0,
-        "obv_ma20": 180239578.8,
-        "obv_ma5": 193490535.2,
+        "obv": 200914100.0,
+        "obv_ma20": 180252930.0,
+        "obv_ma5": 193543940.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 245.9199981689453,
         "prev_3d_low": 230.4199981689453,
@@ -69094,8 +69094,8 @@
         "return_20d": 0.38418172952968765,
         "same_time_vol_ratio": null,
         "today_return": 0.036065045151119524,
-        "vol_ratio": 0.5512985542585258,
-        "volume": 5809476.0,
+        "vol_ratio": 0.575908514281138,
+        "volume": 6076500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69125,13 +69125,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.55 return=3.61%",
+          "detail": "vol_ratio=0.58 return=3.61%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=193490535 OBV_MA20=180239579",
+          "detail": "OBV_MA5=193543940 OBV_MA20=180252930",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -69198,7 +69198,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.55 return=3.61%",
+          "detail": "vol_ratio=0.58 return=3.61%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -69329,9 +69329,9 @@
         "macd_prev": -13.669436282103291,
         "macd_signal": -14.422969753437858,
         "macd_signal_prev": -14.579589817340741,
-        "obv": -197521290.0,
-        "obv_ma20": -152561814.5,
-        "obv_ma5": -175357758.0,
+        "obv": -197642700.0,
+        "obv_ma20": -152567885.0,
+        "obv_ma5": -175382040.0,
         "pct_of_high_20d": 0.7117379918176672,
         "prev2_low": 109.29000091552734,
         "prev_3d_low": 102.93000030517578,
@@ -69347,8 +69347,8 @@
         "return_20d": -0.35722774090153153,
         "same_time_vol_ratio": null,
         "today_return": -0.09916745024995977,
-        "vol_ratio": 2.616746534720824,
-        "volume": 24885690.0,
+        "vol_ratio": 2.6278354832557205,
+        "volume": 25007100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69378,13 +69378,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=2.62 return=-9.92%",
+          "detail": "vol_ratio=2.63 return=-9.92%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-175357758 OBV_MA20=-152561814",
+          "detail": "OBV_MA5=-175382040 OBV_MA20=-152567885",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -69451,7 +69451,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=2.62 return=-9.92%",
+          "detail": "vol_ratio=2.63 return=-9.92%",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": -0.1,
@@ -69582,9 +69582,9 @@
         "macd_prev": 20.701338732608974,
         "macd_signal": 25.316231772502984,
         "macd_signal_prev": 26.6741282350336,
-        "obv": -34278257.0,
-        "obv_ma20": -29228312.85,
-        "obv_ma5": -35238391.4,
+        "obv": -34246000.0,
+        "obv_ma20": -29226700.0,
+        "obv_ma5": -35231940.0,
         "pct_of_high_20d": 0.9834072758177058,
         "prev2_low": 1071.219970703125,
         "prev_3d_low": 1071.219970703125,
@@ -69600,8 +69600,8 @@
         "return_20d": 0.046623448764342434,
         "same_time_vol_ratio": null,
         "today_return": 0.004558393202783506,
-        "vol_ratio": 0.7390985565924034,
-        "volume": 1978343.0,
+        "vol_ratio": 0.750697268053362,
+        "volume": 2010600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69631,13 +69631,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.74 return=0.46%",
+          "detail": "vol_ratio=0.75 return=0.46%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-35238391 OBV_MA20=-29228313",
+          "detail": "OBV_MA5=-35231940 OBV_MA20=-29226700",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -69704,7 +69704,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.74 return=0.46%",
+          "detail": "vol_ratio=0.75 return=0.46%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -69835,9 +69835,9 @@
         "macd_prev": -9.71200319985141,
         "macd_signal": -10.0347776145362,
         "macd_signal_prev": -10.014113645347457,
-        "obv": -367185157.0,
-        "obv_ma20": -321377112.85,
-        "obv_ma5": -337999611.4,
+        "obv": -367201000.0,
+        "obv_ma20": -321377905.0,
+        "obv_ma5": -338002780.0,
         "pct_of_high_20d": 0.8222651943329321,
         "prev2_low": 190.32000732421875,
         "prev_3d_low": 190.32000732421875,
@@ -69853,8 +69853,8 @@
         "return_20d": -0.19475142269680867,
         "same_time_vol_ratio": null,
         "today_return": -0.049331966914039294,
-        "vol_ratio": 2.9107110710727806,
-        "volume": 25183757.0,
+        "vol_ratio": 2.912275551867642,
+        "volume": 25199600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69890,7 +69890,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-337999611 OBV_MA20=-321377113",
+          "detail": "OBV_MA5=-338002780 OBV_MA20=-321377905",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -70066,7 +70066,7 @@
           }
         ],
         "pb": 47.345303,
-        "pe": 2263.5,
+        "pe": 1940.1428,
         "revenues": [
           {
             "period": "2026-07-31",
@@ -70092,7 +70092,7 @@
         "source": "yfinance/finnhub"
       },
       "indicators": {
-        "big_bull_low": 260.0,
+        "big_bull_low": 259.6700134277344,
         "close": 271.6199951171875,
         "d": 53.50318361972014,
         "d_prev": 46.07406246148362,
@@ -70109,9 +70109,9 @@
         "macd_prev": -3.463352684895625,
         "macd_signal": -4.26902448589629,
         "macd_signal_prev": -5.40769772572321,
-        "obv": 181529907.0,
-        "obv_ma20": 162932925.35,
-        "obv_ma5": 157206061.4,
+        "obv": 181551000.0,
+        "obv_ma20": 162933980.0,
+        "obv_ma5": 157210280.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 230.02499389648438,
         "prev_3d_low": 221.00999450683594,
@@ -70127,8 +70127,8 @@
         "return_20d": 0.12705392164808083,
         "same_time_vol_ratio": null,
         "today_return": 0.13529778523380354,
-        "vol_ratio": 1.7664510799308053,
-        "volume": 22982907.0,
+        "vol_ratio": 1.7679289662065343,
+        "volume": 23004000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -70164,7 +70164,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=157206061 OBV_MA20=162932925",
+          "detail": "OBV_MA5=157210280 OBV_MA20=162933980",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -70217,7 +70217,7 @@
           "weight": 0.0
         },
         {
-          "detail": "close=271.62 big_bull_low=260.00",
+          "detail": "close=271.62 big_bull_low=259.67",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834\u5927\u91cf\u9577\u7d05 K \u4f4e\u9ede",
           "score": 0.0,
@@ -70368,11 +70368,11 @@
       "indicators": {
         "big_bull_low": 53.810001373291016,
         "close": 54.619998931884766,
-        "d": 58.85325686179725,
+        "d": 58.84823688877897,
         "d_prev": 50.709591469106634,
         "high_20d": 60.77000045776367,
         "high_5d": 54.619998931884766,
-        "k": 75.1405876471785,
+        "k": 75.12552772812367,
         "k_prev": 68.60227397230675,
         "ma10": 46.77949981689453,
         "ma20": 48.68325004577637,
@@ -70383,9 +70383,9 @@
         "macd_prev": -3.759570169362462,
         "macd_signal": -4.723231395722251,
         "macd_signal_prev": -5.160266982253551,
-        "obv": -137942117.0,
-        "obv_ma20": -181289130.85,
-        "obv_ma5": -235889903.4,
+        "obv": -137754100.0,
+        "obv_ma20": -181279730.0,
+        "obv_ma5": -235852300.0,
         "pct_of_high_20d": 0.8987987250361587,
         "prev2_low": 47.939998626708984,
         "prev_3d_low": 43.15999984741211,
@@ -70401,8 +70401,8 @@
         "return_20d": 0.12804628247416772,
         "same_time_vol_ratio": null,
         "today_return": 0.0481673055485361,
-        "vol_ratio": 0.6415567435292765,
-        "volume": 46717783.0,
+        "vol_ratio": 0.644055559880767,
+        "volume": 46905800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -70438,7 +70438,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-235889903 OBV_MA20=-181289131",
+          "detail": "OBV_MA5=-235852300 OBV_MA20=-181279730",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -70657,9 +70657,9 @@
         "macd_prev": -1.6906570050918646,
         "macd_signal": -2.3644842307910783,
         "macd_signal_prev": -2.7851639886827297,
-        "obv": 854747797.0,
-        "obv_ma20": 782569354.85,
-        "obv_ma5": 821454939.4,
+        "obv": 856487300.0,
+        "obv_ma20": 782656330.0,
+        "obv_ma5": 821802840.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 98.75,
         "prev_3d_low": 96.94000244140625,
@@ -70675,8 +70675,8 @@
         "return_20d": 0.0526010705157518,
         "same_time_vol_ratio": null,
         "today_return": 0.07511824658707944,
-        "vol_ratio": 1.3624002638541197,
-        "volume": 32469697.0,
+        "vol_ratio": 1.4301690364716264,
+        "volume": 34209200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -70706,13 +70706,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.36 return=7.51%",
+          "detail": "vol_ratio=1.43 return=7.51%",
           "passed": true,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=821454939 OBV_MA20=782569355",
+          "detail": "OBV_MA5=821802840 OBV_MA20=782656330",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -70786,7 +70786,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.36 return=7.51%",
+          "detail": "vol_ratio=1.43 return=7.51%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -70916,11 +70916,11 @@
       "indicators": {
         "big_bull_low": 211.64999389648438,
         "close": 190.52999877929688,
-        "d": 59.61621285962727,
+        "d": 59.61619271397534,
         "d_prev": 51.23163781934821,
         "high_20d": 190.52999877929688,
         "high_5d": 190.52999877929688,
-        "k": 76.3853629401854,
+        "k": 76.38530250322962,
         "k_prev": 73.02362689454867,
         "ma10": 171.6490005493164,
         "ma20": 174.31500015258788,
@@ -70931,9 +70931,9 @@
         "macd_prev": -14.998912147049083,
         "macd_signal": -18.179987295018613,
         "macd_signal_prev": -19.53670432600729,
-        "obv": -115659967.0,
-        "obv_ma20": -130892258.35,
-        "obv_ma5": -129912613.4,
+        "obv": -115520300.0,
+        "obv_ma20": -130885275.0,
+        "obv_ma5": -129884680.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 170.64999389648438,
         "prev_3d_low": 163.85000610351562,
@@ -70949,8 +70949,8 @@
         "return_20d": 0.009590915360778274,
         "same_time_vol_ratio": null,
         "today_return": 0.013457440315408853,
-        "vol_ratio": 1.5040260873667868,
-        "volume": 7524833.0,
+        "vol_ratio": 1.529806730790342,
+        "volume": 7664500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -70980,13 +70980,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.50 return=1.35%",
+          "detail": "vol_ratio=1.53 return=1.35%",
           "passed": true,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-129912613 OBV_MA20=-130892258",
+          "detail": "OBV_MA5=-129884680 OBV_MA20=-130885275",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -71060,7 +71060,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.50 return=1.35%",
+          "detail": "vol_ratio=1.53 return=1.35%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -71205,9 +71205,9 @@
         "macd_prev": -28.40910712483077,
         "macd_signal": -35.21782342448317,
         "macd_signal_prev": -38.29780600148914,
-        "obv": 204451746.0,
-        "obv_ma20": 168946272.3,
-        "obv_ma5": 187953369.2,
+        "obv": 204468700.0,
+        "obv_ma20": 168947120.0,
+        "obv_ma5": 187956760.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 333.5,
         "prev_3d_low": 324.260009765625,
@@ -71223,8 +71223,8 @@
         "return_20d": 0.010258909320270071,
         "same_time_vol_ratio": null,
         "today_return": 0.053282931833991576,
-        "vol_ratio": 0.6783190362574201,
-        "volume": 7307346.0,
+        "vol_ratio": 0.679839329099208,
+        "volume": 7324300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -71260,7 +71260,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=187953369 OBV_MA20=168946272",
+          "detail": "OBV_MA5=187956760 OBV_MA20=168947120",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -71415,7 +71415,7 @@
           }
         ],
         "pb": 4.959303,
-        "pe": 51.649006,
+        "pe": 50.154343,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -71458,9 +71458,9 @@
         "macd_prev": 1.565382518113239,
         "macd_signal": 2.051118760479451,
         "macd_signal_prev": 2.1487970391661935,
-        "obv": -58059957.0,
-        "obv_ma20": -58483522.85,
-        "obv_ma5": -58082391.4,
+        "obv": -58058300.0,
+        "obv_ma20": -58483440.0,
+        "obv_ma5": -58082060.0,
         "pct_of_high_20d": 0.9243259006076389,
         "prev2_low": 149.1300048828125,
         "prev_3d_low": 146.76199340820312,
@@ -71476,8 +71476,8 @@
         "return_20d": -0.03280218518494338,
         "same_time_vol_ratio": null,
         "today_return": 0.02848471555529164,
-        "vol_ratio": 0.709334973347601,
-        "volume": 845543.0,
+        "vol_ratio": 0.7106756535707844,
+        "volume": 847200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -71513,7 +71513,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-58082391 OBV_MA20=-58483523",
+          "detail": "OBV_MA5=-58082060 OBV_MA20=-58483440",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -71668,7 +71668,7 @@
           }
         ],
         "pb": 18.167194,
-        "pe": 14.827668,
+        "pe": 14.915095,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -71711,9 +71711,9 @@
         "macd_prev": -7.807607450455691,
         "macd_signal": -8.644414237778538,
         "macd_signal_prev": -9.073065702510565,
-        "obv": 11006347.0,
-        "obv_ma20": 12116812.35,
-        "obv_ma5": 11228049.4,
+        "obv": 11006300.0,
+        "obv_ma20": 12116810.0,
+        "obv_ma5": 11228040.0,
         "pct_of_high_20d": 0.928361701829789,
         "prev2_low": 244.3800048828125,
         "prev_3d_low": 240.0800018310547,
@@ -71729,8 +71729,8 @@
         "return_20d": -0.19918955678213268,
         "same_time_vol_ratio": null,
         "today_return": -0.0057775655552813054,
-        "vol_ratio": 0.4866523916112484,
-        "volume": 924653.0,
+        "vol_ratio": 0.48667652616011325,
+        "volume": 924700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -71766,7 +71766,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=11228049 OBV_MA20=12116812",
+          "detail": "OBV_MA5=11228040 OBV_MA20=12116810",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -71921,7 +71921,7 @@
           }
         ],
         "pb": 20.02477,
-        "pe": 38.804573,
+        "pe": 38.627987,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -71964,9 +71964,9 @@
         "macd_prev": 4.03064232385907,
         "macd_signal": 3.3331836812459743,
         "macd_signal_prev": 2.986370986275857,
-        "obv": 328060314.0,
-        "obv_ma20": 318847335.7,
-        "obv_ma5": 320355182.8,
+        "obv": 328572700.0,
+        "obv_ma20": 318872955.0,
+        "obv_ma5": 320457660.0,
         "pct_of_high_20d": 0.9906345982346372,
         "prev2_low": 328.8299865722656,
         "prev_3d_low": 325.7699890136719,
@@ -71982,8 +71982,8 @@
         "return_20d": 0.030626789995533255,
         "same_time_vol_ratio": null,
         "today_return": 0.004080922840867363,
-        "vol_ratio": 1.118919768294481,
-        "volume": 4593614.0,
+        "vol_ratio": 1.2360143499668363,
+        "volume": 5106000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -72013,13 +72013,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.12 return=0.41%",
-          "passed": false,
+          "detail": "vol_ratio=1.24 return=0.41%",
+          "passed": true,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=320355183 OBV_MA20=318847336",
+          "detail": "OBV_MA5=320457660 OBV_MA20=318872955",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -72093,7 +72093,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.12 return=0.41%",
+          "detail": "vol_ratio=1.24 return=0.41%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -72107,7 +72107,7 @@
           "weight": 0.0
         }
       ],
-      "score": 4.25,
+      "score": 6.5,
       "score_regime": {
         "as_of": "2026-12-03",
         "benchmark": "SPY",
@@ -72223,11 +72223,11 @@
       "indicators": {
         "big_bull_low": 890.989990234375,
         "close": 841.3900146484375,
-        "d": 62.159886829081756,
+        "d": 62.15988096973264,
         "d_prev": 53.92354728855709,
         "high_20d": 841.3900146484375,
         "high_5d": 841.3900146484375,
-        "k": 78.63256591013109,
+        "k": 78.63254833208376,
         "k_prev": 75.15079482006743,
         "ma10": 762.2930114746093,
         "ma20": 776.9745025634766,
@@ -72238,9 +72238,9 @@
         "macd_prev": -26.66128815191246,
         "macd_signal": -33.592711529965115,
         "macd_signal_prev": -37.144074594724366,
-        "obv": 75444677.0,
-        "obv_ma20": 71170493.85,
-        "obv_ma5": 69178675.4,
+        "obv": 75447400.0,
+        "obv_ma20": 71170630.0,
+        "obv_ma5": 69179220.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 778.1599731445312,
         "prev_3d_low": 752.7999877929688,
@@ -72256,8 +72256,8 @@
         "return_20d": 0.010278204895285858,
         "same_time_vol_ratio": null,
         "today_return": 0.026987091789040463,
-        "vol_ratio": 0.6605119548828868,
-        "volume": 2805177.0,
+        "vol_ratio": 0.6611319226485775,
+        "volume": 2807900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -72293,7 +72293,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=69178675 OBV_MA20=71170494",
+          "detail": "OBV_MA5=69179220 OBV_MA20=71170630",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -72406,32 +72406,15 @@
     },
     "GM": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.8823529411764706,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 3.7,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 3.57,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 3.7,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 2.51,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -0.9795,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": [
           {
             "gm": 11.2,
@@ -72508,9 +72491,9 @@
         "macd_prev": -0.19257459122215437,
         "macd_signal": -0.0888020933314308,
         "macd_signal_prev": -0.022916787074913996,
-        "obv": 145640134.0,
-        "obv_ma20": 156664766.7,
-        "obv_ma5": 152527146.8,
+        "obv": 145639500.0,
+        "obv_ma20": 156664735.0,
+        "obv_ma5": 152527020.0,
         "pct_of_high_20d": 0.9099832732016777,
         "prev2_low": 82.97000122070312,
         "prev_3d_low": 81.72000122070312,
@@ -72526,8 +72509,8 @@
         "return_20d": -0.1173861131483035,
         "same_time_vol_ratio": null,
         "today_return": -0.003420459042379531,
-        "vol_ratio": 0.7891943360009462,
-        "volume": 4913566.0,
+        "vol_ratio": 0.7892921474730911,
+        "volume": 4914200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -72563,7 +72546,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=152527147 OBV_MA20=156664767",
+          "detail": "OBV_MA5=152527020 OBV_MA20=156664735",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -72761,9 +72744,9 @@
         "macd_prev": -6.5925560923168405,
         "macd_signal": -9.21364270274402,
         "macd_signal_prev": -10.072394505915813,
-        "obv": 206107034.0,
-        "obv_ma20": 219361621.7,
-        "obv_ma5": 209106286.8,
+        "obv": 206056300.0,
+        "obv_ma20": 219359085.0,
+        "obv_ma5": 209096140.0,
         "pct_of_high_20d": 0.970128065789559,
         "prev2_low": 291.25,
         "prev_3d_low": 275.95001220703125,
@@ -72779,8 +72762,8 @@
         "return_20d": 0.0015315087368654723,
         "same_time_vol_ratio": null,
         "today_return": -0.0025997435799789415,
-        "vol_ratio": 0.5767655413069025,
-        "volume": 14519166.0,
+        "vol_ratio": 0.5787226030859195,
+        "volume": 14569900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -72816,7 +72799,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=209106287 OBV_MA20=219361622",
+          "detail": "OBV_MA5=209096140 OBV_MA20=219359085",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73035,9 +73018,9 @@
         "macd_prev": -6.519649703015602,
         "macd_signal": -9.238488912799582,
         "macd_signal_prev": -10.145356882384473,
-        "obv": 478771554.0,
-        "obv_ma20": 463769132.7,
-        "obv_ma5": 447372970.8,
+        "obv": 478919600.0,
+        "obv_ma20": 463776535.0,
+        "obv_ma5": 447402580.0,
         "pct_of_high_20d": 0.9724314313341801,
         "prev2_low": 294.54998779296875,
         "prev_3d_low": 278.29998779296875,
@@ -73053,8 +73036,8 @@
         "return_20d": 0.009621703699056239,
         "same_time_vol_ratio": null,
         "today_return": 0.00027427415192682325,
-        "vol_ratio": 0.7176533476904726,
-        "volume": 27535654.0,
+        "vol_ratio": 0.7213726553962042,
+        "volume": 27683700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -73090,7 +73073,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=447372971 OBV_MA20=463769133",
+          "detail": "OBV_MA5=447402580 OBV_MA20=463776535",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73245,7 +73228,7 @@
           }
         ],
         "pb": 6.594594,
-        "pe": 33.732716,
+        "pe": 34.691944,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -73271,7 +73254,7 @@
         "source": "yfinance/finnhub"
       },
       "indicators": {
-        "big_bull_low": 69.60009765625,
+        "big_bull_low": 69.5999984741211,
         "close": 73.19999694824219,
         "d": 55.76253548881017,
         "d_prev": 47.04155570250674,
@@ -73288,9 +73271,9 @@
         "macd_prev": -6.040951685454743,
         "macd_signal": -7.044379658880649,
         "macd_signal_prev": -7.4352499465096304,
-        "obv": 742524108.0,
-        "obv_ma20": 756426420.4,
-        "obv_ma5": 743763741.6,
+        "obv": 742423700.0,
+        "obv_ma20": 756421400.0,
+        "obv_ma5": 743743660.0,
         "pct_of_high_20d": 0.8654527709097994,
         "prev2_low": 72.0,
         "prev_3d_low": 67.19999694824219,
@@ -73306,8 +73289,8 @@
         "return_20d": -0.16256728198750736,
         "same_time_vol_ratio": null,
         "today_return": -0.02943517998674816,
-        "vol_ratio": 1.5647089610859286,
-        "volume": 31469692.0,
+        "vol_ratio": 1.5693096302217158,
+        "volume": 31570100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -73337,13 +73320,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.56 return=-2.94%",
+          "detail": "vol_ratio=1.57 return=-2.94%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=743763742 OBV_MA20=756426420",
+          "detail": "OBV_MA5=743743660 OBV_MA20=756421400",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73410,7 +73393,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.56 return=-2.94%",
+          "detail": "vol_ratio=1.57 return=-2.94%",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": -0.1,
@@ -73541,9 +73524,9 @@
         "macd_prev": -2.9250300839015324,
         "macd_signal": -3.2733920131683014,
         "macd_signal_prev": -3.467919209419174,
-        "obv": 1289071775.0,
-        "obv_ma20": 1255541028.75,
-        "obv_ma5": 1270567035.0,
+        "obv": 1289083300.0,
+        "obv_ma20": 1255541605.0,
+        "obv_ma5": 1270569340.0,
         "pct_of_high_20d": 0.955422852169815,
         "prev2_low": 45.0,
         "prev_3d_low": 43.23500061035156,
@@ -73559,8 +73542,8 @@
         "return_20d": -0.04152529097062152,
         "same_time_vol_ratio": null,
         "today_return": 0.04075432928436262,
-        "vol_ratio": 0.9402242298486087,
-        "volume": 19010275.0,
+        "vol_ratio": 0.9407674293811157,
+        "volume": 19021800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -73596,7 +73579,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1270567035 OBV_MA20=1255541029",
+          "detail": "OBV_MA5=1270569340 OBV_MA20=1255541605",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73751,7 +73734,7 @@
           }
         ],
         "pb": 7.3050537,
-        "pe": 23.436007,
+        "pe": 21.559656,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -73779,11 +73762,11 @@
       "indicators": {
         "big_bull_low": 261.1600036621094,
         "close": 274.6700134277344,
-        "d": 74.25867488888787,
+        "d": 74.254791945837,
         "d_prev": 67.68830129961262,
         "high_20d": 274.6700134277344,
         "high_5d": 274.6700134277344,
-        "k": 87.3994220674384,
+        "k": 87.38777323828577,
         "k_prev": 83.78410618919764,
         "ma10": 242.76000213623047,
         "ma20": 242.62500076293946,
@@ -73794,9 +73777,9 @@
         "macd_prev": 1.0046024656019767,
         "macd_signal": 0.4038690361345679,
         "macd_signal_prev": -0.3648158046806894,
-        "obv": 130269252.0,
-        "obv_ma20": 110120857.6,
-        "obv_ma5": 117449210.4,
+        "obv": 130426200.0,
+        "obv_ma20": 110128705.0,
+        "obv_ma5": 117480600.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 243.57000732421875,
         "prev_3d_low": 243.57000732421875,
@@ -73812,8 +73795,8 @@
         "return_20d": 0.08001732273297901,
         "same_time_vol_ratio": null,
         "today_return": 0.08711315382968055,
-        "vol_ratio": 2.7522355393536464,
-        "volume": 13448352.0,
+        "vol_ratio": 2.779890829627405,
+        "volume": 13605300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -73843,13 +73826,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=2.75 return=8.71%",
+          "detail": "vol_ratio=2.78 return=8.71%",
           "passed": true,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=117449210 OBV_MA20=110120858",
+          "detail": "OBV_MA5=117480600 OBV_MA20=110128705",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73916,7 +73899,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=2.75 return=8.71%",
+          "detail": "vol_ratio=2.78 return=8.71%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -74047,9 +74030,9 @@
         "macd_prev": -5.915496878476418,
         "macd_signal": -7.5169243582796925,
         "macd_signal_prev": -8.109189558231114,
-        "obv": 1410313431.0,
-        "obv_ma20": 1409409131.55,
-        "obv_ma5": 1319195966.2,
+        "obv": 1410652500.0,
+        "obv_ma20": 1409426085.0,
+        "obv_ma5": 1319263780.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 59.63999938964844,
         "prev_3d_low": 57.52000045776367,
@@ -74065,8 +74048,8 @@
         "return_20d": 0.08220355033289084,
         "same_time_vol_ratio": null,
         "today_return": 0.042314072285801974,
-        "vol_ratio": 0.7817914419570453,
-        "volume": 100480231.0,
+        "vol_ratio": 0.7843261269661044,
+        "volume": 100819300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -74102,7 +74085,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1319195966 OBV_MA20=1409409132",
+          "detail": "OBV_MA5=1319263780 OBV_MA20=1409426085",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -74321,9 +74304,9 @@
         "macd_prev": -3.3508523344403898,
         "macd_signal": -1.802795440251304,
         "macd_signal_prev": -1.3402030056541738,
-        "obv": 17943368.0,
-        "obv_ma20": 25923513.4,
-        "obv_ma5": 19352953.6,
+        "obv": 17943300.0,
+        "obv_ma20": 25923510.0,
+        "obv_ma5": 19352940.0,
         "pct_of_high_20d": 0.89430549352244,
         "prev2_low": 415.1099853515625,
         "prev_3d_low": 413.6199951171875,
@@ -74339,8 +74322,8 @@
         "return_20d": -0.13088571936248206,
         "same_time_vol_ratio": null,
         "today_return": -0.0035434618397087725,
-        "vol_ratio": 0.6926492216505756,
-        "volume": 1559532.0,
+        "vol_ratio": 0.6926783771179854,
+        "volume": 1559600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -74376,7 +74359,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=19352954 OBV_MA20=25923513",
+          "detail": "OBV_MA5=19352940 OBV_MA20=25923510",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -74531,7 +74514,7 @@
           }
         ],
         "pb": 7.805728,
-        "pe": 40.118362,
+        "pe": 40.611366,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -74574,9 +74557,9 @@
         "macd_prev": 0.07049133223637227,
         "macd_signal": 1.171734892773704,
         "macd_signal_prev": 1.5999834736194196,
-        "obv": 333949366.0,
-        "obv_ma20": 362590543.3,
-        "obv_ma5": 340701533.2,
+        "obv": 333932100.0,
+        "obv_ma20": 362589680.0,
+        "obv_ma5": 340698080.0,
         "pct_of_high_20d": 0.925214365294182,
         "prev2_low": 265.7099914550781,
         "prev_3d_low": 265.7099914550781,
@@ -74592,8 +74575,8 @@
         "return_20d": -0.043210777811671486,
         "same_time_vol_ratio": null,
         "today_return": -0.011774357682717396,
-        "vol_ratio": 0.6871065543184431,
-        "volume": 5755934.0,
+        "vol_ratio": 0.689096643858712,
+        "volume": 5773200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -74629,7 +74612,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=340701533 OBV_MA20=362590543",
+          "detail": "OBV_MA5=340698080 OBV_MA20=362589680",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -74784,7 +74767,7 @@
           }
         ],
         "pb": 2.4256787,
-        "pe": 13.46099,
+        "pe": 13.638334,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -74827,9 +74810,9 @@
         "macd_prev": -4.614430164861631,
         "macd_signal": -4.378715927612912,
         "macd_signal_prev": -4.33302578303802,
-        "obv": 357547947.0,
-        "obv_ma20": 372068092.35,
-        "obv_ma5": 358480149.4,
+        "obv": 357224600.0,
+        "obv_ma20": 372051925.0,
+        "obv_ma5": 358415480.0,
         "pct_of_high_20d": 0.9269765198272137,
         "prev2_low": 322.95001220703125,
         "prev_3d_low": 322.1700134277344,
@@ -74845,8 +74828,8 @@
         "return_20d": -0.08860862510985501,
         "same_time_vol_ratio": null,
         "today_return": -0.012888349316339642,
-        "vol_ratio": 0.8272313823539961,
-        "volume": 5822553.0,
+        "vol_ratio": 0.8711694357151261,
+        "volume": 6145900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -74876,13 +74859,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.83 return=-1.29%",
+          "detail": "vol_ratio=0.87 return=-1.29%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=358480149 OBV_MA20=372068092",
+          "detail": "OBV_MA5=358415480 OBV_MA20=372051925",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -74949,7 +74932,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.83 return=-1.29%",
+          "detail": "vol_ratio=0.87 return=-1.29%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -75080,9 +75063,9 @@
         "macd_prev": 0.6110861051795524,
         "macd_signal": 1.0739316269534784,
         "macd_signal_prev": 1.2274577004325202,
-        "obv": 153199311.0,
-        "obv_ma20": 179162500.55,
-        "obv_ma5": 138620182.2,
+        "obv": 153301600.0,
+        "obv_ma20": 179167615.0,
+        "obv_ma5": 138640640.0,
         "pct_of_high_20d": 0.9534579339910145,
         "prev2_low": 93.81999969482422,
         "prev_3d_low": 93.81999969482422,
@@ -75098,8 +75081,8 @@
         "return_20d": -0.009916540160478493,
         "same_time_vol_ratio": null,
         "today_return": 0.0028546906094237823,
-        "vol_ratio": 0.7009187111731323,
-        "volume": 14423411.0,
+        "vol_ratio": 0.7057141385746865,
+        "volume": 14525700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -75129,13 +75112,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.70 return=0.29%",
+          "detail": "vol_ratio=0.71 return=0.29%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=138620182 OBV_MA20=179162501",
+          "detail": "OBV_MA5=138640640 OBV_MA20=179167615",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -75202,7 +75185,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.70 return=0.29%",
+          "detail": "vol_ratio=0.71 return=0.29%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -75333,9 +75316,9 @@
         "macd_prev": -61.61783416743788,
         "macd_signal": -72.91798976521254,
         "macd_signal_prev": -78.01866652025993,
-        "obv": 262446180.0,
-        "obv_ma20": 254415674.0,
-        "obv_ma5": 253359776.0,
+        "obv": 262459300.0,
+        "obv_ma20": 254416330.0,
+        "obv_ma5": 253362400.0,
         "pct_of_high_20d": 0.9453445930259663,
         "prev2_low": 555.27001953125,
         "prev_3d_low": 530.1799926757812,
@@ -75351,8 +75334,8 @@
         "return_20d": -0.02251294032957718,
         "same_time_vol_ratio": null,
         "today_return": 0.043111092774745785,
-        "vol_ratio": 0.8074739037945434,
-        "volume": 4115080.0,
+        "vol_ratio": 0.8099440934137352,
+        "volume": 4128200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -75388,7 +75371,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=253359776 OBV_MA20=254415674",
+          "detail": "OBV_MA5=253362400 OBV_MA20=254416330",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -75564,7 +75547,7 @@
           }
         ],
         "pb": 30.782082,
-        "pe": 45.146057,
+        "pe": 45.785057,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -75607,9 +75590,9 @@
         "macd_prev": 21.781977197063497,
         "macd_signal": 27.212888868533867,
         "macd_signal_prev": 28.96967831064809,
-        "obv": 133155743.0,
-        "obv_ma20": 134995722.15,
-        "obv_ma5": 133838648.6,
+        "obv": 133106900.0,
+        "obv_ma20": 134993280.0,
+        "obv_ma5": 133828880.0,
         "pct_of_high_20d": 0.9635953939534985,
         "prev2_low": 1372.739990234375,
         "prev_3d_low": 1372.739990234375,
@@ -75625,8 +75608,8 @@
         "return_20d": -0.019069273583539603,
         "same_time_vol_ratio": null,
         "today_return": -0.013895357823377918,
-        "vol_ratio": 0.8215685350633554,
-        "volume": 2600657.0,
+        "vol_ratio": 0.8363531907371399,
+        "volume": 2649500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -75656,13 +75639,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.82 return=-1.39%",
+          "detail": "vol_ratio=0.84 return=-1.39%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=133838649 OBV_MA20=134995722",
+          "detail": "OBV_MA5=133828880 OBV_MA20=134993280",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -75729,7 +75712,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.82 return=-1.39%",
+          "detail": "vol_ratio=0.84 return=-1.39%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -75817,7 +75800,7 @@
           }
         ],
         "pb": 14.13147,
-        "pe": 21.955967,
+        "pe": 21.542858,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -75860,9 +75843,9 @@
         "macd_prev": 6.157191416426031,
         "macd_signal": 6.0902029730698395,
         "macd_signal_prev": 5.739773650655341,
-        "obv": 15061683.0,
-        "obv_ma20": 11379419.15,
-        "obv_ma5": 13440216.6,
+        "obv": 15085800.0,
+        "obv_ma20": 11380625.0,
+        "obv_ma5": 13445040.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 593.1500244140625,
         "prev_3d_low": 593.1500244140625,
@@ -75878,8 +75861,8 @@
         "return_20d": 0.039056285506355204,
         "same_time_vol_ratio": null,
         "today_return": 0.019170863619506928,
-        "vol_ratio": 1.16074539227562,
-        "volume": 1401483.0,
+        "vol_ratio": 1.1795417030377997,
+        "volume": 1425600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -75909,13 +75892,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.16 return=1.92%",
+          "detail": "vol_ratio=1.18 return=1.92%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=13440217 OBV_MA20=11379419",
+          "detail": "OBV_MA5=13445040 OBV_MA20=11380625",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -75989,7 +75972,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.16 return=1.92%",
+          "detail": "vol_ratio=1.18 return=1.92%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -76134,9 +76117,9 @@
         "macd_prev": 6.038356500118368,
         "macd_signal": 4.5369617908681255,
         "macd_signal_prev": 3.9541776440321326,
-        "obv": 34970353.0,
-        "obv_ma20": 28288157.65,
-        "obv_ma5": 33204710.6,
+        "obv": 34970300.0,
+        "obv_ma20": 28288155.0,
+        "obv_ma5": 33204700.0,
         "pct_of_high_20d": 0.9920881149337919,
         "prev2_low": 314.1099853515625,
         "prev_3d_low": 304.6499938964844,
@@ -76152,8 +76135,8 @@
         "return_20d": 0.10783515490947715,
         "same_time_vol_ratio": null,
         "today_return": -0.007911885066208102,
-        "vol_ratio": 0.9757158212293447,
-        "volume": 1847247.0,
+        "vol_ratio": 0.9757424500521596,
+        "volume": 1847300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76189,7 +76172,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=33204711 OBV_MA20=28288158",
+          "detail": "OBV_MA5=33204700 OBV_MA20=28288155",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -76387,9 +76370,9 @@
         "macd_prev": -14.957151093015057,
         "macd_signal": -16.243681344698555,
         "macd_signal_prev": -16.99544576561477,
-        "obv": 460514299.0,
-        "obv_ma20": 467325889.95,
-        "obv_ma5": 449810059.8,
+        "obv": 460533000.0,
+        "obv_ma20": 467326825.0,
+        "obv_ma5": 449813800.0,
         "pct_of_high_20d": 0.8942682638411988,
         "prev2_low": 198.7899932861328,
         "prev_3d_low": 195.36000061035156,
@@ -76405,8 +76388,8 @@
         "return_20d": -0.04737384537484268,
         "same_time_vol_ratio": null,
         "today_return": 0.059414403067605814,
-        "vol_ratio": 0.8106200481571108,
-        "volume": 11712799.0,
+        "vol_ratio": 0.8118617700060622,
+        "volume": 11731500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76442,7 +76425,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=449810060 OBV_MA20=467325890",
+          "detail": "OBV_MA5=449813800 OBV_MA20=467326825",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -76661,9 +76644,9 @@
         "macd_prev": 10.54869262509851,
         "macd_signal": 10.336990821606998,
         "macd_signal_prev": 10.256417365943413,
-        "obv": 60668871.0,
-        "obv_ma20": 63386358.55,
-        "obv_ma5": 62961014.2,
+        "obv": 60668600.0,
+        "obv_ma20": 63386345.0,
+        "obv_ma5": 62960960.0,
         "pct_of_high_20d": 0.992026085880339,
         "prev2_low": 660.4400024414062,
         "prev_3d_low": 658.4600219726562,
@@ -76679,8 +76662,8 @@
         "return_20d": -0.008696520856324996,
         "same_time_vol_ratio": null,
         "today_return": -0.007973914119660974,
-        "vol_ratio": 0.8158010612388079,
-        "volume": 2412329.0,
+        "vol_ratio": 0.8158889693001738,
+        "volume": 2412600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76716,7 +76699,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=62961014 OBV_MA20=63386359",
+          "detail": "OBV_MA5=62960960 OBV_MA20=63386345",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -76914,9 +76897,9 @@
         "macd_prev": 7.318489698180315,
         "macd_signal": 8.198713906310715,
         "macd_signal_prev": 8.484929486448632,
-        "obv": 19207096.0,
-        "obv_ma20": 21787544.8,
-        "obv_ma5": 20540879.2,
+        "obv": 19207100.0,
+        "obv_ma20": 21787545.0,
+        "obv_ma5": 20540880.0,
         "pct_of_high_20d": 0.9880469617168574,
         "prev2_low": 420.57000732421875,
         "prev_3d_low": 416.4700012207031,
@@ -76932,8 +76915,8 @@
         "return_20d": -0.0019300193792046727,
         "same_time_vol_ratio": null,
         "today_return": -0.007280681343004858,
-        "vol_ratio": 0.6322373386246944,
-        "volume": 974104.0,
+        "vol_ratio": 0.6322348245144331,
+        "volume": 974100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76969,7 +76952,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=20540879 OBV_MA20=21787545",
+          "detail": "OBV_MA5=20540880 OBV_MA20=21787545",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77124,7 +77107,7 @@
           }
         ],
         "pb": -578.1893,
-        "pe": 22.231012,
+        "pe": 22.039215,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -77167,9 +77150,9 @@
         "macd_prev": 5.381129145678983,
         "macd_signal": 6.162425338168657,
         "macd_signal_prev": 6.368286830958311,
-        "obv": -35134142.0,
-        "obv_ma20": -43206082.1,
-        "obv_ma5": -38780188.4,
+        "obv": -34648300.0,
+        "obv_ma20": -43181790.0,
+        "obv_ma5": -38683020.0,
         "pct_of_high_20d": 0.9911816578483245,
         "prev2_low": 270.82000732421875,
         "prev_3d_low": 270.82000732421875,
@@ -77185,8 +77168,8 @@
         "return_20d": 0.002783522860249077,
         "same_time_vol_ratio": null,
         "today_return": 0.008614478980279117,
-        "vol_ratio": 0.8910904796010092,
-        "volume": 4486358.0,
+        "vol_ratio": 0.9828473159088551,
+        "volume": 4972200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -77216,13 +77199,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.89 return=0.86%",
+          "detail": "vol_ratio=0.98 return=0.86%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-38780188 OBV_MA20=-43206082",
+          "detail": "OBV_MA5=-38683020 OBV_MA20=-43181790",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77289,7 +77272,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.89 return=0.86%",
+          "detail": "vol_ratio=0.98 return=0.86%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -77377,7 +77360,7 @@
           }
         ],
         "pb": 7.050433,
-        "pe": 174.51006,
+        "pe": 181.83217,
         "revenues": [
           {
             "period": "2026-07-31",
@@ -77420,9 +77403,9 @@
         "macd_prev": -12.414422869073803,
         "macd_signal": -13.512421250649325,
         "macd_signal_prev": -12.969807092144027,
-        "obv": 35725411.0,
-        "obv_ma20": 45021885.55,
-        "obv_ma5": 43407502.2,
+        "obv": 35712300.0,
+        "obv_ma20": 45021230.0,
+        "obv_ma5": 43404880.0,
         "pct_of_high_20d": 0.7652598444517834,
         "prev2_low": 324.4849853515625,
         "prev_3d_low": 270.25,
@@ -77438,8 +77421,8 @@
         "return_20d": -0.20817350280975833,
         "same_time_vol_ratio": null,
         "today_return": -0.04009161131637917,
-        "vol_ratio": 2.890233329610959,
-        "volume": 5206089.0,
+        "vol_ratio": 2.896457954687348,
+        "volume": 5219200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -77469,13 +77452,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=2.89 return=-4.01%",
+          "detail": "vol_ratio=2.90 return=-4.01%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=43407502 OBV_MA20=45021886",
+          "detail": "OBV_MA5=43404880 OBV_MA20=45021230",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77549,7 +77532,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=2.89 return=-4.01%",
+          "detail": "vol_ratio=2.90 return=-4.01%",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": -0.1,
@@ -77694,9 +77677,9 @@
         "macd_prev": -6.043714898543385,
         "macd_signal": -11.576585277459424,
         "macd_signal_prev": -13.143139675434199,
-        "obv": -34079298.0,
-        "obv_ma20": -34239164.9,
-        "obv_ma5": -28360039.6,
+        "obv": -34166500.0,
+        "obv_ma20": -34243525.0,
+        "obv_ma5": -28377480.0,
         "pct_of_high_20d": 0.9684245229523546,
         "prev2_low": 631.7899780273438,
         "prev_3d_low": 621.7999877929688,
@@ -77712,8 +77695,8 @@
         "return_20d": -0.003952365451388884,
         "same_time_vol_ratio": null,
         "today_return": -0.029073152378524925,
-        "vol_ratio": 0.6675363240821082,
-        "volume": 10399298.0,
+        "vol_ratio": 0.6729455235951264,
+        "volume": 10486500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -77749,7 +77732,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-28360040 OBV_MA20=-34239165",
+          "detail": "OBV_MA5=-28377480 OBV_MA20=-34243525",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77925,7 +77908,7 @@
           }
         ],
         "pb": 23.910105,
-        "pe": 28.502987,
+        "pe": 28.631184,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -77968,9 +77951,9 @@
         "macd_prev": 3.9375373948830656,
         "macd_signal": 3.6532300225703755,
         "macd_signal_prev": 3.582449737751269,
-        "obv": 96559965.0,
-        "obv_ma20": 96024463.25,
-        "obv_ma5": 96537973.0,
+        "obv": 96415700.0,
+        "obv_ma20": 96017250.0,
+        "obv_ma5": 96509120.0,
         "pct_of_high_20d": 0.9950500366959888,
         "prev2_low": 186.22000122070312,
         "prev_3d_low": 186.22000122070312,
@@ -77986,8 +77969,8 @@
         "return_20d": -0.015364762951423527,
         "same_time_vol_ratio": null,
         "today_return": -0.004949963304011207,
-        "vol_ratio": 0.6510234081921639,
-        "volume": 2279335.0,
+        "vol_ratio": 0.6908051317278394,
+        "volume": 2423600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -78017,13 +78000,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.65 return=-0.49%",
+          "detail": "vol_ratio=0.69 return=-0.49%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=96537973 OBV_MA20=96024463",
+          "detail": "OBV_MA5=96509120 OBV_MA20=96017250",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -78090,7 +78073,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.65 return=-0.49%",
+          "detail": "vol_ratio=0.69 return=-0.49%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -78221,9 +78204,9 @@
         "macd_prev": -16.322635097375155,
         "macd_signal": -19.425427338923612,
         "macd_signal_prev": -20.782068430822218,
-        "obv": 1122651067.0,
-        "obv_ma20": 1021518928.35,
-        "obv_ma5": 1036000193.4,
+        "obv": 1122780200.0,
+        "obv_ma20": 1021525385.0,
+        "obv_ma5": 1036026020.0,
         "pct_of_high_20d": 0.9564573106005102,
         "prev2_low": 146.77999877929688,
         "prev_3d_low": 141.77999877929688,
@@ -78239,8 +78222,8 @@
         "return_20d": 0.01032536836654474,
         "same_time_vol_ratio": null,
         "today_return": 0.04892151032273162,
-        "vol_ratio": 1.0789454007571564,
-        "volume": 35805767.0,
+        "vol_ratio": 1.0826259665254192,
+        "volume": 35934900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -78276,7 +78259,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1036000193 OBV_MA20=1021518928",
+          "detail": "OBV_MA5=1036026020 OBV_MA20=1021525385",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -78495,9 +78478,9 @@
         "macd_prev": -11.635024838289155,
         "macd_signal": -8.935117454677396,
         "macd_signal_prev": -7.946795921602792,
-        "obv": 177893237.0,
-        "obv_ma20": 262548371.85,
-        "obv_ma5": 202079147.4,
+        "obv": 177793700.0,
+        "obv_ma20": 262543395.0,
+        "obv_ma5": 202059240.0,
         "pct_of_high_20d": 0.856799573768205,
         "prev2_low": 471.9599914550781,
         "prev_3d_low": 468.07000732421875,
@@ -78513,8 +78496,8 @@
         "return_20d": -0.15957179631037088,
         "same_time_vol_ratio": null,
         "today_return": -0.01978852357465899,
-        "vol_ratio": 0.720204988259298,
-        "volume": 20273463.0,
+        "vol_ratio": 0.7236130572145533,
+        "volume": 20373000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -78550,7 +78533,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=202079147 OBV_MA20=262548372",
+          "detail": "OBV_MA5=202059240 OBV_MA20=262543395",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -78726,7 +78709,7 @@
           }
         ],
         "pb": 6.2206783,
-        "pe": 10.239472,
+        "pe": 9.679512,
         "revenues": [
           {
             "period": "2026-08-31",
@@ -78769,9 +78752,9 @@
         "macd_prev": -50.22586185983562,
         "macd_signal": -57.01272285239679,
         "macd_signal_prev": -60.90380714006789,
-        "obv": 964279831.0,
-        "obv_ma20": 1001204951.55,
-        "obv_ma5": 933409226.2,
+        "obv": 964517400.0,
+        "obv_ma20": 1001216830.0,
+        "obv_ma5": 933456740.0,
         "pct_of_high_20d": 0.938123982543629,
         "prev2_low": 686.6400146484375,
         "prev_3d_low": 669.8400268554688,
@@ -78787,8 +78770,8 @@
         "return_20d": -0.04291840815998227,
         "same_time_vol_ratio": null,
         "today_return": 0.057803178907629205,
-        "vol_ratio": 0.8876145402225915,
-        "volume": 34335031.0,
+        "vol_ratio": 0.8934817050959387,
+        "volume": 34572600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -78824,7 +78807,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=933409226 OBV_MA20=1001204952",
+          "detail": "OBV_MA5=933456740 OBV_MA20=1001216830",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79028,11 +79011,11 @@
       "indicators": {
         "big_bull_low": 303.989990234375,
         "close": 373.6499938964844,
-        "d": 68.32901345973404,
+        "d": 68.32506693410515,
         "d_prev": 62.3502781589703,
         "high_20d": 373.6499938964844,
         "high_5d": 373.6499938964844,
-        "k": 80.28648406126153,
+        "k": 80.27464448437486,
         "k_prev": 76.6386440295672,
         "ma10": 310.5029998779297,
         "ma20": 301.8224983215332,
@@ -79043,9 +79026,9 @@
         "macd_prev": 3.226536841395955,
         "macd_signal": -0.35531843418145725,
         "macd_signal_prev": -2.5090388738062455,
-        "obv": 180559917.0,
-        "obv_ma20": 163743520.85,
-        "obv_ma5": 171472523.4,
+        "obv": 180566200.0,
+        "obv_ma20": 163743835.0,
+        "obv_ma5": 171473780.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 323.6199951171875,
         "prev_3d_low": 303.989990234375,
@@ -79061,8 +79044,8 @@
         "return_20d": 0.40164308169170737,
         "same_time_vol_ratio": null,
         "today_return": 0.1323412978247509,
-        "vol_ratio": 2.12351684856302,
-        "volume": 9904817.0,
+        "vol_ratio": 2.124720772789442,
+        "volume": 9911100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -79098,7 +79081,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=171472523 OBV_MA20=163743521",
+          "detail": "OBV_MA5=171473780 OBV_MA20=163743835",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79274,7 +79257,7 @@
           }
         ],
         "pb": 8.381941,
-        "pe": 17.277456,
+        "pe": 17.377907,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -79317,9 +79300,9 @@
         "macd_prev": -1.5920068734521493,
         "macd_signal": -1.896039751931765,
         "macd_signal_prev": -1.9872957180627213,
-        "obv": -811020859.0,
-        "obv_ma20": -775869037.95,
-        "obv_ma5": -761330651.8,
+        "obv": -811077700.0,
+        "obv_ma20": -775871880.0,
+        "obv_ma5": -761342020.0,
         "pct_of_high_20d": 0.9118365009984778,
         "prev2_low": 60.790000915527344,
         "prev_3d_low": 59.650001525878906,
@@ -79335,8 +79318,8 @@
         "return_20d": -0.09956319733574504,
         "same_time_vol_ratio": null,
         "today_return": -0.0069767770485003044,
-        "vol_ratio": 0.8742260614612928,
-        "volume": 32852959.0,
+        "vol_ratio": 0.8756723906347452,
+        "volume": 32909800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -79366,13 +79349,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.87 return=-0.70%",
+          "detail": "vol_ratio=0.88 return=-0.70%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-761330652 OBV_MA20=-775869038",
+          "detail": "OBV_MA5=-761342020 OBV_MA20=-775871880",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79439,7 +79422,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.87 return=-0.70%",
+          "detail": "vol_ratio=0.88 return=-0.70%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -79555,11 +79538,11 @@
       "indicators": {
         "big_bull_low": 139.5800018310547,
         "close": 87.75,
-        "d": 33.244938833829224,
+        "d": 33.26853491464095,
         "d_prev": 31.35915339491875,
         "high_20d": 102.76000213623047,
         "high_5d": 92.80000305175781,
-        "k": 37.01650971165017,
+        "k": 37.08729795408536,
         "k_prev": 37.74016506207054,
         "ma10": 90.39500122070312,
         "ma20": 94.95900115966796,
@@ -79570,9 +79553,9 @@
         "macd_prev": -9.169309822762074,
         "macd_signal": -9.903367469418637,
         "macd_signal_prev": -10.140410752400891,
-        "obv": -254079811.0,
-        "obv_ma20": -173019930.55,
-        "obv_ma5": -211921962.2,
+        "obv": -255459900.0,
+        "obv_ma20": -173088935.0,
+        "obv_ma5": -212197980.0,
         "pct_of_high_20d": 0.8539314731004823,
         "prev2_low": 88.20999908447266,
         "prev_3d_low": 88.20999908447266,
@@ -79588,8 +79571,8 @@
         "return_20d": -0.1935483690021501,
         "same_time_vol_ratio": null,
         "today_return": -0.025433150735701848,
-        "vol_ratio": 1.6157895290171436,
-        "volume": 27072611.0,
+        "vol_ratio": 1.6911930784758,
+        "volume": 28452700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -79619,13 +79602,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.62 return=-2.54%",
+          "detail": "vol_ratio=1.69 return=-2.54%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-211921962 OBV_MA20=-173019931",
+          "detail": "OBV_MA5=-212197980 OBV_MA20=-173088935",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79699,7 +79682,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.62 return=-2.54%",
+          "detail": "vol_ratio=1.69 return=-2.54%",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": -0.1,
@@ -79801,7 +79784,7 @@
           }
         ],
         "pb": 13.611463,
-        "pe": 16.172932,
+        "pe": 16.295456,
         "revenues": [
           {
             "period": "2026-07-31",
@@ -79844,9 +79827,9 @@
         "macd_prev": -13.795306454947308,
         "macd_signal": -14.957993356773933,
         "macd_signal_prev": -15.392476248488329,
-        "obv": -2044958882.0,
-        "obv_ma20": -857550844.1,
-        "obv_ma5": -1860488796.4,
+        "obv": -2046070700.0,
+        "obv_ma20": -857606435.0,
+        "obv_ma5": -1860711160.0,
         "pct_of_high_20d": 0.8067402904876444,
         "prev2_low": 155.57000732421875,
         "prev_3d_low": 146.8800048828125,
@@ -79862,8 +79845,8 @@
         "return_20d": -0.24763901638644314,
         "same_time_vol_ratio": null,
         "today_return": -0.007579711885260965,
-        "vol_ratio": 0.6934848831787328,
-        "volume": 262985282.0,
+        "vol_ratio": 0.6963146424409437,
+        "volume": 264097100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -79893,13 +79876,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.69 return=-0.76%",
+          "detail": "vol_ratio=0.70 return=-0.76%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-1860488796 OBV_MA20=-857550844",
+          "detail": "OBV_MA5=-1860711160 OBV_MA20=-857606435",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79973,7 +79956,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.69 return=-0.76%",
+          "detail": "vol_ratio=0.70 return=-0.76%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -80118,9 +80101,9 @@
         "macd_prev": 3.0535167332904223,
         "macd_signal": 3.0174362426430426,
         "macd_signal_prev": 2.4452938697407083,
-        "obv": -24805730.0,
-        "obv_ma20": -29969221.5,
-        "obv_ma5": -29099666.0,
+        "obv": -24800500.0,
+        "obv_ma20": -29968960.0,
+        "obv_ma5": -29098620.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 259.45001220703125,
         "prev_3d_low": 251.3800048828125,
@@ -80136,8 +80119,8 @@
         "return_20d": 0.08229876893285093,
         "same_time_vol_ratio": null,
         "today_return": 0.0884596284570991,
-        "vol_ratio": 0.9351456757143214,
-        "volume": 5222170.0,
+        "vol_ratio": 0.9360383912903342,
+        "volume": 5227400.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -80173,7 +80156,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-29099666 OBV_MA20=-29969222",
+          "detail": "OBV_MA5=-29098620 OBV_MA20=-29968960",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -80374,9 +80357,9 @@
         "macd_prev": -1.7257837713587243,
         "macd_signal": -2.0745251068664112,
         "macd_signal_prev": -2.20993191955257,
-        "obv": 504123663.0,
-        "obv_ma20": 498440713.15,
-        "obv_ma5": 497869612.6,
+        "obv": 504131600.0,
+        "obv_ma20": 498441110.0,
+        "obv_ma5": 497871200.0,
         "pct_of_high_20d": 0.8464977341352157,
         "prev2_low": 21.819000244140625,
         "prev_3d_low": 20.739999771118164,
@@ -80392,8 +80375,8 @@
         "return_20d": 0.027124703949237716,
         "same_time_vol_ratio": null,
         "today_return": 0.0017636246755068363,
-        "vol_ratio": 0.5781380721349291,
-        "volume": 5898363.0,
+        "vol_ratio": 0.5788935129190786,
+        "volume": 5906300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -80429,7 +80412,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=497869613 OBV_MA20=498440713",
+          "detail": "OBV_MA5=497871200 OBV_MA20=498441110",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -80612,11 +80595,11 @@
       "indicators": {
         "big_bull_low": 190.0,
         "close": 232.1699981689453,
-        "d": 72.81294660637602,
+        "d": 72.81293113169087,
         "d_prev": 72.26037632801938,
         "high_20d": 232.1699981689453,
         "high_5d": 232.1699981689453,
-        "k": 73.91808716308933,
+        "k": 73.9180407390339,
         "k_prev": 71.48613733557396,
         "ma10": 207.69300079345703,
         "ma20": 193.4370002746582,
@@ -80627,9 +80610,9 @@
         "macd_prev": 3.5012289242845895,
         "macd_signal": 1.5791027029828961,
         "macd_signal_prev": 0.5602513320982175,
-        "obv": 160069226.0,
-        "obv_ma20": 140411336.3,
-        "obv_ma5": 151777145.2,
+        "obv": 160071900.0,
+        "obv_ma20": 140411470.0,
+        "obv_ma5": 151777680.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 202.86000061035156,
         "prev_3d_low": 190.0,
@@ -80645,8 +80628,8 @@
         "return_20d": 0.215231585764736,
         "same_time_vol_ratio": null,
         "today_return": 0.10378435966114075,
-        "vol_ratio": 1.4938291671020956,
-        "volume": 6008026.0,
+        "vol_ratio": 1.4944443477547407,
+        "volume": 6010700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -80682,7 +80665,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=151777145 OBV_MA20=140411336",
+          "detail": "OBV_MA5=151777680 OBV_MA20=140411470",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -80901,9 +80884,9 @@
         "macd_prev": -1.2970729213508605,
         "macd_signal": -1.7762019896509473,
         "macd_signal_prev": -1.9961107284998842,
-        "obv": 116484687.0,
-        "obv_ma20": 98011169.35,
-        "obv_ma5": 107968777.4,
+        "obv": 116485100.0,
+        "obv_ma20": 98011190.0,
+        "obv_ma5": 107968860.0,
         "pct_of_high_20d": 0.9704326569114312,
         "prev2_low": 69.16000366210938,
         "prev_3d_low": 67.0999984741211,
@@ -80919,8 +80902,8 @@
         "return_20d": 0.004351560882709382,
         "same_time_vol_ratio": null,
         "today_return": 0.025659416007925984,
-        "vol_ratio": 0.8300607453286477,
-        "volume": 8843587.0,
+        "vol_ratio": 0.8300979006801565,
+        "volume": 8844000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -80956,7 +80939,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=107968777 OBV_MA20=98011169",
+          "detail": "OBV_MA5=107968860 OBV_MA20=98011190",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -81175,9 +81158,9 @@
         "macd_prev": -0.5445472118030343,
         "macd_signal": -0.5693375197178128,
         "macd_signal_prev": -0.5874143732100221,
-        "obv": 1596068580.0,
-        "obv_ma20": 1593717979.0,
-        "obv_ma5": 1549768056.0,
+        "obv": 1596105600.0,
+        "obv_ma20": 1593719830.0,
+        "obv_ma5": 1549775460.0,
         "pct_of_high_20d": 0.7453936290879303,
         "prev2_low": 4.090000152587891,
         "prev_3d_low": 4.019999980926514,
@@ -81193,8 +81176,8 @@
         "return_20d": -0.1555977560966164,
         "same_time_vol_ratio": null,
         "today_return": 0.02064212683364941,
-        "vol_ratio": 0.6641598989585025,
-        "volume": 29641180.0,
+        "vol_ratio": 0.664961814470003,
+        "volume": 29678200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -81230,7 +81213,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1549768056 OBV_MA20=1593717979",
+          "detail": "OBV_MA5=1549775460 OBV_MA20=1593719830",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -81406,7 +81389,7 @@
           }
         ],
         "pb": 5.26756,
-        "pe": 16.87931,
+        "pe": 16.800312,
         "revenues": [
           {
             "period": "2026-08-31",
@@ -81449,9 +81432,9 @@
         "macd_prev": -5.980047511154069,
         "macd_signal": -5.897938033289474,
         "macd_signal_prev": -5.9212130887021015,
-        "obv": -876117313.0,
-        "obv_ma20": -812467255.65,
-        "obv_ma5": -878837002.6,
+        "obv": -875561500.0,
+        "obv_ma20": -812439465.0,
+        "obv_ma5": -878725840.0,
         "pct_of_high_20d": 0.8388378123190411,
         "prev2_low": 107.80000305175781,
         "prev_3d_low": 104.27999877929688,
@@ -81467,8 +81450,8 @@
         "return_20d": -0.12963711695097513,
         "same_time_vol_ratio": null,
         "today_return": 0.004664614130159395,
-        "vol_ratio": 0.8668171789226465,
-        "volume": 26234087.0,
+        "vol_ratio": 0.8843700787336591,
+        "volume": 26789900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -81498,13 +81481,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.87 return=0.47%",
+          "detail": "vol_ratio=0.88 return=0.47%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-878837003 OBV_MA20=-812467256",
+          "detail": "OBV_MA5=-878725840 OBV_MA20=-812439465",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -81578,7 +81561,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.87 return=0.47%",
+          "detail": "vol_ratio=0.88 return=0.47%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -81680,7 +81663,7 @@
           }
         ],
         "pb": 13.197429,
-        "pe": 810.3684,
+        "pe": 710.6308,
         "revenues": [
           {
             "period": "2026-10-31",
@@ -81706,13 +81689,13 @@
         "source": "yfinance/finnhub"
       },
       "indicators": {
-        "big_bull_low": 444.9125061035156,
+        "big_bull_low": 444.9100036621094,
         "close": 461.9100036621094,
-        "d": 82.84174156854989,
+        "d": 82.8410033440633,
         "d_prev": 80.25114964041813,
         "high_20d": 461.9100036621094,
         "high_5d": 461.9100036621094,
-        "k": 88.02292542481342,
+        "k": 88.02071075135362,
         "k_prev": 86.54733823535291,
         "ma10": 380.23900146484374,
         "ma20": 351.64100189208983,
@@ -81723,9 +81706,9 @@
         "macd_prev": 8.643409517131772,
         "macd_signal": 2.4538743357894104,
         "macd_signal_prev": -0.7845996521876906,
-        "obv": 14073600.0,
-        "obv_ma20": -27355160.0,
-        "obv_ma5": -4724580.0,
+        "obv": 14092400.0,
+        "obv_ma20": -27354220.0,
+        "obv_ma5": -4720820.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 386.45001220703125,
         "prev_3d_low": 378.010009765625,
@@ -81741,8 +81724,8 @@
         "return_20d": 0.32717501528991644,
         "same_time_vol_ratio": null,
         "today_return": 0.14170255324679415,
-        "vol_ratio": 2.1965798632472624,
-        "volume": 19994500.0,
+        "vol_ratio": 2.198418190805734,
+        "volume": 20013300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -81778,7 +81761,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-4724580 OBV_MA20=-27355160",
+          "detail": "OBV_MA5=-4720820 OBV_MA20=-27354220",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -81997,9 +81980,9 @@
         "macd_prev": 0.03851652332127742,
         "macd_signal": -0.2930827829446467,
         "macd_signal_prev": -0.4135655703926838,
-        "obv": -60160094.0,
-        "obv_ma20": -118991809.7,
-        "obv_ma5": -89255558.8,
+        "obv": -60154900.0,
+        "obv_ma20": -118991550.0,
+        "obv_ma5": -89254520.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 19.799999237060547,
         "prev_3d_low": 19.799999237060547,
@@ -82015,8 +81998,8 @@
         "return_20d": 0.014608924755992847,
         "same_time_vol_ratio": null,
         "today_return": 0.005135415964508061,
-        "vol_ratio": 1.2706209888297364,
-        "volume": 16447306.0,
+        "vol_ratio": 1.2709967465109875,
+        "volume": 16452500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -82052,7 +82035,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-89255559 OBV_MA20=-118991810",
+          "detail": "OBV_MA5=-89254520 OBV_MA20=-118991550",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -82235,11 +82218,11 @@
       "indicators": {
         "big_bull_low": 165.25,
         "close": 181.77000427246094,
-        "d": 75.96159997842157,
+        "d": 75.96162579749503,
         "d_prev": 69.99298772804299,
         "high_20d": 183.83999633789062,
         "high_5d": 183.83999633789062,
-        "k": 87.89882447917874,
+        "k": 87.89890193639911,
         "k_prev": 85.5040160271765,
         "ma10": 166.8019989013672,
         "ma20": 165.35,
@@ -82250,9 +82233,9 @@
         "macd_prev": -2.08087334182747,
         "macd_signal": -4.600534503491339,
         "macd_signal_prev": -5.51695304178236,
-        "obv": 2150661685.0,
-        "obv_ma20": 2131750949.25,
-        "obv_ma5": 2147032717.0,
+        "obv": 2150556500.0,
+        "obv_ma20": 2131745690.0,
+        "obv_ma5": 2147011680.0,
         "pct_of_high_20d": 0.9887402518131847,
         "prev2_low": 170.64999389648438,
         "prev_3d_low": 168.2899932861328,
@@ -82268,8 +82251,8 @@
         "return_20d": 0.05864884975655693,
         "same_time_vol_ratio": null,
         "today_return": -0.0112597481868153,
-        "vol_ratio": 0.678611908478777,
-        "volume": 15267815.0,
+        "vol_ratio": 0.6831274019495771,
+        "volume": 15373000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -82305,7 +82288,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=2147032717 OBV_MA20=2131750949",
+          "detail": "OBV_MA5=2147011680 OBV_MA20=2131745690",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -82481,7 +82464,7 @@
           }
         ],
         "pb": 5.9603653,
-        "pe": 13.309449,
+        "pe": 13.113266,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -82524,9 +82507,9 @@
         "macd_prev": -1.2967977191353555,
         "macd_signal": -1.9317168547824801,
         "macd_signal_prev": -2.1274844945740066,
-        "obv": 301302322.0,
-        "obv_ma20": 319854466.1,
-        "obv_ma5": 308574764.4,
+        "obv": 301317800.0,
+        "obv_ma20": 319855240.0,
+        "obv_ma5": 308577860.0,
         "pct_of_high_20d": 0.9428794262892919,
         "prev2_low": 167.22000122070312,
         "prev_3d_low": 165.9199981689453,
@@ -82542,8 +82525,8 @@
         "return_20d": -0.024019883385109297,
         "same_time_vol_ratio": null,
         "today_return": 0.014585789836474516,
-        "vol_ratio": 0.5816934413917847,
-        "volume": 8606222.0,
+        "vol_ratio": 0.5827091171940316,
+        "volume": 8621700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -82579,7 +82562,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=308574764 OBV_MA20=319854466",
+          "detail": "OBV_MA5=308577860 OBV_MA20=319855240",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -82798,9 +82781,9 @@
         "macd_prev": -1.262719975622126,
         "macd_signal": -1.7729756014255913,
         "macd_signal_prev": -2.048863295845674,
-        "obv": 1018875609.0,
-        "obv_ma20": 979506455.45,
-        "obv_ma5": 993943821.8,
+        "obv": 1018910700.0,
+        "obv_ma20": 979508210.0,
+        "obv_ma5": 993950840.0,
         "pct_of_high_20d": 0.9089947041738381,
         "prev2_low": 54.779998779296875,
         "prev_3d_low": 51.0,
@@ -82816,8 +82799,8 @@
         "return_20d": 0.14817648070460243,
         "same_time_vol_ratio": null,
         "today_return": 0.026810103449558476,
-        "vol_ratio": 0.6051746939097244,
-        "volume": 11246709.0,
+        "vol_ratio": 0.607005599378887,
+        "volume": 11281800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -82853,7 +82836,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=993943822 OBV_MA20=979506455",
+          "detail": "OBV_MA5=993950840 OBV_MA20=979508210",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -83072,9 +83055,9 @@
         "macd_prev": 1.3470627406687754,
         "macd_signal": 1.005623290159932,
         "macd_signal_prev": 0.7977679427123516,
-        "obv": 280557841.0,
-        "obv_ma20": 261925947.05,
-        "obv_ma5": 272917748.2,
+        "obv": 280559300.0,
+        "obv_ma20": 261926020.0,
+        "obv_ma5": 272918040.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 198.63999938964844,
         "prev_3d_low": 197.1999969482422,
@@ -83090,8 +83073,8 @@
         "return_20d": 0.03557936339250034,
         "same_time_vol_ratio": null,
         "today_return": 0.008490434987080242,
-        "vol_ratio": 0.8998057090171139,
-        "volume": 3938141.0,
+        "vol_ratio": 0.9001240652267789,
+        "volume": 3939600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -83127,7 +83110,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=272917748 OBV_MA20=261925947",
+          "detail": "OBV_MA5=272918040 OBV_MA20=261926020",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -83303,7 +83286,7 @@
           }
         ],
         "pb": 14.218545,
-        "pe": 86.45399,
+        "pe": 87.52795,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -83346,9 +83329,9 @@
         "macd_prev": -4.742771601692709,
         "macd_signal": -5.243708317090807,
         "macd_signal_prev": -5.481786781566342,
-        "obv": 39655576.0,
-        "obv_ma20": 43479098.8,
-        "obv_ma5": 39800635.2,
+        "obv": 39641900.0,
+        "obv_ma20": 43478415.0,
+        "obv_ma5": 39797900.0,
         "pct_of_high_20d": 0.9267394477935867,
         "prev2_low": 134.83999633789062,
         "prev_3d_low": 131.8459930419922,
@@ -83364,8 +83347,8 @@
         "return_20d": -0.07913481478763429,
         "same_time_vol_ratio": null,
         "today_return": -0.011503924086238682,
-        "vol_ratio": 0.8078024023822123,
-        "volume": 5868124.0,
+        "vol_ratio": 0.8096088225861288,
+        "volume": 5881800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -83401,7 +83384,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=39800635 OBV_MA20=43479099",
+          "detail": "OBV_MA5=39797900 OBV_MA20=43478415",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -83604,42 +83587,42 @@
       },
       "indicators": {
         "big_bull_low": 159.50001525878906,
-        "close": 101.12000274658203,
-        "d": 15.38471194724757,
-        "d_prev": 15.62203347490194,
+        "close": 94.3949966430664,
+        "d": 15.62203347490194,
+        "d_prev": 17.94204610876853,
         "high_20d": 175.59625244140625,
-        "high_5d": 101.13874816894531,
-        "k": 14.91006889193883,
-        "k_prev": 10.982008207168763,
-        "ma10": 106.16687469482422,
-        "ma20": 123.87481231689453,
-        "ma240": 141.67793459097544,
-        "ma5": 98.66724853515625,
-        "macd": -20.44721407726493,
-        "macd_hist": -0.1409875886570795,
-        "macd_prev": -21.177347871614558,
-        "macd_signal": -20.30622648860785,
-        "macd_signal_prev": -20.27097959144358,
-        "obv": 2820814547.0,
-        "obv_ma20": 3212050238.95,
-        "obv_ma5": 2841762915.8,
-        "pct_of_high_20d": 0.575866519590583,
-        "prev2_low": 94.22875213623047,
+        "high_5d": 110.62625122070312,
+        "k": 10.982008207168763,
+        "k_prev": 15.370444266670484,
+        "ma10": 106.49312438964844,
+        "ma20": 126.5564998626709,
+        "ma240": 141.37403353850047,
+        "ma5": 100.56849822998046,
+        "macd": -21.177347871614558,
+        "macd_hist": -0.9063682801709767,
+        "macd_prev": -21.116502051366638,
+        "macd_signal": -20.27097959144358,
+        "macd_signal_prev": -20.044387521400836,
+        "obv": 2673877960.0,
+        "obv_ma20": 3242540553.6,
+        "obv_ma5": 2902333849.6,
+        "pct_of_high_20d": 0.5375684009803373,
+        "prev2_low": 93.67375183105469,
         "prev_3d_low": 93.67375183105469,
         "prev_5d_low": 93.67375183105469,
-        "prev_close": 94.3949966430664,
+        "prev_close": 97.02749633789062,
         "prev_high_20d": 175.59625244140625,
-        "prev_ma10": 106.49312438964844,
-        "prev_ma20": 126.5564998626709,
-        "prev_ma240": 141.37403353850047,
-        "prev_ma5": 100.56849822998046,
+        "prev_ma10": 107.13399963378906,
+        "prev_ma20": 129.71756286621093,
+        "prev_ma240": 141.09971584479015,
+        "prev_ma5": 105.1259994506836,
         "projected_vol_ratio": null,
         "projected_volume": null,
-        "return_20d": -0.34657479800219726,
+        "return_20d": -0.40110875228797727,
         "same_time_vol_ratio": null,
-        "today_return": 0.07124324744609867,
-        "vol_ratio": 1.348354874303655,
-        "volume": 146936587.0,
+        "today_return": -0.02713148122112463,
+        "vol_ratio": 1.1436622519586297,
+        "volume": 119852712.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -83651,43 +83634,43 @@
       "name": "SanDisk",
       "reasons": [
         {
-          "detail": "close=101.12 MA5=98.67 MA10=106.17 MA20=123.87 MA240=141.68",
+          "detail": "close=94.39 MA5=100.57 MA10=106.49 MA20=126.56 MA240=141.37",
           "passed": false,
           "rule": "\u4eca\u65e5\u7ad9\u4e0a\u5168\u5747\u7dda",
           "weight": 3.0
         },
         {
-          "detail": "close=101.12 prev_20d_high=175.60",
+          "detail": "close=94.39 prev_20d_high=175.60",
           "passed": false,
           "rule": "20\u65e5\u6536\u76e4\u65b0\u9ad8",
           "weight": 1.5
         },
         {
-          "detail": "close=101.12 MA5=98.67 MA20=123.87",
+          "detail": "close=94.39 MA5=100.57 MA20=126.56",
           "passed": false,
           "rule": "\u77ed\u7dda\u8da8\u52e2\u78ba\u8a8d (close > MA5 \u4e14 MA5 > MA20)",
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.35 return=7.12%",
-          "passed": true,
+          "detail": "vol_ratio=1.14 return=-2.71%",
+          "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=2841762916 OBV_MA20=3212050239",
+          "detail": "OBV_MA5=2902333850 OBV_MA20=3242540554",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
         },
         {
-          "detail": "stock_20d=-34.66% benchmark_20d=-3.60%",
+          "detail": "stock_20d=-40.11% benchmark_20d=-3.60%",
           "passed": false,
           "rule": "\u76f8\u5c0d\u5f37\u5ea6 20\u65e5 > \u5927\u76e4",
           "weight": 1.0
         },
         {
-          "detail": "macd=-20.447 signal=-20.306 (prev macd=-21.177 signal=-20.271)",
+          "detail": "macd=-21.177 signal=-20.271 (prev macd=-21.117 signal=-20.044)",
           "passed": false,
           "rule": "MACD \u4f4d\u65bc signal \u4e0a\u65b9\u6216\u4eca\u65e5\u4e0a\u7a7f",
           "score": 0.0,
@@ -83700,49 +83683,49 @@
           "weight": 2.0
         },
         {
-          "detail": "close=101.12 MA5=98.67",
-          "passed": false,
+          "detail": "close=94.39 MA5=100.57",
+          "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834 5 \u65e5\u7dda",
-          "score": 0.0,
+          "score": -0.03,
           "weight": 0.0
         },
         {
-          "detail": "close=101.12 MA10=106.17",
+          "detail": "close=94.39 MA10=106.49",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834 10 \u65e5\u7dda",
           "score": -0.08,
           "weight": 0.0
         },
         {
-          "detail": "close=101.12 MA20=123.87",
+          "detail": "close=94.39 MA20=126.56",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834 20 \u65e5\u7dda",
           "score": -0.12,
           "weight": 0.0
         },
         {
-          "detail": "close=101.12 big_bull_low=159.50",
+          "detail": "close=94.39 big_bull_low=159.50",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834\u5927\u91cf\u9577\u7d05 K \u4f4e\u9ede",
           "score": -0.12,
           "weight": 0.0
         },
         {
-          "detail": "close=101.12 prev2_low=94.23",
+          "detail": "close=94.39 prev2_low=93.67",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834\u524d\u5929\u4f4e\u9ede",
           "score": 0.0,
           "weight": 0.0
         },
         {
-          "detail": "close=101.12 prev_5d_low=93.67",
+          "detail": "close=94.39 prev_5d_low=93.67",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834\u8fd1 5 \u65e5\u4f4e\u9ede",
           "score": 0.0,
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.35 return=7.12%",
+          "detail": "vol_ratio=1.14 return=-2.71%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -83829,7 +83812,7 @@
             "period": "2025-07-31"
           }
         ],
-        "pb": 50.6899,
+        "pb": 72.128685,
         "pe": null,
         "revenues": [
           {
@@ -83873,9 +83856,9 @@
         "macd_prev": -6.535541912107533,
         "macd_signal": -9.82920987366687,
         "macd_signal_prev": -10.748125722366812,
-        "obv": 199091782.0,
-        "obv_ma20": 214391299.1,
-        "obv_ma5": 213414516.4,
+        "obv": 199080500.0,
+        "obv_ma20": 214390735.0,
+        "obv_ma5": 213412260.0,
         "pct_of_high_20d": 0.9415376940516051,
         "prev2_low": 290.94000244140625,
         "prev_3d_low": 280.82000732421875,
@@ -83891,8 +83874,8 @@
         "return_20d": -0.024053752942672646,
         "same_time_vol_ratio": null,
         "today_return": -0.05067787330020923,
-        "vol_ratio": 2.978536394459587,
-        "volume": 16937018.0,
+        "vol_ratio": 2.980224796550681,
+        "volume": 16948300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -83928,7 +83911,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=213414516 OBV_MA20=214391299",
+          "detail": "OBV_MA5=213412260 OBV_MA20=214390735",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -84104,7 +84087,7 @@
           }
         ],
         "pb": 2.6198282,
-        "pe": 75.25619,
+        "pe": 75.523056,
         "revenues": [
           {
             "period": "2026-07-31",
@@ -84147,9 +84130,9 @@
         "macd_prev": -8.80556932402726,
         "macd_signal": -8.324135596786354,
         "macd_signal_prev": -8.304655769291553,
-        "obv": -51850201.0,
-        "obv_ma20": -48215375.05,
-        "obv_ma5": -50869420.2,
+        "obv": -51850400.0,
+        "obv_ma20": -48215385.0,
+        "obv_ma5": -50869460.0,
         "pct_of_high_20d": 0.9121571216428426,
         "prev2_low": 427.0,
         "prev_3d_low": 419.2900085449219,
@@ -84165,8 +84148,8 @@
         "return_20d": -0.07992223571527546,
         "same_time_vol_ratio": null,
         "today_return": -0.0032759889469740067,
-        "vol_ratio": 0.892915841111357,
-        "volume": 1481401.0,
+        "vol_ratio": 0.8930304327123026,
+        "volume": 1481600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -84202,7 +84185,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-50869420 OBV_MA20=-48215375",
+          "detail": "OBV_MA5=-50869460 OBV_MA20=-48215385",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -84400,9 +84383,9 @@
         "macd_prev": -2.422584826310782,
         "macd_signal": -2.9951122756290665,
         "macd_signal_prev": -3.2383745382719913,
-        "obv": -454670313.0,
-        "obv_ma20": -494091370.65,
-        "obv_ma5": -419947962.6,
+        "obv": -455587900.0,
+        "obv_ma20": -494137250.0,
+        "obv_ma5": -420131480.0,
         "pct_of_high_20d": 0.9668293065725718,
         "prev2_low": 137.1999969482422,
         "prev_3d_low": 130.05999755859375,
@@ -84418,8 +84401,8 @@
         "return_20d": 0.020747552694295512,
         "same_time_vol_ratio": null,
         "today_return": -0.008078856534431855,
-        "vol_ratio": 0.6797296423027275,
-        "volume": 67577413.0,
+        "vol_ratio": 0.6886414279424139,
+        "volume": 68495000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -84443,13 +84426,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.68 return=-0.81%",
+          "detail": "vol_ratio=0.69 return=-0.81%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-419947963 OBV_MA20=-494091371",
+          "detail": "OBV_MA5=-420131480 OBV_MA20=-494137250",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -84516,7 +84499,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.68 return=-0.81%",
+          "detail": "vol_ratio=0.69 return=-0.81%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -84604,7 +84587,7 @@
           }
         ],
         "pb": 13.183393,
-        "pe": 38.38452,
+        "pe": 38.691032,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -84647,9 +84630,9 @@
         "macd_prev": 15.316897455640628,
         "macd_signal": 14.720385598087631,
         "macd_signal_prev": 14.497060856834587,
-        "obv": 13318604.0,
-        "obv_ma20": 8872470.2,
-        "obv_ma5": 12512160.8,
+        "obv": 13270100.0,
+        "obv_ma20": 8870045.0,
+        "obv_ma5": 12502460.0,
         "pct_of_high_20d": 0.9922653225599422,
         "prev2_low": 610.0,
         "prev_3d_low": 606.7100219726562,
@@ -84665,8 +84648,8 @@
         "return_20d": 0.0035529452240421477,
         "same_time_vol_ratio": null,
         "today_return": -0.007734677440057847,
-        "vol_ratio": 0.6397906053120831,
-        "volume": 847796.0,
+        "vol_ratio": 0.675158563960408,
+        "volume": 896300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -84696,13 +84679,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.64 return=-0.77%",
+          "detail": "vol_ratio=0.68 return=-0.77%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=12512161 OBV_MA20=8872470",
+          "detail": "OBV_MA5=12502460 OBV_MA20=8870045",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -84776,7 +84759,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.64 return=-0.77%",
+          "detail": "vol_ratio=0.68 return=-0.77%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -84842,26 +84825,9 @@
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 1.65,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 1.87,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 1.75,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 1.22,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 12.7357,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": [
           {
             "gm": 85.2,
@@ -84895,7 +84861,7 @@
           }
         ],
         "pb": 39.404762,
-        "pe": 431.303,
+        "pe": 444.78128,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -84922,42 +84888,42 @@
       },
       "indicators": {
         "big_bull_low": 89.35299682617188,
-        "close": 142.3300018310547,
-        "d": 53.13233858193651,
-        "d_prev": 50.39678058414742,
-        "high_20d": 183.2899932861328,
+        "close": 144.77000427246094,
+        "d": 50.39678058414742,
+        "d_prev": 45.01303022552811,
+        "high_20d": 189.8800048828125,
         "high_5d": 146.1300048828125,
-        "k": 58.6034545775147,
-        "k_prev": 61.164281301386055,
-        "ma10": 141.65999908447264,
-        "ma20": 146.88799896240235,
-        "ma240": 123.76556243896485,
-        "ma5": 144.83200073242188,
-        "macd": -11.251450863847964,
-        "macd_hist": 1.8184112973452393,
-        "macd_prev": -11.79002251843383,
-        "macd_signal": -13.069862161193203,
-        "macd_signal_prev": -13.524464985529512,
-        "obv": -119098438.0,
-        "obv_ma20": -113379036.9,
-        "obv_ma5": -115175467.6,
-        "pct_of_high_20d": 0.7765290361971057,
-        "prev2_low": 142.10000610351562,
+        "k": 61.164281301386055,
+        "k_prev": 59.22626423215122,
+        "ma10": 140.93199920654297,
+        "ma20": 149.26549911499023,
+        "ma240": 123.86002076466879,
+        "ma5": 145.24400024414064,
+        "macd": -11.79002251843383,
+        "macd_hist": 1.7344424670956826,
+        "macd_prev": -12.554381169507565,
+        "macd_signal": -13.524464985529512,
+        "macd_signal_prev": -13.958075602303431,
+        "obv": -115885000.0,
+        "obv_ma20": -112169965.0,
+        "obv_ma5": -114130000.0,
+        "pct_of_high_20d": 0.7624289053595089,
+        "prev2_low": 142.3350067138672,
         "prev_3d_low": 142.10000610351562,
         "prev_5d_low": 134.75999450683594,
-        "prev_close": 144.77000427246094,
-        "prev_high_20d": 189.8800048828125,
-        "prev_ma10": 140.93199920654297,
-        "prev_ma20": 149.26549911499023,
-        "prev_ma240": 123.86002076466879,
-        "prev_ma5": 145.24400024414064,
+        "prev_close": 146.1300048828125,
+        "prev_high_20d": 191.0500030517578,
+        "prev_ma10": 140.5529983520508,
+        "prev_ma20": 151.5794990539551,
+        "prev_ma240": 123.93172906239828,
+        "prev_ma5": 144.45199890136718,
         "projected_vol_ratio": null,
         "projected_volume": null,
-        "return_20d": -0.2504213283600033,
+        "return_20d": -0.24224024098423624,
         "same_time_vol_ratio": null,
-        "today_return": -0.01685433701317096,
-        "vol_ratio": 0.9000213673424272,
-        "volume": 3213438.0,
+        "today_return": -0.009306785498585324,
+        "vol_ratio": 0.8255960023597182,
+        "volume": 2973900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -84969,43 +84935,43 @@
       "name": "Atlassian",
       "reasons": [
         {
-          "detail": "close=142.33 MA5=144.83 MA10=141.66 MA20=146.89 MA240=123.77",
+          "detail": "close=144.77 MA5=145.24 MA10=140.93 MA20=149.27 MA240=123.86",
           "passed": false,
           "rule": "\u4eca\u65e5\u7ad9\u4e0a\u5168\u5747\u7dda",
           "weight": 3.0
         },
         {
-          "detail": "close=142.33 prev_20d_high=189.88",
+          "detail": "close=144.77 prev_20d_high=191.05",
           "passed": false,
           "rule": "20\u65e5\u6536\u76e4\u65b0\u9ad8",
           "weight": 1.5
         },
         {
-          "detail": "close=142.33 MA5=144.83 MA20=146.89",
+          "detail": "close=144.77 MA5=145.24 MA20=149.27",
           "passed": false,
           "rule": "\u77ed\u7dda\u8da8\u52e2\u78ba\u8a8d (close > MA5 \u4e14 MA5 > MA20)",
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.90 return=-1.69%",
+          "detail": "vol_ratio=0.83 return=-0.93%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-115175468 OBV_MA20=-113379037",
+          "detail": "OBV_MA5=-114130000 OBV_MA20=-112169965",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
         },
         {
-          "detail": "stock_20d=-25.04% benchmark_20d=-3.60%",
+          "detail": "stock_20d=-24.22% benchmark_20d=-3.60%",
           "passed": false,
           "rule": "\u76f8\u5c0d\u5f37\u5ea6 20\u65e5 > \u5927\u76e4",
           "weight": 1.0
         },
         {
-          "detail": "macd=-11.251 signal=-13.070 (prev macd=-11.790 signal=-13.524)",
+          "detail": "macd=-11.790 signal=-13.524 (prev macd=-12.554 signal=-13.958)",
           "passed": true,
           "rule": "MACD \u4f4d\u65bc signal \u4e0a\u65b9",
           "score": 0.5,
@@ -85018,49 +84984,49 @@
           "weight": 2.0
         },
         {
-          "detail": "close=142.33 MA5=144.83",
+          "detail": "close=144.77 MA5=145.24",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834 5 \u65e5\u7dda",
           "score": -0.03,
           "weight": 0.0
         },
         {
-          "detail": "close=142.33 MA10=141.66",
+          "detail": "close=144.77 MA10=140.93",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834 10 \u65e5\u7dda",
           "score": 0.0,
           "weight": 0.0
         },
         {
-          "detail": "close=142.33 MA20=146.89",
+          "detail": "close=144.77 MA20=149.27",
           "passed": true,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834 20 \u65e5\u7dda",
           "score": -0.12,
           "weight": 0.0
         },
         {
-          "detail": "close=142.33 big_bull_low=89.35",
+          "detail": "close=144.77 big_bull_low=89.35",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834\u5927\u91cf\u9577\u7d05 K \u4f4e\u9ede",
           "score": 0.0,
           "weight": 0.0
         },
         {
-          "detail": "close=142.33 prev2_low=142.10",
+          "detail": "close=144.77 prev2_low=142.34",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834\u524d\u5929\u4f4e\u9ede",
           "score": 0.0,
           "weight": 0.0
         },
         {
-          "detail": "close=142.33 prev_5d_low=134.76",
+          "detail": "close=144.77 prev_5d_low=134.76",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u8dcc\u7834\u8fd1 5 \u65e5\u4f4e\u9ede",
           "score": 0.0,
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.90 return=-1.69%",
+          "detail": "vol_ratio=0.83 return=-0.93%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -85176,11 +85142,11 @@
       "indicators": {
         "big_bull_low": 347.1499938964844,
         "close": 424.760009765625,
-        "d": 81.75955731382784,
+        "d": 81.75895491724232,
         "d_prev": 77.49341576670682,
         "high_20d": 424.760009765625,
         "high_5d": 424.760009765625,
-        "k": 90.2918404080699,
+        "k": 90.29003321831334,
         "k_prev": 88.76566914969445,
         "ma10": 395.8050018310547,
         "ma20": 386.9934997558594,
@@ -85191,9 +85157,9 @@
         "macd_prev": 8.581819871993673,
         "macd_signal": 4.948464782280519,
         "macd_signal_prev": 3.660908267562718,
-        "obv": 1528993509.0,
-        "obv_ma20": 1426568725.45,
-        "obv_ma5": 1470745681.8,
+        "obv": 1529822900.0,
+        "obv_ma20": 1426610195.0,
+        "obv_ma5": 1470911560.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 413.1300048828125,
         "prev_3d_low": 404.1099853515625,
@@ -85209,8 +85175,8 @@
         "return_20d": 0.10272854194921122,
         "same_time_vol_ratio": null,
         "today_return": 0.0004004178836072292,
-        "vol_ratio": 0.7001660286857119,
-        "volume": 24072209.0,
+        "vol_ratio": 0.7234171799378801,
+        "volume": 24901600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -85240,13 +85206,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.70 return=0.04%",
+          "detail": "vol_ratio=0.72 return=0.04%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1470745682 OBV_MA20=1426568725",
+          "detail": "OBV_MA5=1470911560 OBV_MA20=1426610195",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -85313,7 +85279,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.70 return=0.04%",
+          "detail": "vol_ratio=0.72 return=0.04%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -85401,7 +85367,7 @@
           }
         ],
         "pb": 72.2323,
-        "pe": 24.371353,
+        "pe": 24.013409,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -85444,9 +85410,9 @@
         "macd_prev": -14.008615418402144,
         "macd_signal": -15.943193652052829,
         "macd_signal_prev": -16.890516082072274,
-        "obv": 136081067.0,
-        "obv_ma20": 149629383.35,
-        "obv_ma5": 124702613.4,
+        "obv": 136175300.0,
+        "obv_ma20": 149634095.0,
+        "obv_ma5": 124721460.0,
         "pct_of_high_20d": 0.9097616601916638,
         "prev2_low": 367.8999938964844,
         "prev_3d_low": 362.79998779296875,
@@ -85462,8 +85428,8 @@
         "return_20d": -0.04977893166653502,
         "same_time_vol_ratio": null,
         "today_return": 0.01467851017625943,
-        "vol_ratio": 0.5067207383721842,
-        "volume": 9544667.0,
+        "vol_ratio": 0.511595542878616,
+        "volume": 9638900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -85499,7 +85465,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=124702613 OBV_MA20=149629383",
+          "detail": "OBV_MA5=124721460 OBV_MA20=149634095",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -85675,7 +85641,7 @@
           }
         ],
         "pb": 14.036685,
-        "pe": 38.21401,
+        "pe": 36.96738,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -85718,9 +85684,9 @@
         "macd_prev": -2.3748871083867584,
         "macd_signal": -1.668315697820408,
         "macd_signal_prev": -1.7230722627697703,
-        "obv": 94547492.0,
-        "obv_ma20": 81127764.6,
-        "obv_ma5": 88921178.4,
+        "obv": 94693100.0,
+        "obv_ma20": 81135045.0,
+        "obv_ma5": 88950300.0,
         "pct_of_high_20d": 0.9428763265619041,
         "prev2_low": 288.1099853515625,
         "prev_3d_low": 283.489990234375,
@@ -85736,8 +85702,8 @@
         "return_20d": -0.054126892934429516,
         "same_time_vol_ratio": null,
         "today_return": 0.03433385490517704,
-        "vol_ratio": 0.6083848353234937,
-        "volume": 5423492.0,
+        "vol_ratio": 0.624208754793706,
+        "volume": 5569100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -85767,13 +85733,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.61 return=3.43%",
+          "detail": "vol_ratio=0.62 return=3.43%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=88921178 OBV_MA20=81127765",
+          "detail": "OBV_MA5=88950300 OBV_MA20=81135045",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -85847,7 +85813,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.61 return=3.43%",
+          "detail": "vol_ratio=0.62 return=3.43%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -85992,9 +85958,9 @@
         "macd_prev": 1.9863136825394747,
         "macd_signal": 1.7388972277560812,
         "macd_signal_prev": 1.7043545021871334,
-        "obv": 206633182.0,
-        "obv_ma20": 224056909.1,
-        "obv_ma5": 216457636.4,
+        "obv": 206630400.0,
+        "obv_ma20": 224056770.0,
+        "obv_ma5": 216457080.0,
         "pct_of_high_20d": 0.9423614975301596,
         "prev2_low": 51.757999420166016,
         "prev_3d_low": 50.150001525878906,
@@ -86010,8 +85976,8 @@
         "return_20d": 0.1898257547593425,
         "same_time_vol_ratio": null,
         "today_return": -0.04787035148487406,
-        "vol_ratio": 0.8766732104124033,
-        "volume": 11409118.0,
+        "vol_ratio": 0.8768776060386139,
+        "volume": 11411900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -86047,7 +86013,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=216457636 OBV_MA20=224056909",
+          "detail": "OBV_MA5=216457080 OBV_MA20=224056770",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -86266,9 +86232,9 @@
         "macd_prev": -0.8429896708137221,
         "macd_signal": -0.7766212670227362,
         "macd_signal_prev": -0.7538081371999077,
-        "obv": -254392679.0,
-        "obv_ma20": -257767913.95,
-        "obv_ma5": -254562615.8,
+        "obv": -254402000.0,
+        "obv_ma20": -257768380.0,
+        "obv_ma5": -254564480.0,
         "pct_of_high_20d": 0.9180834342974793,
         "prev2_low": 64.6449966430664,
         "prev_3d_low": 64.6449966430664,
@@ -86284,8 +86250,8 @@
         "return_20d": -0.06483478217571714,
         "same_time_vol_ratio": null,
         "today_return": -0.011946180981982635,
-        "vol_ratio": 1.0306491186563609,
-        "volume": 18974579.0,
+        "vol_ratio": 1.0311293081745292,
+        "volume": 18983900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -86321,7 +86287,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-254562616 OBV_MA20=-257767914",
+          "detail": "OBV_MA5=-254564480 OBV_MA20=-257768380",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -86497,7 +86463,7 @@
           }
         ],
         "pb": 3.3153396,
-        "pe": 20.717464,
+        "pe": 20.506779,
         "revenues": [
           {
             "period": "2026-09-30",
@@ -86540,9 +86506,9 @@
         "macd_prev": -13.046564018058803,
         "macd_signal": -11.578546555868543,
         "macd_signal_prev": -11.528347902527097,
-        "obv": -196949200.0,
-        "obv_ma20": -205120145.0,
-        "obv_ma5": -205921120.0,
+        "obv": -196947300.0,
+        "obv_ma20": -205120050.0,
+        "obv_ma5": -205920740.0,
         "pct_of_high_20d": 0.8809524074053088,
         "prev2_low": 347.1000061035156,
         "prev_3d_low": 347.1000061035156,
@@ -86558,8 +86524,8 @@
         "return_20d": -0.1133665618949673,
         "same_time_vol_ratio": null,
         "today_return": 0.010354909452200856,
-        "vol_ratio": 0.8674896285384657,
-        "volume": 6763500.0,
+        "vol_ratio": 0.8677227504351183,
+        "volume": 6765400.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -86595,7 +86561,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-205921120 OBV_MA20=-205120145",
+          "detail": "OBV_MA5=-205920740 OBV_MA20=-205120050",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -86793,9 +86759,9 @@
         "macd_prev": 5.8795141115421075,
         "macd_signal": 5.652359444322679,
         "macd_signal_prev": 5.5461856213255345,
-        "obv": 76428241.0,
-        "obv_ma20": 86493707.05,
-        "obv_ma5": 82763808.2,
+        "obv": 76412400.0,
+        "obv_ma20": 86492915.0,
+        "obv_ma5": 82760640.0,
         "pct_of_high_20d": 0.9935813098905113,
         "prev2_low": 424.3299865722656,
         "prev_3d_low": 424.3299865722656,
@@ -86811,8 +86777,8 @@
         "return_20d": -0.014293287782637276,
         "same_time_vol_ratio": null,
         "today_return": -0.0064186901094887006,
-        "vol_ratio": 0.7684565269585745,
-        "volume": 5570559.0,
+        "vol_ratio": 0.7705575935385938,
+        "volume": 5586400.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -86848,7 +86814,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=82763808 OBV_MA20=86493707",
+          "detail": "OBV_MA5=82760640 OBV_MA20=86492915",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -87046,9 +87012,9 @@
         "macd_prev": -7.202679584158716,
         "macd_signal": -9.17990624330265,
         "macd_signal_prev": -10.103173951649472,
-        "obv": -7978062.0,
-        "obv_ma20": -19088408.1,
-        "obv_ma5": -17822632.4,
+        "obv": -7974100.0,
+        "obv_ma20": -19088210.0,
+        "obv_ma5": -17821840.0,
         "pct_of_high_20d": 0.980442634442604,
         "prev2_low": 193.00999450683594,
         "prev_3d_low": 183.7899932861328,
@@ -87064,8 +87030,8 @@
         "return_20d": -4.8697472519565466e-05,
         "same_time_vol_ratio": null,
         "today_return": 0.012661930580742053,
-        "vol_ratio": 0.5978981709306515,
-        "volume": 4387638.0,
+        "vol_ratio": 0.598421913612,
+        "volume": 4391600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -87101,7 +87067,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-17822632 OBV_MA20=-19088408",
+          "detail": "OBV_MA5=-17821840 OBV_MA20=-19088210",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -87299,9 +87265,9 @@
         "macd_prev": -5.023046994907418,
         "macd_signal": -4.451486369541651,
         "macd_signal_prev": -4.212713821019915,
-        "obv": 43962641.0,
-        "obv_ma20": 44280842.05,
-        "obv_ma5": 46850048.2,
+        "obv": 43962500.0,
+        "obv_ma20": 44280835.0,
+        "obv_ma5": 46850020.0,
         "pct_of_high_20d": 0.8520258011283591,
         "prev2_low": 169.85000610351562,
         "prev_3d_low": 169.85000610351562,
@@ -87317,8 +87283,8 @@
         "return_20d": -0.1550237507622213,
         "same_time_vol_ratio": null,
         "today_return": -0.03179103626888247,
-        "vol_ratio": 1.0613616253048175,
-        "volume": 2492059.0,
+        "vol_ratio": 1.0614184898572823,
+        "volume": 2492200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -87354,7 +87320,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=46850048 OBV_MA20=44280842",
+          "detail": "OBV_MA5=46850020 OBV_MA20=44280835",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -87573,9 +87539,9 @@
         "macd_prev": 2.5058462192637734,
         "macd_signal": 2.9153526886071797,
         "macd_signal_prev": 3.1152534862295655,
-        "obv": 249886043.0,
-        "obv_ma20": 324806007.15,
-        "obv_ma5": 300899428.6,
+        "obv": 249558000.0,
+        "obv_ma20": 324789605.0,
+        "obv_ma5": 300833820.0,
         "pct_of_high_20d": 0.9467437564242102,
         "prev2_low": 126.7699966430664,
         "prev_3d_low": 126.3499984741211,
@@ -87591,8 +87557,8 @@
         "return_20d": -0.024231611812242537,
         "same_time_vol_ratio": null,
         "today_return": -0.0047378275190527175,
-        "vol_ratio": 0.5763319081141224,
-        "volume": 14574257.0,
+        "vol_ratio": 0.5889222252607851,
+        "volume": 14902300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -87622,13 +87588,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.58 return=-0.47%",
+          "detail": "vol_ratio=0.59 return=-0.47%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=300899429 OBV_MA20=324806007",
+          "detail": "OBV_MA5=300833820 OBV_MA20=324789605",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -87695,7 +87661,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.58 return=-0.47%",
+          "detail": "vol_ratio=0.59 return=-0.47%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -87826,9 +87792,9 @@
         "macd_prev": -0.4746530702215779,
         "macd_signal": -0.4266480088895377,
         "macd_signal_prev": -0.42660769390272063,
-        "obv": 263511775.0,
-        "obv_ma20": 258119103.75,
-        "obv_ma5": 261481355.0,
+        "obv": 263491500.0,
+        "obv_ma20": 258118090.0,
+        "obv_ma5": 261477300.0,
         "pct_of_high_20d": 0.882113876469968,
         "prev2_low": 77.0999984741211,
         "prev_3d_low": 76.06999969482422,
@@ -87844,8 +87810,8 @@
         "return_20d": -0.10852441863411111,
         "same_time_vol_ratio": null,
         "today_return": -0.02117522696039409,
-        "vol_ratio": 1.2876017959077681,
-        "volume": 8751625.0,
+        "vol_ratio": 1.2903923369945371,
+        "volume": 8771900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -87881,7 +87847,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=261481355 OBV_MA20=258119104",
+          "detail": "OBV_MA5=261477300 OBV_MA20=258118090",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
