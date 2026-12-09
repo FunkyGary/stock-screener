@@ -21,6 +21,7 @@ It handles manual analyst target-price updates for:
 
 1. Start from a clean temporary worktree based on `origin/main`.
 2. Choose the source:
+   - For website scans (元大, 玉山, 永豐), follow `broker-report-scan` for how to extract and classify each report; it overrides the date window and the no-prior-target rule below. The bullets that follow are the fallback summary.
    - For Yuanta reports, use the user's already-authenticated browser session. Open the research-report list, set the inclusive date range to today and the previous 13 calendar days, choose `台股個股`, and inspect every result page.
    - Keep reports rated `買進` or `強力買進`. Open each report and capture its publication date, ticker, rating, current target, previous target (if any), and report title. Only consider an actual target-price increase; exclude unchanged targets, target cuts, and reports without an explicit numeric target.
    - For SinoPac, use the user's authenticated browser session at `https://scm.sinotrade.com.tw/`. Choose `台股報告`, inspect the `個股脈動` category and any other stock-specific research categories, and page through all reports dated today and the previous 13 calendar days. Open each relevant report and capture its publication date, ticker, rating (when provided), current and previous target prices, title, and report URL. If the site requires member login to open a report, ask the user to finish logging in; never request or handle their credentials.
