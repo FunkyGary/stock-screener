@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T07:37:29.314750+00:00",
+  "generated_at": "2026-12-15T08:38:02.292602+00:00",
   "last_run": {
-    "tw": "2026-12-15T07:37:29.314750+00:00",
-    "tw_eod": "2026-12-15T07:37:29.314750+00:00",
+    "tw": "2026-12-15T08:38:02.292602+00:00",
+    "tw_eod": "2026-12-15T08:38:02.292602+00:00",
     "tw_intraday": "2026-10-21T04:19:39.406345+00:00",
     "us": "2026-12-12T12:18:44.598052+00:00",
     "us_eod": "2026-12-12T12:18:44.598052+00:00",
     "us_intraday": "2026-08-31T02:38:16.095797+00:00"
   },
   "market_regime": {
-    "generated_at": "2026-12-15T07:39:17.222039+00:00",
+    "generated_at": "2026-12-15T08:39:46.198002+00:00",
     "markets": {
       "tw": {
         "indexes": [
@@ -322,11 +322,11 @@
       },
       "chip": {
         "daily_volume_today": 25990794,
-        "foreign_net_today": -2738423,
-        "foreign_pct_of_volume": -0.10536126753188071,
-        "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 922450,
+        "foreign_pct_of_volume": 0.03549141284410164,
+        "foreign_streak_days": 1,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 0.75,
@@ -431,14 +431,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-10.54%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+3.55%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -552,11 +552,11 @@
       },
       "chip": {
         "daily_volume_today": 729394,
-        "foreign_net_today": 129384,
-        "foreign_pct_of_volume": 0.1773856105205143,
-        "foreign_streak_days": 6,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": 280419,
+        "foreign_pct_of_volume": 0.3844547665596372,
+        "foreign_streak_days": 7,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 2.58,
@@ -661,14 +661,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+17.74%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+38.45%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -730,7 +730,7 @@
           "weight": 0.0
         }
       ],
-      "score": 5.18,
+      "score": 6.18,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -782,11 +782,11 @@
       },
       "chip": {
         "daily_volume_today": 23960901,
-        "foreign_net_today": 853474,
-        "foreign_pct_of_volume": 0.035619445195320495,
-        "foreign_streak_days": 5,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 3047255,
+        "foreign_pct_of_volume": 0.12717614416920298,
+        "foreign_streak_days": 6,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 0.52,
@@ -898,14 +898,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+3.56%",
+          "detail": "streak=6 \u65e5, \u4f54\u91cf=+12.72%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -1033,9 +1033,9 @@
       },
       "chip": {
         "daily_volume_today": 81860659,
-        "foreign_net_today": -796006,
-        "foreign_pct_of_volume": -0.009723913901059604,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 10350180,
+        "foreign_pct_of_volume": 0.126436558493867,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -1149,8 +1149,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.97%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+12.64%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -1245,8 +1245,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 762087,
-        "foreign_net_today": -127799,
-        "foreign_pct_of_volume": -0.1676960766946556,
+        "foreign_net_today": -121506,
+        "foreign_pct_of_volume": -0.15943848930633903,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -1368,7 +1368,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-16.77%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-15.94%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -1496,11 +1496,11 @@
       },
       "chip": {
         "daily_volume_today": 2232395,
-        "foreign_net_today": -35029,
-        "foreign_pct_of_volume": -0.01569121951984304,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 66166,
+        "foreign_pct_of_volume": 0.029639019976303478,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 4
       },
       "fundamental": {
         "pb": 1.46,
@@ -1605,14 +1605,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
+          "detail": "streak=4 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.57%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+2.96%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -1726,11 +1726,11 @@
       },
       "chip": {
         "daily_volume_today": 9167144,
-        "foreign_net_today": -307789,
-        "foreign_pct_of_volume": -0.033575233464206516,
+        "foreign_net_today": -1281363,
+        "foreign_pct_of_volume": -0.13977777593544946,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 2
       },
       "fundamental": {
         "pb": 0.55,
@@ -1842,14 +1842,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=2 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.36%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.98%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -2004,11 +2004,11 @@
       },
       "chip": {
         "daily_volume_today": 1460553,
-        "foreign_net_today": -47481,
-        "foreign_pct_of_volume": -0.03250891956676683,
+        "foreign_net_today": -290924,
+        "foreign_pct_of_volume": -0.19918756799650544,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 3.51,
@@ -2120,14 +2120,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.25%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.92%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -2291,9 +2291,9 @@
       },
       "chip": {
         "daily_volume_today": 1660062,
-        "foreign_net_today": 210324,
-        "foreign_pct_of_volume": 0.12669647278234186,
-        "foreign_streak_days": 3,
+        "foreign_net_today": -221871,
+        "foreign_pct_of_volume": -0.13365223708512092,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -2414,8 +2414,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+12.67%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.37%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -2476,7 +2476,7 @@
           "weight": 0.0
         }
       ],
-      "score": 0.6625,
+      "score": 0.1625000000000001,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -2542,9 +2542,9 @@
       },
       "chip": {
         "daily_volume_today": 477297,
-        "foreign_net_today": 91848,
-        "foreign_pct_of_volume": 0.1924336419462096,
-        "foreign_streak_days": 5,
+        "foreign_net_today": 38831,
+        "foreign_pct_of_volume": 0.08135605293978382,
+        "foreign_streak_days": 6,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -2665,7 +2665,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+19.24%",
+          "detail": "streak=6 \u65e5, \u4f54\u91cf=+8.14%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -2795,11 +2795,11 @@
       },
       "chip": {
         "daily_volume_today": 939088,
-        "foreign_net_today": -262859,
-        "foreign_pct_of_volume": -0.27990880513860256,
+        "foreign_net_today": -17746,
+        "foreign_pct_of_volume": -0.018897057570749495,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 3.03,
@@ -2911,14 +2911,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.99%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.89%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -3028,9 +3028,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 597014,
-        "foreign_net_today": -2750,
-        "foreign_pct_of_volume": -0.004606257139698567,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 63535,
+        "foreign_pct_of_volume": 0.10642128995299943,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -3151,8 +3151,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.46%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+10.64%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -3261,9 +3261,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1694384,
-        "foreign_net_today": 95025,
-        "foreign_pct_of_volume": 0.05608232844502781,
-        "foreign_streak_days": 2,
+        "foreign_net_today": -262155,
+        "foreign_pct_of_volume": -0.15471994541969236,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -3384,8 +3384,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+5.61%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-15.47%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -3555,11 +3555,11 @@
       },
       "chip": {
         "daily_volume_today": 1861580,
-        "foreign_net_today": -58298,
-        "foreign_pct_of_volume": -0.03131640864212121,
+        "foreign_net_today": -58797,
+        "foreign_pct_of_volume": -0.031584460512038164,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 4
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 9.15,
@@ -3671,14 +3671,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=4 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.13%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.16%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -3806,9 +3806,9 @@
       },
       "chip": {
         "daily_volume_today": 230568,
-        "foreign_net_today": -63775,
-        "foreign_pct_of_volume": -0.27659952812185556,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 36903,
+        "foreign_pct_of_volume": 0.16005256583741023,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -3820,11 +3820,11 @@
       "indicators": {
         "big_bull_low": 58.599998474121094,
         "close": 55.29999923706055,
-        "d": 31.41857673337539,
+        "d": 31.522387832419778,
         "d_prev": 38.706577532304,
         "high_20d": 63.70000076293945,
         "high_5d": 60.099998474121094,
-        "k": 16.842575135518164,
+        "k": 17.154008432651334,
         "k_prev": 20.57637387914992,
         "ma10": 58.96999969482422,
         "ma20": 57.589999961853025,
@@ -3922,8 +3922,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.66%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+16.01%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -4072,8 +4072,8 @@
       },
       "chip": {
         "daily_volume_today": 647599,
-        "foreign_net_today": -92298,
-        "foreign_pct_of_volume": -0.14252338252529728,
+        "foreign_net_today": -77254,
+        "foreign_pct_of_volume": -0.11929295752464102,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -4195,7 +4195,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-14.25%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.93%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -4305,9 +4305,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 438524,
-        "foreign_net_today": 3621,
-        "foreign_pct_of_volume": 0.008257244757413506,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -123390,
+        "foreign_pct_of_volume": -0.2813757057766508,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -4428,7 +4428,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+0.83%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-28.14%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -4775,9 +4775,9 @@
       },
       "chip": {
         "daily_volume_today": 10522154,
-        "foreign_net_today": 200484,
-        "foreign_pct_of_volume": 0.019053513187508947,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 268410,
+        "foreign_pct_of_volume": 0.02550903550736855,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -4898,8 +4898,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+1.91%",
-          "passed": false,
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+2.55%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -4960,7 +4960,7 @@
           "weight": 0.0
         }
       ],
-      "score": 6.515,
+      "score": 7.015,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -5008,8 +5008,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 188252848,
-        "foreign_net_today": -24368817,
-        "foreign_pct_of_volume": -0.12944726870745668,
+        "foreign_net_today": -19156240,
+        "foreign_pct_of_volume": -0.10175803555439437,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -5124,7 +5124,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-12.94%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-10.18%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -5238,11 +5238,11 @@
       },
       "chip": {
         "daily_volume_today": 22222566,
-        "foreign_net_today": -2962631,
-        "foreign_pct_of_volume": -0.13331633259633474,
+        "foreign_net_today": -5869489,
+        "foreign_pct_of_volume": -0.26412291901844276,
         "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 0.87,
@@ -5347,14 +5347,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.33%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-26.41%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -5480,11 +5480,11 @@
       },
       "chip": {
         "daily_volume_today": 1198267,
-        "foreign_net_today": -551475,
-        "foreign_pct_of_volume": -0.460227144701473,
+        "foreign_net_today": -422836,
+        "foreign_pct_of_volume": -0.35287294067182023,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 2
       },
       "fundamental": {
         "pb": 1.76,
@@ -5589,14 +5589,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=2 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-46.02%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-35.29%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -5724,11 +5724,11 @@
       },
       "chip": {
         "daily_volume_today": 7539306,
-        "foreign_net_today": -1362672,
-        "foreign_pct_of_volume": -0.1807423654113522,
+        "foreign_net_today": -744537,
+        "foreign_pct_of_volume": -0.09875404977593429,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.25,
@@ -5833,14 +5833,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-18.07%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.88%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -5982,11 +5982,11 @@
       },
       "chip": {
         "daily_volume_today": 4560223,
-        "foreign_net_today": 330234,
-        "foreign_pct_of_volume": 0.07241619543605653,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -348140,
+        "foreign_pct_of_volume": -0.07634275779934446,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 7
       },
       "fundamental": {
         "pb": 2.47,
@@ -6098,15 +6098,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
+          "detail": "streak=7 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+7.24%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.63%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -6257,9 +6257,9 @@
       },
       "chip": {
         "daily_volume_today": 725879,
-        "foreign_net_today": 184222,
-        "foreign_pct_of_volume": 0.25379160989641525,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 248556,
+        "foreign_pct_of_volume": 0.3424207064813833,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -6380,7 +6380,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+25.38%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+34.24%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -6490,11 +6490,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1256278,
-        "foreign_net_today": 154419,
-        "foreign_pct_of_volume": 0.12291785735322915,
-        "foreign_streak_days": 1,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 147016,
+        "foreign_pct_of_volume": 0.11702505337194474,
+        "foreign_streak_days": 2,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.13,
@@ -6599,14 +6599,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+12.29%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+11.70%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -6732,9 +6732,9 @@
       },
       "chip": {
         "daily_volume_today": 547345,
-        "foreign_net_today": -41246,
-        "foreign_pct_of_volume": -0.07535649361919813,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 9430,
+        "foreign_pct_of_volume": 0.017228621801605934,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -6848,7 +6848,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.54%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+1.72%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -6986,11 +6986,11 @@
       },
       "chip": {
         "daily_volume_today": 8656268,
-        "foreign_net_today": -48491,
-        "foreign_pct_of_volume": -0.005601836726866589,
+        "foreign_net_today": -805539,
+        "foreign_pct_of_volume": -0.09305846353185923,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 4.52,
@@ -7102,14 +7102,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.56%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.31%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -7240,11 +7240,11 @@
       },
       "chip": {
         "daily_volume_today": 66271844,
-        "foreign_net_today": 7373790,
-        "foreign_pct_of_volume": 0.11126580392119464,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -4242219,
+        "foreign_pct_of_volume": -0.06401238812669827,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 2.2,
@@ -7356,15 +7356,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+11.13%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.40%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -7517,11 +7517,11 @@
       },
       "chip": {
         "daily_volume_today": 14955138,
-        "foreign_net_today": -804417,
-        "foreign_pct_of_volume": -0.05378867115769845,
-        "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 1328779,
+        "foreign_pct_of_volume": 0.08885100224417855,
+        "foreign_streak_days": 1,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 7.67,
@@ -7633,15 +7633,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.38%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+8.89%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -7784,11 +7784,11 @@
       },
       "chip": {
         "daily_volume_today": 44861713,
-        "foreign_net_today": -12215101,
-        "foreign_pct_of_volume": -0.2722834279645095,
+        "foreign_net_today": -5106104,
+        "foreign_pct_of_volume": -0.11381874784852732,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 4
       },
       "fundamental": {
         "pb": 3.79,
@@ -7900,14 +7900,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
+          "detail": "streak=4 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.23%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.38%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -8099,9 +8099,9 @@
       },
       "chip": {
         "daily_volume_today": 25835028,
-        "foreign_net_today": 6190866,
-        "foreign_pct_of_volume": 0.2396307060321359,
-        "foreign_streak_days": 2,
+        "foreign_net_today": -952196,
+        "foreign_pct_of_volume": -0.036856782195088,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -8222,8 +8222,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+23.96%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.69%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -8350,11 +8350,11 @@
       },
       "chip": {
         "daily_volume_today": 20137862,
-        "foreign_net_today": -3873294,
-        "foreign_pct_of_volume": -0.1923388888055743,
+        "foreign_net_today": -7712921,
+        "foreign_pct_of_volume": -0.3830059516745124,
         "foreign_streak_days": 0,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 0.75,
@@ -8459,14 +8459,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.23%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-38.30%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -8630,11 +8630,11 @@
       },
       "chip": {
         "daily_volume_today": 33202469,
-        "foreign_net_today": 2465049,
-        "foreign_pct_of_volume": 0.07424294259562444,
-        "foreign_streak_days": 1,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": 1577563,
+        "foreign_pct_of_volume": 0.04751342437816899,
+        "foreign_streak_days": 2,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 3.51,
@@ -8746,15 +8746,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+7.42%",
-          "passed": true,
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+4.75%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -8931,9 +8931,9 @@
       },
       "chip": {
         "daily_volume_today": 35017869,
-        "foreign_net_today": 2186035,
-        "foreign_pct_of_volume": 0.062426271570094685,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -9501813,
+        "foreign_pct_of_volume": -0.2713418397904224,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -9054,8 +9054,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+6.24%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.13%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -9212,8 +9212,8 @@
       },
       "chip": {
         "daily_volume_today": 35767000,
-        "foreign_net_today": -4652733,
-        "foreign_pct_of_volume": -0.1300845192495876,
+        "foreign_net_today": -4931904,
+        "foreign_pct_of_volume": -0.1378897866748679,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -9335,7 +9335,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.01%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.79%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -9494,11 +9494,11 @@
       },
       "chip": {
         "daily_volume_today": 46572492,
-        "foreign_net_today": -3511742,
-        "foreign_pct_of_volume": -0.07540378127071233,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 148123,
+        "foreign_pct_of_volume": 0.0031804825904527506,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 2.09,
@@ -9610,14 +9610,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.54%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+0.32%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -9745,11 +9745,11 @@
       },
       "chip": {
         "daily_volume_today": 4039075,
-        "foreign_net_today": -1306957,
-        "foreign_pct_of_volume": -0.3235782945352587,
+        "foreign_net_today": -484268,
+        "foreign_pct_of_volume": -0.11989576821425697,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 11.28,
@@ -9861,14 +9861,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-32.36%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.99%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -10008,11 +10008,11 @@
       },
       "chip": {
         "daily_volume_today": 7308628,
-        "foreign_net_today": -334909,
-        "foreign_pct_of_volume": -0.04582378525764343,
+        "foreign_net_today": -3689466,
+        "foreign_pct_of_volume": -0.5048096578454944,
         "foreign_streak_days": 0,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 1.28,
@@ -10124,14 +10124,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-4.58%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-50.48%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -10193,7 +10193,7 @@
           "weight": 0.0
         }
       ],
-      "score": 0.0,
+      "score": 0.8250000000000003,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -10241,8 +10241,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1433029,
-        "foreign_net_today": -97390,
-        "foreign_pct_of_volume": -0.0679609414743177,
+        "foreign_net_today": -220000,
+        "foreign_pct_of_volume": -0.15352096852192104,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -10364,7 +10364,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.80%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-15.35%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -10474,11 +10474,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 7601013,
-        "foreign_net_today": -615324,
-        "foreign_pct_of_volume": -0.08095289404188626,
+        "foreign_net_today": -433505,
+        "foreign_pct_of_volume": -0.05703252974307504,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.02,
@@ -10590,14 +10590,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-8.10%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.70%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -10707,11 +10707,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 8486147,
-        "foreign_net_today": -1029397,
-        "foreign_pct_of_volume": -0.12130322512678604,
+        "foreign_net_today": -1692022,
+        "foreign_pct_of_volume": -0.19938636462460527,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.75,
@@ -10823,14 +10823,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-12.13%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.94%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -10972,11 +10972,11 @@
       },
       "chip": {
         "daily_volume_today": 2625201,
-        "foreign_net_today": -660960,
-        "foreign_pct_of_volume": -0.2517750069423256,
+        "foreign_net_today": -262118,
+        "foreign_pct_of_volume": -0.09984683077600534,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 4
+        "trust_streak_days": 5
       },
       "fundamental": {
         "pb": 1.57,
@@ -11088,14 +11088,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=4 \u65e5, first_day=False",
+          "detail": "streak=5 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-25.18%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.98%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -11223,11 +11223,11 @@
       },
       "chip": {
         "daily_volume_today": 3447163,
-        "foreign_net_today": 921611,
-        "foreign_pct_of_volume": 0.2673534729863369,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 737897,
+        "foreign_pct_of_volume": 0.21405921332991795,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 10.88,
@@ -11339,14 +11339,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+26.74%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+21.41%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -11456,9 +11456,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 15126125,
-        "foreign_net_today": 4570772,
-        "foreign_pct_of_volume": 0.3021773256534638,
-        "foreign_streak_days": 6,
+        "foreign_net_today": 3077519,
+        "foreign_pct_of_volume": 0.2034571973985406,
+        "foreign_streak_days": 7,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -11579,7 +11579,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+30.22%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+20.35%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -11689,11 +11689,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 7509545,
-        "foreign_net_today": 413461,
-        "foreign_pct_of_volume": 0.055058062772112025,
-        "foreign_streak_days": 6,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 616987,
+        "foreign_pct_of_volume": 0.08216037056838996,
+        "foreign_streak_days": 7,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 2
       },
       "fundamental": {
         "pb": 1.9,
@@ -11805,14 +11805,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=2 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+5.51%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+8.22%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -11952,11 +11952,11 @@
       },
       "chip": {
         "daily_volume_today": 3288745,
-        "foreign_net_today": -1479816,
-        "foreign_pct_of_volume": -0.44996373996767763,
+        "foreign_net_today": -152659,
+        "foreign_pct_of_volume": -0.04641861865240388,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 1.58,
@@ -12068,14 +12068,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-45.00%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-4.64%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -12220,9 +12220,9 @@
       },
       "chip": {
         "daily_volume_today": 5956146,
-        "foreign_net_today": 1908834,
-        "foreign_pct_of_volume": 0.3204813985419431,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 2608908,
+        "foreign_pct_of_volume": 0.43801948441156413,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -12343,7 +12343,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+32.05%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+43.80%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -12483,11 +12483,11 @@
       },
       "chip": {
         "daily_volume_today": 7808842,
-        "foreign_net_today": 310813,
-        "foreign_pct_of_volume": 0.03980270057967622,
-        "foreign_streak_days": 6,
+        "foreign_net_today": -531209,
+        "foreign_pct_of_volume": -0.06802660368848544,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 5
+        "trust_streak_days": 6
       },
       "fundamental": {
         "pb": 3.16,
@@ -12497,11 +12497,11 @@
       "indicators": {
         "big_bull_low": 272.0,
         "close": 258.5,
-        "d": 30.110563243955735,
+        "d": 30.81978310211176,
         "d_prev": 36.19391255772426,
         "high_20d": 282.5,
         "high_5d": 268.5,
-        "k": 17.943864616418686,
+        "k": 20.07152419088677,
         "k_prev": 26.915796924628033,
         "ma10": 267.15,
         "ma20": 268.225,
@@ -12599,15 +12599,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=5 \u65e5, first_day=False",
+          "detail": "streak=6 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+3.98%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.80%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -12784,11 +12784,11 @@
       },
       "chip": {
         "daily_volume_today": 2902547,
-        "foreign_net_today": 461771,
-        "foreign_pct_of_volume": 0.1590916529517007,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 40543,
+        "foreign_pct_of_volume": 0.013968077002715202,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 17.85,
@@ -12900,14 +12900,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+15.91%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+1.40%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -13017,9 +13017,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1178263,
-        "foreign_net_today": 174207,
-        "foreign_pct_of_volume": 0.14785069207808443,
-        "foreign_streak_days": 2,
+        "foreign_net_today": -187077,
+        "foreign_pct_of_volume": -0.1587735505570488,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -13140,8 +13140,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+14.79%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-15.88%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -13282,11 +13282,11 @@
       },
       "chip": {
         "daily_volume_today": 4512547,
-        "foreign_net_today": -1526306,
-        "foreign_pct_of_volume": -0.33823603388507645,
+        "foreign_net_today": -886423,
+        "foreign_pct_of_volume": -0.1964351839437905,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 7
       },
       "fundamental": {
         "pb": 9.38,
@@ -13398,14 +13398,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
+          "detail": "streak=7 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-33.82%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.64%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -13646,11 +13646,11 @@
       },
       "chip": {
         "daily_volume_today": 28717677,
-        "foreign_net_today": -4008082,
-        "foreign_pct_of_volume": -0.13956846161338188,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 1173931,
+        "foreign_pct_of_volume": 0.04087834123909117,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 2.41,
@@ -13762,14 +13762,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.96%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+4.09%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -13879,9 +13879,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 113631039,
-        "foreign_net_today": 8371790,
-        "foreign_pct_of_volume": 0.07367520418430742,
-        "foreign_streak_days": 2,
+        "foreign_net_today": -1740779,
+        "foreign_pct_of_volume": -0.015319573026169372,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -14002,8 +14002,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+7.37%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.53%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -14112,11 +14112,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 16477182,
-        "foreign_net_today": 1972701,
-        "foreign_pct_of_volume": 0.11972320266900008,
-        "foreign_streak_days": 6,
+        "foreign_net_today": 6486380,
+        "foreign_pct_of_volume": 0.39365833308146986,
+        "foreign_streak_days": 7,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 7
       },
       "fundamental": {
         "pb": 3.47,
@@ -14228,14 +14228,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
+          "detail": "streak=7 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+11.97%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+39.37%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -14345,8 +14345,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1164397,
-        "foreign_net_today": -62998,
-        "foreign_pct_of_volume": -0.05410354028737621,
+        "foreign_net_today": -234990,
+        "foreign_pct_of_volume": -0.20181261202150125,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -14468,7 +14468,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.41%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-20.18%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -14608,9 +14608,9 @@
       },
       "chip": {
         "daily_volume_today": 13279685,
-        "foreign_net_today": 477478,
-        "foreign_pct_of_volume": 0.035955521535337626,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -611054,
+        "foreign_pct_of_volume": -0.04601419386077305,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -14731,7 +14731,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+3.60%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-4.60%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -14871,11 +14871,11 @@
       },
       "chip": {
         "daily_volume_today": 2510703,
-        "foreign_net_today": -41185,
-        "foreign_pct_of_volume": -0.016403772170583298,
+        "foreign_net_today": -689475,
+        "foreign_pct_of_volume": -0.27461432116821466,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 4
+        "trust_streak_days": 5
       },
       "fundamental": {
         "pb": 2.07,
@@ -14987,14 +14987,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=4 \u65e5, first_day=False",
+          "detail": "streak=5 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.64%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.46%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -15178,9 +15178,9 @@
       },
       "chip": {
         "daily_volume_today": 7150863,
-        "foreign_net_today": 214512,
-        "foreign_pct_of_volume": 0.029998057577106427,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -5487,
+        "foreign_pct_of_volume": -0.0007673199724285027,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -15301,7 +15301,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+3.00%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.08%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -15461,9 +15461,9 @@
       },
       "chip": {
         "daily_volume_today": 3797391,
-        "foreign_net_today": 510769,
-        "foreign_pct_of_volume": 0.13450524320513743,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 298238,
+        "foreign_pct_of_volume": 0.07853760647771062,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -15584,7 +15584,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+13.45%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+7.85%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -15694,11 +15694,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 654253,
-        "foreign_net_today": 56669,
-        "foreign_pct_of_volume": 0.08661633955060198,
-        "foreign_streak_days": 1,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 15182,
+        "foreign_pct_of_volume": 0.023205090385523642,
+        "foreign_streak_days": 2,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 2
       },
       "fundamental": {
         "pb": 2.94,
@@ -15810,15 +15810,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=2 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+8.66%",
-          "passed": true,
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+2.32%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -15927,11 +15927,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 2182547,
-        "foreign_net_today": 47577,
-        "foreign_pct_of_volume": 0.02179884327805999,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -670068,
+        "foreign_pct_of_volume": -0.30701194521813274,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 2
       },
       "fundamental": {
         "pb": 2.54,
@@ -16043,14 +16043,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=2 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+2.18%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-30.70%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -16160,8 +16160,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 2591244,
-        "foreign_net_today": -79887,
-        "foreign_pct_of_volume": -0.03082959381671506,
+        "foreign_net_today": -705817,
+        "foreign_pct_of_volume": -0.2723853870959277,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -16276,7 +16276,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.08%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.24%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -16372,9 +16372,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 3921972,
-        "foreign_net_today": 551105,
-        "foreign_pct_of_volume": 0.140517321388322,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 69117,
+        "foreign_pct_of_volume": 0.01762302229592664,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -16495,8 +16495,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+14.05%",
-          "passed": true,
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+1.76%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -16605,9 +16605,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 2273051,
-        "foreign_net_today": -1045561,
-        "foreign_pct_of_volume": -0.45998132026074207,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 236596,
+        "foreign_pct_of_volume": 0.10408741378877992,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -16721,8 +16721,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-46.00%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+10.41%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -16851,11 +16851,11 @@
       },
       "chip": {
         "daily_volume_today": 11401585,
-        "foreign_net_today": -3367968,
-        "foreign_pct_of_volume": -0.29539471924298244,
+        "foreign_net_today": -4799694,
+        "foreign_pct_of_volume": -0.4209672602537279,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 7
       },
       "fundamental": {
         "pb": 0.89,
@@ -16967,14 +16967,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
+          "detail": "streak=7 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-29.54%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-42.10%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -17084,11 +17084,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 3456070,
-        "foreign_net_today": 288737,
-        "foreign_pct_of_volume": 0.08354489347727331,
-        "foreign_streak_days": 1,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": -1632998,
+        "foreign_pct_of_volume": -0.47250142502900694,
+        "foreign_streak_days": 0,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 0.9,
@@ -17200,15 +17200,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+8.35%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-47.25%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -17347,11 +17347,11 @@
       },
       "chip": {
         "daily_volume_today": 3701029,
-        "foreign_net_today": -665252,
-        "foreign_pct_of_volume": -0.17974784850375394,
+        "foreign_net_today": -2231000,
+        "foreign_pct_of_volume": -0.6028053279236666,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 4
+        "trust_streak_days": 5
       },
       "fundamental": {
         "pb": 1.33,
@@ -17463,14 +17463,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=4 \u65e5, first_day=False",
+          "detail": "streak=5 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-17.97%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-60.28%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -17610,11 +17610,11 @@
       },
       "chip": {
         "daily_volume_today": 8831350,
-        "foreign_net_today": 3244756,
-        "foreign_pct_of_volume": 0.36741336262292856,
-        "foreign_streak_days": 1,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 2553807,
+        "foreign_pct_of_volume": 0.28917515442146446,
+        "foreign_streak_days": 2,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 0.58,
@@ -17719,14 +17719,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+36.74%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+28.92%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -17844,11 +17844,11 @@
       },
       "chip": {
         "daily_volume_today": 34972672,
-        "foreign_net_today": 2801567,
-        "foreign_pct_of_volume": 0.08010731922342107,
-        "foreign_streak_days": 3,
+        "foreign_net_today": -8949823,
+        "foreign_pct_of_volume": -0.25590904235169676,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 2
       },
       "fundamental": {
         "pb": 1.3,
@@ -17953,15 +17953,15 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=2 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+8.01%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-25.59%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -18104,9 +18104,9 @@
       },
       "chip": {
         "daily_volume_today": 54001944,
-        "foreign_net_today": 7466908,
-        "foreign_pct_of_volume": 0.13827109631460674,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 11264283,
+        "foreign_pct_of_volume": 0.2085903240816664,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -18227,7 +18227,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+13.83%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+20.86%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -18355,8 +18355,8 @@
       },
       "chip": {
         "daily_volume_today": 27934633,
-        "foreign_net_today": -702458,
-        "foreign_pct_of_volume": -0.025146491095837914,
+        "foreign_net_today": -4286997,
+        "foreign_pct_of_volume": -0.15346530595193428,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -18478,7 +18478,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.51%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-15.35%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -18622,11 +18622,11 @@
       },
       "chip": {
         "daily_volume_today": 1826609,
-        "foreign_net_today": -389459,
-        "foreign_pct_of_volume": -0.21321421278445468,
+        "foreign_net_today": -958633,
+        "foreign_pct_of_volume": -0.5248156556767212,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 1.27,
@@ -18738,14 +18738,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-21.32%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-52.48%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -18873,8 +18873,8 @@
       },
       "chip": {
         "daily_volume_today": 1450044,
-        "foreign_net_today": -73852,
-        "foreign_pct_of_volume": -0.050930868304685926,
+        "foreign_net_today": -451687,
+        "foreign_pct_of_volume": -0.31149882348397706,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -18996,7 +18996,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.09%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-31.15%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -19124,8 +19124,8 @@
       },
       "chip": {
         "daily_volume_today": 187146,
-        "foreign_net_today": -1100,
-        "foreign_pct_of_volume": -0.005877763884881323,
+        "foreign_net_today": -4035,
+        "foreign_pct_of_volume": -0.021560706614087398,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -19240,7 +19240,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.59%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.16%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -19537,8 +19537,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 30262,
-        "foreign_net_today": -2000,
-        "foreign_pct_of_volume": -0.06608948516291058,
+        "foreign_net_today": -3000,
+        "foreign_pct_of_volume": -0.09913422774436587,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -19653,7 +19653,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.61%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.91%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -19767,8 +19767,8 @@
       },
       "chip": {
         "daily_volume_today": 106851,
-        "foreign_net_today": -31996,
-        "foreign_pct_of_volume": -0.29944502157209574,
+        "foreign_net_today": -32044,
+        "foreign_pct_of_volume": -0.29989424525741454,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -19883,7 +19883,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-29.94%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-29.99%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -19979,9 +19979,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 47626,
-        "foreign_net_today": 60000,
-        "foreign_pct_of_volume": 1.2598160668542393,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -2000,
+        "foreign_pct_of_volume": -0.04199386889514131,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -20102,8 +20102,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+125.98%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-4.20%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -20234,11 +20234,11 @@
       },
       "chip": {
         "daily_volume_today": 24799299,
-        "foreign_net_today": -4156409,
-        "foreign_pct_of_volume": -0.16760187455298636,
+        "foreign_net_today": -980001,
+        "foreign_pct_of_volume": -0.03951728635555384,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.4,
@@ -20350,14 +20350,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-16.76%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.95%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -20487,11 +20487,11 @@
       },
       "chip": {
         "daily_volume_today": 23377356,
-        "foreign_net_today": -2659980,
-        "foreign_pct_of_volume": -0.11378446732812728,
+        "foreign_net_today": -5425201,
+        "foreign_pct_of_volume": -0.23207076967985601,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 1.33,
@@ -20596,14 +20596,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.38%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-23.21%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -20699,11 +20699,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 23643384,
-        "foreign_net_today": -5075611,
-        "foreign_pct_of_volume": -0.21467362709162108,
+        "foreign_net_today": -1888327,
+        "foreign_pct_of_volume": -0.07986703595390575,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 5
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.97,
@@ -20815,14 +20815,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=5 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-21.47%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.99%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -20967,11 +20967,11 @@
       },
       "chip": {
         "daily_volume_today": 53864270,
-        "foreign_net_today": -6489033,
-        "foreign_pct_of_volume": -0.12047008155870301,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 3892527,
+        "foreign_pct_of_volume": 0.07226547394033188,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.58,
@@ -21083,15 +21083,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-12.05%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+7.23%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -21218,11 +21218,11 @@
       },
       "chip": {
         "daily_volume_today": 1054326,
-        "foreign_net_today": -442932,
-        "foreign_pct_of_volume": -0.42010915030076085,
+        "foreign_net_today": -7634,
+        "foreign_pct_of_volume": -0.007240644734171404,
         "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 2.39,
@@ -21334,14 +21334,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-42.01%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.72%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -21471,8 +21471,8 @@
       },
       "chip": {
         "daily_volume_today": 5005250,
-        "foreign_net_today": -1222379,
-        "foreign_pct_of_volume": -0.24421936966185506,
+        "foreign_net_today": -365818,
+        "foreign_pct_of_volume": -0.07308685879826182,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -21594,7 +21594,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-24.42%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.31%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -21796,9 +21796,9 @@
       },
       "chip": {
         "daily_volume_today": 1103405,
-        "foreign_net_today": 275851,
-        "foreign_pct_of_volume": 0.24999977342861415,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 77267,
+        "foreign_pct_of_volume": 0.07002596508081801,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -21919,7 +21919,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+25.00%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+7.00%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -22029,9 +22029,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 515886,
-        "foreign_net_today": -44852,
-        "foreign_pct_of_volume": -0.08694168866765138,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 78442,
+        "foreign_pct_of_volume": 0.15205297294363485,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -22152,8 +22152,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-8.69%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+15.21%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -22262,9 +22262,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 2623456,
-        "foreign_net_today": 350090,
-        "foreign_pct_of_volume": 0.13344611077906396,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 472990,
+        "foreign_pct_of_volume": 0.18029271312345244,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -22385,7 +22385,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+13.34%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+18.03%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -22601,9 +22601,9 @@
       },
       "chip": {
         "daily_volume_today": 3059149,
-        "foreign_net_today": 443100,
-        "foreign_pct_of_volume": 0.1448442034042801,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 466511,
+        "foreign_pct_of_volume": 0.15249698527270167,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -22724,7 +22724,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+14.48%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+15.25%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -22834,9 +22834,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1769318,
-        "foreign_net_today": 41012,
-        "foreign_pct_of_volume": 0.023179552799440235,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -194502,
+        "foreign_pct_of_volume": -0.10993049299221508,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -22957,7 +22957,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+2.32%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-10.99%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -23109,9 +23109,9 @@
       },
       "chip": {
         "daily_volume_today": 1090271,
-        "foreign_net_today": 171358,
-        "foreign_pct_of_volume": 0.15717009807653326,
-        "foreign_streak_days": 4,
+        "foreign_net_today": 1445,
+        "foreign_pct_of_volume": 0.001325358557643008,
+        "foreign_streak_days": 5,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -23232,7 +23232,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=4 \u65e5, \u4f54\u91cf=+15.72%",
+          "detail": "streak=5 \u65e5, \u4f54\u91cf=+0.13%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -23360,9 +23360,9 @@
       },
       "chip": {
         "daily_volume_today": 10854850,
-        "foreign_net_today": 1361868,
-        "foreign_pct_of_volume": 0.12546170605766085,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 556859,
+        "foreign_pct_of_volume": 0.05130047858791231,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -23476,7 +23476,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+12.55%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+5.13%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -23572,11 +23572,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1490744,
-        "foreign_net_today": 35739,
-        "foreign_pct_of_volume": 0.023973935162576537,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -169603,
+        "foreign_pct_of_volume": -0.1137707077808128,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 3.57,
@@ -23688,14 +23688,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+2.40%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.38%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -23805,9 +23805,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 3830050,
-        "foreign_net_today": 601102,
-        "foreign_pct_of_volume": 0.15694364303338076,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -428430,
+        "foreign_pct_of_volume": -0.11186015848357071,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -23928,8 +23928,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+15.69%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.19%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -24056,11 +24056,11 @@
       },
       "chip": {
         "daily_volume_today": 3418173,
-        "foreign_net_today": -446255,
-        "foreign_pct_of_volume": -0.1305536612687538,
+        "foreign_net_today": -668854,
+        "foreign_pct_of_volume": -0.19567587714255538,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 4
       },
       "fundamental": {
         "pb": 1.5,
@@ -24172,14 +24172,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
+          "detail": "streak=4 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.06%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.57%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -24376,9 +24376,9 @@
       },
       "chip": {
         "daily_volume_today": 27128351,
-        "foreign_net_today": 4320183,
-        "foreign_pct_of_volume": 0.15924974577334244,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 1954529,
+        "foreign_pct_of_volume": 0.0720474679791632,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -24499,7 +24499,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+15.92%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+7.20%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -24639,11 +24639,11 @@
       },
       "chip": {
         "daily_volume_today": 2479968,
-        "foreign_net_today": -20280,
-        "foreign_pct_of_volume": -0.008177524871288661,
+        "foreign_net_today": -40746,
+        "foreign_pct_of_volume": -0.016430050710331746,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 2.32,
@@ -24748,14 +24748,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
+          "detail": "streak=1 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.82%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.64%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -24896,11 +24896,11 @@
       },
       "chip": {
         "daily_volume_today": 3078700,
-        "foreign_net_today": -170326,
-        "foreign_pct_of_volume": -0.055324000389774905,
+        "foreign_net_today": -238432,
+        "foreign_pct_of_volume": -0.07744567512261669,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 4.1,
@@ -25012,14 +25012,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.53%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.74%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -25483,9 +25483,9 @@
       },
       "chip": {
         "daily_volume_today": 2161433,
-        "foreign_net_today": 513523,
-        "foreign_pct_of_volume": 0.23758450990615948,
-        "foreign_streak_days": 5,
+        "foreign_net_today": 342221,
+        "foreign_pct_of_volume": 0.15833060751825292,
+        "foreign_streak_days": 6,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -25599,7 +25599,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+23.76%",
+          "detail": "streak=6 \u65e5, \u4f54\u91cf=+15.83%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -26021,11 +26021,11 @@
       "indicators": {
         "big_bull_low": 1210.0,
         "close": 1170.0,
-        "d": 20.76465759866755,
+        "d": 20.93652433584365,
         "d_prev": 26.275387480391768,
         "high_20d": 1735.0,
         "high_5d": 1465.0,
-        "k": 9.743197835219124,
+        "k": 10.258798046747415,
         "k_prev": 12.565616424959835,
         "ma10": 1456.5,
         "ma20": 1471.0,
@@ -26496,9 +26496,9 @@
       },
       "chip": {
         "daily_volume_today": 39942954,
-        "foreign_net_today": 4046786,
-        "foreign_pct_of_volume": 0.10131413915956242,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 8507334,
+        "foreign_pct_of_volume": 0.21298710155488249,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -26619,7 +26619,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+10.13%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+21.30%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -26971,9 +26971,9 @@
       },
       "chip": {
         "daily_volume_today": 24120474,
-        "foreign_net_today": 6826961,
-        "foreign_pct_of_volume": 0.2830359386801437,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 6533390,
+        "foreign_pct_of_volume": 0.2708649092053498,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -27094,7 +27094,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+28.30%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+27.09%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -28445,9 +28445,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 197472,
-        "foreign_net_today": -9388,
-        "foreign_pct_of_volume": -0.04754091719332361,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 19000,
+        "foreign_pct_of_volume": 0.09621617241938098,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -28568,8 +28568,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-4.75%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+9.62%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -28938,9 +28938,9 @@
       },
       "chip": {
         "daily_volume_today": 1788535,
-        "foreign_net_today": -91235,
-        "foreign_pct_of_volume": -0.05101102298808802,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 190888,
+        "foreign_pct_of_volume": 0.10672869135912912,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -29054,8 +29054,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.10%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+10.67%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -29204,9 +29204,9 @@
       },
       "chip": {
         "daily_volume_today": 386284,
-        "foreign_net_today": 2941,
-        "foreign_pct_of_volume": 0.007613569290987977,
-        "foreign_streak_days": 6,
+        "foreign_net_today": 119839,
+        "foreign_pct_of_volume": 0.3102354744177859,
+        "foreign_streak_days": 7,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -29327,7 +29327,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+0.76%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+31.02%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -29491,11 +29491,11 @@
       },
       "chip": {
         "daily_volume_today": 2551368,
-        "foreign_net_today": 280549,
-        "foreign_pct_of_volume": 0.10996022525954703,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 194952,
+        "foreign_pct_of_volume": 0.07641077257377218,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 2
       },
       "fundamental": {
         "pb": 50.99,
@@ -29607,14 +29607,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=2 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+11.00%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+7.64%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -29946,9 +29946,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 69572835,
-        "foreign_net_today": 1304427,
-        "foreign_pct_of_volume": 0.018749085041597054,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 1810048,
+        "foreign_pct_of_volume": 0.026016591101972488,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -30069,7 +30069,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+1.87%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+2.60%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -30473,9 +30473,9 @@
       },
       "chip": {
         "daily_volume_today": 163415,
-        "foreign_net_today": 13790,
-        "foreign_pct_of_volume": 0.0843863782394517,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 56456,
+        "foreign_pct_of_volume": 0.3454762414711012,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -30596,7 +30596,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+8.44%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+34.55%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -31249,9 +31249,9 @@
       },
       "chip": {
         "daily_volume_today": 1129458,
-        "foreign_net_today": 11154,
-        "foreign_pct_of_volume": 0.00987553322035879,
-        "foreign_streak_days": 4,
+        "foreign_net_today": 16228,
+        "foreign_pct_of_volume": 0.014367953478571137,
+        "foreign_streak_days": 5,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -31372,7 +31372,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=4 \u65e5, \u4f54\u91cf=+0.99%",
+          "detail": "streak=5 \u65e5, \u4f54\u91cf=+1.44%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -31512,9 +31512,9 @@
       },
       "chip": {
         "daily_volume_today": 303649,
-        "foreign_net_today": 50206,
-        "foreign_pct_of_volume": 0.16534222078781752,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 12287,
+        "foreign_pct_of_volume": 0.04046448366370382,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -31635,8 +31635,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+16.53%",
-          "passed": true,
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+4.05%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -31775,9 +31775,9 @@
       },
       "chip": {
         "daily_volume_today": 663172,
-        "foreign_net_today": 97770,
-        "foreign_pct_of_volume": 0.14742781661469423,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -11607,
+        "foreign_pct_of_volume": -0.017502246777608223,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -31898,8 +31898,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+14.74%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.75%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -32276,8 +32276,8 @@
       },
       "chip": {
         "daily_volume_today": 637532,
-        "foreign_net_today": -172203,
-        "foreign_pct_of_volume": -0.27010879453894077,
+        "foreign_net_today": -114273,
+        "foreign_pct_of_volume": -0.1792427674218706,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -32399,7 +32399,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.01%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-17.92%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -32527,11 +32527,11 @@
       },
       "chip": {
         "daily_volume_today": 7649754,
-        "foreign_net_today": 215716,
-        "foreign_pct_of_volume": 0.02819907672848042,
-        "foreign_streak_days": 4,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 357098,
+        "foreign_pct_of_volume": 0.04668097823799301,
+        "foreign_streak_days": 5,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.97,
@@ -32636,14 +32636,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=4 \u65e5, \u4f54\u91cf=+2.82%",
+          "detail": "streak=5 \u65e5, \u4f54\u91cf=+4.67%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -32988,11 +32988,11 @@
       },
       "chip": {
         "daily_volume_today": 1514285,
-        "foreign_net_today": -561455,
-        "foreign_pct_of_volume": -0.37077234470393616,
+        "foreign_net_today": -417576,
+        "foreign_pct_of_volume": -0.27575786592352164,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 4
       },
       "fundamental": {
         "pb": 27.44,
@@ -33104,14 +33104,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
+          "detail": "streak=4 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-37.08%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.58%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -33275,11 +33275,11 @@
       },
       "chip": {
         "daily_volume_today": 4540764,
-        "foreign_net_today": 512090,
-        "foreign_pct_of_volume": 0.11277617599152918,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 19258,
+        "foreign_pct_of_volume": 0.004241136513591105,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 7
       },
       "fundamental": {
         "pb": 5.47,
@@ -33391,14 +33391,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
+          "detail": "streak=7 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+11.28%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+0.42%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -33589,9 +33589,9 @@
       },
       "chip": {
         "daily_volume_today": 2789191,
-        "foreign_net_today": 581007,
-        "foreign_pct_of_volume": 0.20830663801797725,
-        "foreign_streak_days": 5,
+        "foreign_net_today": 889789,
+        "foreign_pct_of_volume": 0.3190132909506735,
+        "foreign_streak_days": 6,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -33712,7 +33712,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+20.83%",
+          "detail": "streak=6 \u65e5, \u4f54\u91cf=+31.90%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -34044,11 +34044,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 7411302,
-        "foreign_net_today": -1076205,
-        "foreign_pct_of_volume": -0.14521132724047678,
+        "foreign_net_today": -123536,
+        "foreign_pct_of_volume": -0.016668596152201058,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 4
+        "trust_streak_days": 5
       },
       "fundamental": {
         "pb": 1.29,
@@ -34160,14 +34160,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=4 \u65e5, first_day=False",
+          "detail": "streak=5 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-14.52%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.67%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -34277,9 +34277,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 236161,
-        "foreign_net_today": -66937,
-        "foreign_pct_of_volume": -0.2834379935721817,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 9000,
+        "foreign_pct_of_volume": 0.03810959472563209,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -34393,7 +34393,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-28.34%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+3.81%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -34547,9 +34547,9 @@
       },
       "chip": {
         "daily_volume_today": 15338453,
-        "foreign_net_today": 2155171,
-        "foreign_pct_of_volume": 0.14050771613017296,
-        "foreign_streak_days": 2,
+        "foreign_net_today": -1648229,
+        "foreign_pct_of_volume": -0.10745731658857643,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -34670,8 +34670,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+14.05%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-10.75%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -34780,8 +34780,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 31896653,
-        "foreign_net_today": -3895854,
-        "foreign_pct_of_volume": -0.12213989975688044,
+        "foreign_net_today": -18750,
+        "foreign_pct_of_volume": -0.0005878359713791914,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -34903,7 +34903,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-12.21%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.06%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -35956,11 +35956,11 @@
       },
       "chip": {
         "daily_volume_today": 91967,
-        "foreign_net_today": -50940,
-        "foreign_pct_of_volume": -0.5538943316624442,
+        "foreign_net_today": -15035,
+        "foreign_pct_of_volume": -0.16348255352463384,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 1.66,
@@ -36072,14 +36072,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-55.39%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-16.35%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -36189,9 +36189,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 89211,
-        "foreign_net_today": -2916,
-        "foreign_pct_of_volume": -0.03268655210680297,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 2180,
+        "foreign_pct_of_volume": 0.02443644842003789,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -36312,7 +36312,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.27%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+2.44%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -36479,9 +36479,9 @@
       },
       "chip": {
         "daily_volume_today": 164126,
-        "foreign_net_today": 6657,
-        "foreign_pct_of_volume": 0.04056030123198031,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -4796,
+        "foreign_pct_of_volume": -0.029221451811413182,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -36595,7 +36595,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+4.06%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.92%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -36721,9 +36721,9 @@
       },
       "chip": {
         "daily_volume_today": 77359,
-        "foreign_net_today": -37373,
-        "foreign_pct_of_volume": -0.48311120877984465,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 11000,
+        "foreign_pct_of_volume": 0.1421941855504854,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -36837,8 +36837,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-48.31%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+14.22%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -36933,9 +36933,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 286903,
-        "foreign_net_today": 912,
-        "foreign_pct_of_volume": 0.0031787747078280814,
-        "foreign_streak_days": 6,
+        "foreign_net_today": -33897,
+        "foreign_pct_of_volume": -0.11814794547286017,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -37056,8 +37056,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+0.32%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.81%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -37399,11 +37399,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 7935479,
-        "foreign_net_today": -170057,
-        "foreign_pct_of_volume": -0.02142996030863417,
+        "foreign_net_today": -477921,
+        "foreign_pct_of_volume": -0.06022585404107301,
         "foreign_streak_days": 0,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 5.93,
@@ -37515,14 +37515,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.14%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.02%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -37632,9 +37632,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 699108,
-        "foreign_net_today": 12126,
-        "foreign_pct_of_volume": 0.017344959577061055,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 40566,
+        "foreign_pct_of_volume": 0.058025369470811376,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -37755,8 +37755,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+1.73%",
-          "passed": false,
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+5.80%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -37865,8 +37865,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 180149,
-        "foreign_net_today": -84920,
-        "foreign_pct_of_volume": -0.47138757361961486,
+        "foreign_net_today": -67003,
+        "foreign_pct_of_volume": -0.3719310126617411,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -37988,7 +37988,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-47.14%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-37.19%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -38338,8 +38338,8 @@
       },
       "chip": {
         "daily_volume_today": 205418,
-        "foreign_net_today": -69276,
-        "foreign_pct_of_volume": -0.3372440584564157,
+        "foreign_net_today": -51000,
+        "foreign_pct_of_volume": -0.2482742505525319,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -38461,7 +38461,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-33.72%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-24.83%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -38601,9 +38601,9 @@
       },
       "chip": {
         "daily_volume_today": 303996,
-        "foreign_net_today": -15198,
-        "foreign_pct_of_volume": -0.04999407886945881,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 28099,
+        "foreign_pct_of_volume": 0.092432137264964,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -38717,8 +38717,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.00%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+9.24%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -38867,8 +38867,8 @@
       },
       "chip": {
         "daily_volume_today": 80780,
-        "foreign_net_today": -16000,
-        "foreign_pct_of_volume": -0.19806882891804903,
+        "foreign_net_today": -5000,
+        "foreign_pct_of_volume": -0.06189650903689032,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -38990,7 +38990,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.81%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.19%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -39349,11 +39349,11 @@
       },
       "chip": {
         "daily_volume_today": 6636427,
-        "foreign_net_today": -1221743,
-        "foreign_pct_of_volume": -0.18409650253065393,
+        "foreign_net_today": -3556295,
+        "foreign_pct_of_volume": -0.5358749519884721,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 4
       },
       "fundamental": {
         "pb": 0.97,
@@ -39458,14 +39458,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
+          "detail": "streak=4 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-18.41%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-53.59%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -39641,9 +39641,9 @@
       },
       "chip": {
         "daily_volume_today": 27322741,
-        "foreign_net_today": 8273750,
-        "foreign_pct_of_volume": 0.302815519131115,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 6711760,
+        "foreign_pct_of_volume": 0.24564738947677323,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -39764,7 +39764,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+30.28%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+24.56%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -39874,9 +39874,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 609255,
-        "foreign_net_today": 162200,
-        "foreign_pct_of_volume": 0.2662267851720544,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -108354,
+        "foreign_pct_of_volume": -0.1778467144299185,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -39997,8 +39997,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+26.62%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-17.78%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -40127,9 +40127,9 @@
       },
       "chip": {
         "daily_volume_today": 1568354,
-        "foreign_net_today": 26848,
-        "foreign_pct_of_volume": 0.017118584197190177,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 447631,
+        "foreign_pct_of_volume": 0.28541451738574325,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -40243,8 +40243,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+1.71%",
-          "passed": false,
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+28.54%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -40339,9 +40339,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 166654,
-        "foreign_net_today": 117416,
-        "foreign_pct_of_volume": 0.7045495457654781,
-        "foreign_streak_days": 5,
+        "foreign_net_today": -16925,
+        "foreign_pct_of_volume": -0.10155771838659738,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -40462,8 +40462,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+70.45%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-10.16%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -41016,8 +41016,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 237769,
-        "foreign_net_today": -8053,
-        "foreign_pct_of_volume": -0.0338690073138214,
+        "foreign_net_today": -13682,
+        "foreign_pct_of_volume": -0.05754324575533396,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -41139,7 +41139,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.39%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-5.75%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -41249,9 +41249,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1257185,
-        "foreign_net_today": 474924,
-        "foreign_pct_of_volume": 0.3777677907388332,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 95445,
+        "foreign_pct_of_volume": 0.07591961405839236,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -41372,7 +41372,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+37.78%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+7.59%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -41500,9 +41500,9 @@
       },
       "chip": {
         "daily_volume_today": 380771,
-        "foreign_net_today": 154567,
-        "foreign_pct_of_volume": 0.40593164920647845,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 95581,
+        "foreign_pct_of_volume": 0.2510196417269172,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -41623,7 +41623,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+40.59%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+25.10%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -41973,8 +41973,8 @@
       },
       "chip": {
         "daily_volume_today": 314950,
-        "foreign_net_today": -31292,
-        "foreign_pct_of_volume": -0.09935545324654707,
+        "foreign_net_today": -24705,
+        "foreign_pct_of_volume": -0.07844102238450548,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -42096,7 +42096,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.94%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.84%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -42802,9 +42802,9 @@
       },
       "chip": {
         "daily_volume_today": 2797884,
-        "foreign_net_today": 626268,
-        "foreign_pct_of_volume": 0.22383629914606895,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -103433,
+        "foreign_pct_of_volume": -0.03696829461121333,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -42918,8 +42918,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+22.38%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.70%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -42980,7 +42980,7 @@
           "weight": 0.0
         }
       ],
-      "score": 3.31,
+      "score": 2.81,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -43068,11 +43068,11 @@
       },
       "chip": {
         "daily_volume_today": 679545,
-        "foreign_net_today": 18185,
-        "foreign_pct_of_volume": 0.02676055301709232,
-        "foreign_streak_days": 1,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": -131452,
+        "foreign_pct_of_volume": -0.19344119962622047,
+        "foreign_streak_days": 0,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 3.24,
@@ -43184,14 +43184,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+2.68%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.34%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -43520,9 +43520,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 2616175,
-        "foreign_net_today": 544163,
-        "foreign_pct_of_volume": 0.2079994648676025,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -252270,
+        "foreign_pct_of_volume": -0.09642703565319598,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -43643,8 +43643,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+20.80%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.64%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -44467,9 +44467,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1078381,
-        "foreign_net_today": -644461,
-        "foreign_pct_of_volume": -0.597619023332199,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 197742,
+        "foreign_pct_of_volume": 0.18336932865100553,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -44590,8 +44590,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-59.76%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+18.34%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -44700,11 +44700,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 773713,
-        "foreign_net_today": -210256,
-        "foreign_pct_of_volume": -0.27174934374890947,
-        "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 73617,
+        "foreign_pct_of_volume": 0.09514768396033155,
+        "foreign_streak_days": 1,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 1.49,
@@ -44809,15 +44809,15 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-27.17%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+9.51%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -45187,8 +45187,8 @@
       },
       "chip": {
         "daily_volume_today": 616087,
-        "foreign_net_today": -23424,
-        "foreign_pct_of_volume": -0.03802060423284374,
+        "foreign_net_today": -50539,
+        "foreign_pct_of_volume": -0.08203224544585423,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -45310,7 +45310,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.80%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-8.20%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -45438,9 +45438,9 @@
       },
       "chip": {
         "daily_volume_today": 582059,
-        "foreign_net_today": 21928,
-        "foreign_pct_of_volume": 0.03767315684492466,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 126356,
+        "foreign_pct_of_volume": 0.21708452235941716,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -45554,8 +45554,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+3.77%",
-          "passed": false,
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+21.71%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -45944,11 +45944,11 @@
       },
       "chip": {
         "daily_volume_today": 3788719,
-        "foreign_net_today": -231374,
-        "foreign_pct_of_volume": -0.061069189876578334,
+        "foreign_net_today": -365211,
+        "foreign_pct_of_volume": -0.09639432219702754,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 1
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 2.39,
@@ -46060,14 +46060,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.11%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.64%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -46177,11 +46177,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 5359696,
-        "foreign_net_today": -42248,
-        "foreign_pct_of_volume": -0.007882536621480024,
-        "foreign_streak_days": 0,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": 703284,
+        "foreign_pct_of_volume": 0.1312171436588941,
+        "foreign_streak_days": 1,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 2.4,
@@ -46293,15 +46293,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.79%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+13.12%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -46410,8 +46410,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 2626088,
-        "foreign_net_today": -316799,
-        "foreign_pct_of_volume": -0.12063533286013264,
+        "foreign_net_today": -31852,
+        "foreign_pct_of_volume": -0.01212906802818489,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -46533,7 +46533,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-12.06%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.21%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -46913,9 +46913,9 @@
       },
       "chip": {
         "daily_volume_today": 646480,
-        "foreign_net_today": 34081,
-        "foreign_pct_of_volume": 0.05271779482737285,
-        "foreign_streak_days": 5,
+        "foreign_net_today": -107831,
+        "foreign_pct_of_volume": -0.16679711669347852,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -47036,8 +47036,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+5.27%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-16.68%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -47098,7 +47098,7 @@
           "weight": 0.0
         }
       ],
-      "score": 8.015,
+      "score": 7.515,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -47440,11 +47440,11 @@
       },
       "chip": {
         "daily_volume_today": 23432330,
-        "foreign_net_today": -456819,
-        "foreign_pct_of_volume": -0.01949524439097606,
+        "foreign_net_today": -594888,
+        "foreign_pct_of_volume": -0.025387488141384147,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 7
       },
       "fundamental": {
         "pb": 2.55,
@@ -47556,14 +47556,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
+          "detail": "streak=7 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.95%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.54%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -47691,11 +47691,11 @@
       },
       "chip": {
         "daily_volume_today": 352767,
-        "foreign_net_today": 27067,
-        "foreign_pct_of_volume": 0.07672769845251966,
-        "foreign_streak_days": 4,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": -38727,
+        "foreign_pct_of_volume": -0.10978067676398302,
+        "foreign_streak_days": 0,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 7.18,
@@ -47807,15 +47807,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=4 \u65e5, \u4f54\u91cf=+7.67%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-10.98%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -47990,11 +47990,11 @@
       },
       "chip": {
         "daily_volume_today": 729950,
-        "foreign_net_today": 146544,
-        "foreign_pct_of_volume": 0.20075895609288308,
-        "foreign_streak_days": 1,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": -181625,
+        "foreign_pct_of_volume": -0.24881841222001508,
+        "foreign_streak_days": 0,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 1.82,
@@ -48106,15 +48106,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+20.08%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-24.88%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -48265,11 +48265,11 @@
       },
       "chip": {
         "daily_volume_today": 1935997,
-        "foreign_net_today": 181820,
-        "foreign_pct_of_volume": 0.09391543478631424,
-        "foreign_streak_days": 4,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": -179588,
+        "foreign_pct_of_volume": -0.09276254043782092,
+        "foreign_streak_days": 0,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 2.8,
@@ -48381,15 +48381,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=4 \u65e5, \u4f54\u91cf=+9.39%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.28%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -48498,8 +48498,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 230037,
-        "foreign_net_today": -30822,
-        "foreign_pct_of_volume": -0.1339871411990245,
+        "foreign_net_today": -14442,
+        "foreign_pct_of_volume": -0.06278120476271208,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -48621,7 +48621,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.40%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.28%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -48731,9 +48731,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1418295,
-        "foreign_net_today": 197399,
-        "foreign_pct_of_volume": 0.13918049488999115,
-        "foreign_streak_days": 5,
+        "foreign_net_today": 209523,
+        "foreign_pct_of_volume": 0.14772878702949668,
+        "foreign_streak_days": 6,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -48854,7 +48854,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+13.92%",
+          "detail": "streak=6 \u65e5, \u4f54\u91cf=+14.77%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -49030,11 +49030,11 @@
       },
       "chip": {
         "daily_volume_today": 1902307,
-        "foreign_net_today": -489438,
-        "foreign_pct_of_volume": -0.25728654733436823,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 143803,
+        "foreign_pct_of_volume": 0.07559400244019499,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 12.25,
@@ -49146,15 +49146,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-25.73%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+7.56%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -49305,11 +49305,11 @@
       },
       "chip": {
         "daily_volume_today": 1103744,
-        "foreign_net_today": -17811,
-        "foreign_pct_of_volume": -0.01613689406239128,
+        "foreign_net_today": -17906,
+        "foreign_pct_of_volume": -0.01622296474544822,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 4
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 2.52,
@@ -49421,14 +49421,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=4 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.61%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-1.62%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -49895,9 +49895,9 @@
       },
       "chip": {
         "daily_volume_today": 208557,
-        "foreign_net_today": -936,
-        "foreign_pct_of_volume": -0.004487981702843827,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 8824,
+        "foreign_pct_of_volume": 0.04230977622424565,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -50018,7 +50018,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-0.45%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+4.23%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -50194,9 +50194,9 @@
       },
       "chip": {
         "daily_volume_today": 19982957,
-        "foreign_net_today": 13484303,
-        "foreign_pct_of_volume": 0.6747901724454494,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 9436117,
+        "foreign_pct_of_volume": 0.47220824225363645,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -50310,7 +50310,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+67.48%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+47.22%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -50664,11 +50664,11 @@
       },
       "chip": {
         "daily_volume_today": 609496,
-        "foreign_net_today": 48569,
-        "foreign_pct_of_volume": 0.0796871513512804,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 192477,
+        "foreign_pct_of_volume": 0.3157969863625028,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 11.49,
@@ -50780,14 +50780,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+7.97%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+31.58%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -50967,11 +50967,11 @@
       },
       "chip": {
         "daily_volume_today": 1085127,
-        "foreign_net_today": -262965,
-        "foreign_pct_of_volume": -0.242335689739542,
+        "foreign_net_today": -241659,
+        "foreign_pct_of_volume": -0.2227011216198657,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 6
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 6.09,
@@ -51083,14 +51083,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=6 \u65e5, first_day=False",
-          "passed": true,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.75,
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-24.23%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-22.27%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -51234,9 +51234,9 @@
       },
       "chip": {
         "daily_volume_today": 3493780,
-        "foreign_net_today": 1177426,
-        "foreign_pct_of_volume": 0.33700633697599736,
-        "foreign_streak_days": 6,
+        "foreign_net_today": 1272937,
+        "foreign_pct_of_volume": 0.36434377665451173,
+        "foreign_streak_days": 7,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -51357,7 +51357,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+33.70%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+36.43%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -52173,8 +52173,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 505189,
-        "foreign_net_today": -124072,
-        "foreign_pct_of_volume": -0.24559521288072383,
+        "foreign_net_today": -114880,
+        "foreign_pct_of_volume": -0.22740004236038394,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -52296,7 +52296,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-24.56%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-22.74%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -52909,11 +52909,11 @@
       },
       "chip": {
         "daily_volume_today": 2599042,
-        "foreign_net_today": 373774,
-        "foreign_pct_of_volume": 0.14381222004107666,
-        "foreign_streak_days": 2,
-        "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "foreign_net_today": 265240,
+        "foreign_pct_of_volume": 0.10205298721605884,
+        "foreign_streak_days": 3,
+        "trust_buy_first_day": true,
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 4.34,
@@ -53025,14 +53025,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
-          "passed": false,
-          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "detail": "streak=1 \u65e5, first_day=True",
+          "passed": true,
+          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
+          "score": 1.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+14.38%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+10.21%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -53160,9 +53160,9 @@
       },
       "chip": {
         "daily_volume_today": 217944,
-        "foreign_net_today": 77697,
-        "foreign_pct_of_volume": 0.35649983481995373,
-        "foreign_streak_days": 6,
+        "foreign_net_today": 59304,
+        "foreign_pct_of_volume": 0.27210659618984695,
+        "foreign_streak_days": 7,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -53283,7 +53283,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+35.65%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+27.21%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -53411,9 +53411,9 @@
       },
       "chip": {
         "daily_volume_today": 4450246,
-        "foreign_net_today": 968794,
-        "foreign_pct_of_volume": 0.21769448250725915,
-        "foreign_streak_days": 2,
+        "foreign_net_today": 858231,
+        "foreign_pct_of_volume": 0.19285023794190254,
+        "foreign_streak_days": 3,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -53527,7 +53527,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=2 \u65e5, \u4f54\u91cf=+21.77%",
+          "detail": "streak=3 \u65e5, \u4f54\u91cf=+19.29%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -53863,11 +53863,11 @@
       },
       "chip": {
         "daily_volume_today": 303075,
-        "foreign_net_today": -248548,
-        "foreign_pct_of_volume": -0.8200874371030273,
+        "foreign_net_today": -53466,
+        "foreign_pct_of_volume": -0.17641177926255877,
         "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 7.93,
@@ -53972,14 +53972,14 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-82.01%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-17.64%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -54041,7 +54041,7 @@
           "weight": 0.0
         }
       ],
-      "score": 0.5450000000000004,
+      "score": 0.0,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -54567,8 +54567,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 2544981,
-        "foreign_net_today": -79858,
-        "foreign_pct_of_volume": -0.031378623258876984,
+        "foreign_net_today": -340216,
+        "foreign_pct_of_volume": -0.1336811551834768,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -54690,7 +54690,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.14%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.37%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -54800,9 +54800,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 1309632,
-        "foreign_net_today": 176703,
-        "foreign_pct_of_volume": 0.13492568904852661,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 136539,
+        "foreign_pct_of_volume": 0.10425753188682012,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -54923,7 +54923,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+13.49%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+10.43%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -55033,11 +55033,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 101533,
-        "foreign_net_today": -36000,
-        "foreign_pct_of_volume": -0.3545645258191918,
+        "foreign_net_today": -55882,
+        "foreign_pct_of_volume": -0.5503826342174466,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 3
+        "trust_streak_days": 4
       },
       "fundamental": {
         "pb": 0.78,
@@ -55149,14 +55149,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=3 \u65e5, first_day=False",
+          "detail": "streak=4 \u65e5, first_day=False",
           "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-35.46%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-55.04%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -55296,8 +55296,8 @@
       },
       "chip": {
         "daily_volume_today": 45317342,
-        "foreign_net_today": -3621894,
-        "foreign_pct_of_volume": -0.07992291339593571,
+        "foreign_net_today": -1402212,
+        "foreign_pct_of_volume": -0.030942061871148577,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -55412,7 +55412,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-7.99%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.09%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -55538,11 +55538,11 @@
       },
       "chip": {
         "daily_volume_today": 723336,
-        "foreign_net_today": 89704,
-        "foreign_pct_of_volume": 0.12401428934824203,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 63955,
+        "foreign_pct_of_volume": 0.08841672473096873,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
-        "trust_streak_days": 0
+        "trust_streak_days": 1
       },
       "fundamental": {
         "pb": 4.46,
@@ -55654,14 +55654,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=0 \u65e5, first_day=False",
+          "detail": "streak=1 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+12.40%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+8.84%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -55771,9 +55771,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 554356,
-        "foreign_net_today": 27896,
-        "foreign_pct_of_volume": 0.05032145408365743,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -75084,
+        "foreign_pct_of_volume": -0.13544364992892655,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -55894,8 +55894,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+5.03%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-13.54%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -56034,9 +56034,9 @@
       },
       "chip": {
         "daily_volume_today": 2087180,
-        "foreign_net_today": 680222,
-        "foreign_pct_of_volume": 0.3259048093599977,
-        "foreign_streak_days": 6,
+        "foreign_net_today": 598358,
+        "foreign_pct_of_volume": 0.28668250941461687,
+        "foreign_streak_days": 7,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -56157,7 +56157,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+32.59%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+28.67%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -56507,8 +56507,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 293271,
-        "foreign_net_today": -42350,
-        "foreign_pct_of_volume": -0.14440568620831926,
+        "foreign_net_today": -6737,
+        "foreign_pct_of_volume": -0.022971926989030625,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -56630,7 +56630,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-14.44%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.30%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -56758,9 +56758,9 @@
       },
       "chip": {
         "daily_volume_today": 2102622,
-        "foreign_net_today": 651201,
-        "foreign_pct_of_volume": 0.3097090204516076,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 587181,
+        "foreign_pct_of_volume": 0.2792613222918813,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -56881,7 +56881,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+30.97%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+27.93%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -56991,9 +56991,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 25057,
-        "foreign_net_today": 6000,
-        "foreign_pct_of_volume": 0.23945404477790638,
-        "foreign_streak_days": 5,
+        "foreign_net_today": 9000,
+        "foreign_pct_of_volume": 0.35918106716685955,
+        "foreign_streak_days": 6,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -57107,7 +57107,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=5 \u65e5, \u4f54\u91cf=+23.95%",
+          "detail": "streak=6 \u65e5, \u4f54\u91cf=+35.92%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -57203,8 +57203,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 6293180,
-        "foreign_net_today": -594562,
-        "foreign_pct_of_volume": -0.0944771959486301,
+        "foreign_net_today": -727801,
+        "foreign_pct_of_volume": -0.11564916306223563,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -57326,7 +57326,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.45%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-11.56%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -57436,9 +57436,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 110428,
-        "foreign_net_today": -26771,
-        "foreign_pct_of_volume": -0.2424294562973159,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 9211,
+        "foreign_pct_of_volume": 0.08341181584380773,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -57559,8 +57559,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-24.24%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+8.34%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -57909,9 +57909,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 215985,
-        "foreign_net_today": 1782,
-        "foreign_pct_of_volume": 0.00825057295645531,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -5771,
+        "foreign_pct_of_volume": -0.026719448109822443,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -58032,7 +58032,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+0.83%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.67%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -58434,11 +58434,11 @@
       },
       "chip": {
         "daily_volume_today": 1222203,
-        "foreign_net_today": -233913,
-        "foreign_pct_of_volume": -0.19138637362205788,
+        "foreign_net_today": -250358,
+        "foreign_pct_of_volume": -0.20484158523584053,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 6.26,
@@ -58550,14 +58550,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-19.14%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-20.48%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -58619,7 +58619,7 @@
           "weight": 0.0
         }
       ],
-      "score": 4.265,
+      "score": 5.015,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -58889,9 +58889,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 23138310,
-        "foreign_net_today": -534261,
-        "foreign_pct_of_volume": -0.02308988858736874,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 416254,
+        "foreign_pct_of_volume": 0.017989818616830702,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -59012,7 +59012,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-2.31%",
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+1.80%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -59140,9 +59140,9 @@
       },
       "chip": {
         "daily_volume_today": 1381365,
-        "foreign_net_today": 98662,
-        "foreign_pct_of_volume": 0.07142355568586145,
-        "foreign_streak_days": 1,
+        "foreign_net_today": 282333,
+        "foreign_pct_of_volume": 0.20438696506716184,
+        "foreign_streak_days": 2,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -59263,7 +59263,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+7.14%",
+          "detail": "streak=2 \u65e5, \u4f54\u91cf=+20.44%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -59391,9 +59391,9 @@
       },
       "chip": {
         "daily_volume_today": 325376,
-        "foreign_net_today": 55081,
-        "foreign_pct_of_volume": 0.1692841512588513,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -12835,
+        "foreign_pct_of_volume": -0.03944667092840283,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -59507,8 +59507,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+16.93%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.94%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -59621,9 +59621,9 @@
       },
       "chip": {
         "daily_volume_today": 314518,
-        "foreign_net_today": -38874,
-        "foreign_pct_of_volume": -0.12359864936188072,
-        "foreign_streak_days": 0,
+        "foreign_net_today": 36973,
+        "foreign_pct_of_volume": 0.11755448018873324,
+        "foreign_streak_days": 1,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -59737,8 +59737,8 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-12.36%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+11.76%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -59833,11 +59833,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 914950,
-        "foreign_net_today": -93646,
-        "foreign_pct_of_volume": -0.10235094813924259,
-        "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 122390,
+        "foreign_pct_of_volume": 0.13376687250669436,
+        "foreign_streak_days": 1,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 7.27,
@@ -59949,15 +59949,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-10.24%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+13.38%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -60018,7 +60018,7 @@
           "weight": 0.0
         }
       ],
-      "score": 1.8975,
+      "score": 1.3975,
       "score_regime": {
         "as_of": "2026-12-15",
         "benchmark": "0050.TW",
@@ -60306,9 +60306,9 @@
       },
       "chip": {
         "daily_volume_today": 20746139,
-        "foreign_net_today": 5708417,
-        "foreign_pct_of_volume": 0.275155632573367,
-        "foreign_streak_days": 6,
+        "foreign_net_today": 4382471,
+        "foreign_pct_of_volume": 0.21124272810473313,
+        "foreign_streak_days": 7,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -60429,7 +60429,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=6 \u65e5, \u4f54\u91cf=+27.52%",
+          "detail": "streak=7 \u65e5, \u4f54\u91cf=+21.12%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -60805,8 +60805,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 158951,
-        "foreign_net_today": -10164,
-        "foreign_pct_of_volume": -0.06394423438669779,
+        "foreign_net_today": -6921,
+        "foreign_pct_of_volume": -0.04354172040440136,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -60928,7 +60928,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-6.39%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-4.35%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -61522,8 +61522,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 504388,
-        "foreign_net_today": -242737,
-        "foreign_pct_of_volume": -0.4812505452151915,
+        "foreign_net_today": -117321,
+        "foreign_pct_of_volume": -0.23260069628936453,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -61645,7 +61645,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-48.13%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-23.26%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -61755,8 +61755,8 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 750588,
-        "foreign_net_today": -258834,
-        "foreign_pct_of_volume": -0.3448416441509856,
+        "foreign_net_today": -25725,
+        "foreign_pct_of_volume": -0.03427312986618491,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -61878,7 +61878,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-34.48%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-3.43%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -62006,9 +62006,9 @@
       },
       "chip": {
         "daily_volume_today": 8141729,
-        "foreign_net_today": 137940,
-        "foreign_pct_of_volume": 0.016942347258180664,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -768612,
+        "foreign_pct_of_volume": -0.09440402646661415,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -62129,7 +62129,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+1.69%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.44%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -62461,9 +62461,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 663239,
-        "foreign_net_today": 32884,
-        "foreign_pct_of_volume": 0.04958092030173135,
-        "foreign_streak_days": 4,
+        "foreign_net_today": 59531,
+        "foreign_pct_of_volume": 0.08975799070923152,
+        "foreign_streak_days": 5,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -62584,7 +62584,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=4 \u65e5, \u4f54\u91cf=+4.96%",
+          "detail": "streak=5 \u65e5, \u4f54\u91cf=+8.98%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -62694,9 +62694,9 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 495792,
-        "foreign_net_today": 29943,
-        "foreign_pct_of_volume": 0.06039427824571594,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 24638,
+        "foreign_pct_of_volume": 0.04969422661115952,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
       },
@@ -62817,7 +62817,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+6.04%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+4.97%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -63419,11 +63419,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 3090715,
-        "foreign_net_today": -297084,
-        "foreign_pct_of_volume": -0.09612144762619652,
-        "foreign_streak_days": 0,
-        "trust_buy_first_day": true,
-        "trust_streak_days": 1
+        "foreign_net_today": 383534,
+        "foreign_pct_of_volume": 0.12409232167961136,
+        "foreign_streak_days": 1,
+        "trust_buy_first_day": false,
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 19.24,
@@ -63528,15 +63528,15 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, first_day=True",
-          "passed": true,
-          "rule": "\u6295\u4fe1\u8cb7\u9032\u7b2c\u4e00\u5929",
-          "score": 1.0,
+          "detail": "streak=0 \u65e5, first_day=False",
+          "passed": false,
+          "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
+          "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-9.61%",
-          "passed": false,
+          "detail": "streak=1 \u65e5, \u4f54\u91cf=+12.41%",
+          "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -63649,11 +63649,11 @@
       },
       "chip": {
         "daily_volume_today": 8318585,
-        "foreign_net_today": 507018,
-        "foreign_pct_of_volume": 0.06095002936196481,
-        "foreign_streak_days": 1,
+        "foreign_net_today": -3459280,
+        "foreign_pct_of_volume": -0.4158495705699948,
+        "foreign_streak_days": 0,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 0
       },
       "fundamental": {
         "pb": 0.35,
@@ -63765,15 +63765,15 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
+          "detail": "streak=0 \u65e5, first_day=False",
           "passed": false,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
           "score": 0.0,
           "weight": 1.0
         },
         {
-          "detail": "streak=1 \u65e5, \u4f54\u91cf=+6.10%",
-          "passed": true,
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-41.58%",
+          "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
         },
@@ -63882,11 +63882,11 @@
       "analyst": null,
       "chip": {
         "daily_volume_today": 921586,
-        "foreign_net_today": 334398,
-        "foreign_pct_of_volume": 0.36285056413617395,
-        "foreign_streak_days": 3,
+        "foreign_net_today": 26938,
+        "foreign_pct_of_volume": 0.02923004472724195,
+        "foreign_streak_days": 4,
         "trust_buy_first_day": false,
-        "trust_streak_days": 2
+        "trust_streak_days": 3
       },
       "fundamental": {
         "pb": 2.18,
@@ -63998,14 +63998,14 @@
           "weight": 0.75
         },
         {
-          "detail": "streak=2 \u65e5, first_day=False",
-          "passed": false,
+          "detail": "streak=3 \u65e5, first_day=False",
+          "passed": true,
           "rule": "\u6295\u4fe1\u9023\u7e8c\u8cb7\u8d85 \u2265 3 \u65e5",
-          "score": 0.0,
+          "score": 0.75,
           "weight": 1.0
         },
         {
-          "detail": "streak=3 \u65e5, \u4f54\u91cf=+36.29%",
+          "detail": "streak=4 \u65e5, \u4f54\u91cf=+2.92%",
           "passed": true,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
@@ -64145,8 +64145,8 @@
       },
       "chip": {
         "daily_volume_today": 381307,
-        "foreign_net_today": -47280,
-        "foreign_pct_of_volume": -0.12399457654855536,
+        "foreign_net_today": -134640,
+        "foreign_pct_of_volume": -0.353101306821013,
         "foreign_streak_days": 0,
         "trust_buy_first_day": false,
         "trust_streak_days": 0
@@ -64261,7 +64261,7 @@
           "weight": 1.0
         },
         {
-          "detail": "streak=0 \u65e5, \u4f54\u91cf=-12.40%",
+          "detail": "streak=0 \u65e5, \u4f54\u91cf=-35.31%",
           "passed": false,
           "rule": "\u5916\u8cc7\u5927\u8cb7 (>5% \u91cf \u6216 \u90233\u65e5\u8cb7\u8d85)",
           "weight": 0.5
