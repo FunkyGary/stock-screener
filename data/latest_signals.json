@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-22T17:57:53.475662+00:00",
+  "generated_at": "2026-12-23T01:27:30.013221+00:00",
   "last_run": {
     "tw": "2026-12-22T17:57:53.475662+00:00",
     "tw_eod": "2026-12-22T17:57:53.475662+00:00",
     "tw_intraday": "2026-10-21T04:19:39.406345+00:00",
-    "us": "2026-12-22T03:55:23.209543+00:00",
-    "us_eod": "2026-12-22T03:55:23.209543+00:00",
+    "us": "2026-12-23T01:27:30.013221+00:00",
+    "us_eod": "2026-12-23T01:27:30.013221+00:00",
     "us_intraday": "2026-08-31T02:38:16.095797+00:00"
   },
   "market_regime": {
-    "generated_at": "2026-12-22T17:59:37.579244+00:00",
+    "generated_at": "2026-12-23T01:29:38.085304+00:00",
     "markets": {
       "tw": {
         "indexes": [
           {
             "above_all_mas": false,
-            "as_of": "2026-12-21",
-            "close": 39520.69140625,
+            "as_of": "2026-12-23",
+            "close": 38396.19140625,
             "indicators": {
               "big_bull_low": null,
-              "close": 39520.69140625,
-              "d": 41.747407726882045,
-              "d_prev": 31.0814239466492,
+              "close": 38396.19140625,
+              "d": 50.108839493228956,
+              "d_prev": 41.747407726882045,
               "high_20d": 42043.08984375,
               "high_5d": 39520.69140625,
-              "k": 63.07937528734772,
-              "k_prev": 45.67187110143493,
-              "ma10": 37952.666015625,
-              "ma20": 39105.4380859375,
-              "ma240": 40396.08411458333,
-              "ma5": 37838.77578125,
-              "macd": -1047.422598681027,
-              "macd_hist": 191.29204737636428,
-              "macd_prev": -1236.8126412939528,
-              "macd_signal": -1238.7146460573913,
-              "macd_signal_prev": -1286.5376579014824,
+              "k": 66.83170302592278,
+              "k_prev": 63.07937528734772,
+              "ma10": 37894.604296875,
+              "ma20": 39019.130078125,
+              "ma240": 40438.10795084635,
+              "ma5": 38297.60234375,
+              "macd": -976.8073504950589,
+              "macd_hist": 209.5258364498659,
+              "macd_prev": -1047.422598681027,
+              "macd_signal": -1186.3331869449248,
+              "macd_signal_prev": -1238.7146460573913,
               "obv": 255858700.0,
-              "obv_ma20": 240358315.0,
-              "obv_ma5": 246624100.0,
-              "pct_of_high_20d": 0.9400044467027922,
-              "prev2_low": 37487.8515625,
-              "prev_3d_low": 34847.87890625,
+              "obv_ma20": 241499460.0,
+              "obv_ma5": 250294820.0,
+              "pct_of_high_20d": 0.9132580775805625,
+              "prev2_low": 38131.2890625,
+              "prev_3d_low": 37487.8515625,
               "prev_5d_low": 34847.87890625,
-              "prev_close": 38437.37890625,
+              "prev_close": 39520.69140625,
               "prev_high_20d": 42043.08984375,
-              "prev_ma10": 37889.225,
-              "prev_ma20": 38969.998046875,
-              "prev_ma240": 40348.70473632812,
-              "prev_ma5": 37340.271875,
+              "prev_ma10": 37952.666015625,
+              "prev_ma20": 39105.4380859375,
+              "prev_ma240": 40396.08411458333,
+              "prev_ma5": 37838.77578125,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": 0.07358494049774178,
+              "return_20d": -0.043022407436939525,
               "same_time_vol_ratio": null,
-              "today_return": 0.028183828627915464,
-              "vol_ratio": 1.1012742198873182,
-              "volume": 4225000.0,
+              "today_return": -0.028453449572548917,
+              "vol_ratio": 0.0,
+              "volume": 0.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 37952.666015625,
-            "ma20": 39105.4380859375,
-            "ma240": 40396.08411458333,
-            "ma5": 37838.77578125,
+            "ma10": 37894.604296875,
+            "ma20": 39019.130078125,
+            "ma240": 40438.10795084635,
+            "ma5": 38297.60234375,
             "name": "\u52a0\u6b0a\u6307\u6578",
             "status": "ok",
             "symbol": "^TWII",
-            "today_return": 0.028183828627915464
+            "today_return": -0.028453449572548917
           },
           {
             "error": "no OHLCV data for ^TWOII",
@@ -76,21 +76,21 @@
           }
         ],
         "strategy": {
-          "as_of": "2026-12-18",
+          "as_of": "2026-12-23",
           "benchmark": "0050.TW",
           "benchmark_name": "\u5143\u5927\u53f0\u706350",
-          "close": 90.0,
-          "drawdown_120d": -0.22746781115879833,
+          "close": 89.8499984741211,
+          "drawdown_120d": -0.22875537790453992,
           "label": "\u7a7a\u982d / \u6025\u8dcc",
-          "ma10": 88.9150001525879,
-          "ma20": 91.75500030517578,
-          "ma240": 93.58666653633118,
-          "ma5": 87.7,
-          "ma60": 101.07333323160807,
+          "ma10": 88.73499984741211,
+          "ma20": 91.89750022888184,
+          "ma240": 93.69562486012777,
+          "ma5": 88.25999908447265,
+          "ma60": 100.7066665649414,
           "market": "tw",
-          "prev_ma5": 86.93000030517578,
+          "prev_ma5": 87.7,
           "reason": "0050.TW \u8ddd 120 \u65e5\u9ad8\u9ede\u56de\u64a4\u9054 12% \u4ee5\u4e0a\uff0c\u4fdd\u7559\u73fe\u91d1\u3001\u964d\u4f4e\u8ffd\u50f9\u3002",
-          "return_60d": -0.1917377527318337,
+          "return_60d": -0.19669200089520045,
           "strategy": "bear_crash",
           "thresholds": {
             "bear_downtrend_close_below_ma240": true,
@@ -103,31 +103,31 @@
       "us": {
         "indexes": [
           {
-            "above_all_mas": false,
+            "above_all_mas": true,
             "as_of": "2026-12-22",
-            "close": 7290.22021484375,
+            "close": 7318.06982421875,
             "indicators": {
               "big_bull_low": 4948.43017578125,
-              "close": 7290.22021484375,
-              "d": 56.948155555748016,
+              "close": 7318.06982421875,
+              "d": 57.59180364423642,
               "d_prev": 48.27911247710366,
               "high_20d": 7405.97998046875,
               "high_5d": 7349.16015625,
-              "k": 74.28624171303676,
+              "k": 76.21718597850197,
               "k_prev": 69.38028863466204,
-              "ma10": 7136.0240234375,
-              "ma20": 7218.722998046875,
-              "ma240": 7303.907383219401,
-              "ma5": 7222.278125,
-              "macd": -55.38644040181134,
-              "macd_hist": 31.355697849795774,
+              "ma10": 7138.808984375,
+              "ma20": 7220.115478515625,
+              "ma240": 7304.0234232584635,
+              "ma5": 7227.848046875,
+              "macd": -53.164819141128646,
+              "macd_hist": 33.13299485834193,
               "macd_prev": -68.6265564317464,
-              "macd_signal": -86.74213825160712,
+              "macd_signal": -86.29781399947058,
               "macd_signal_prev": -94.58106271405606,
-              "obv": 200261004000.0,
-              "obv_ma20": 182816201700.0,
-              "obv_ma5": 193215006800.0,
-              "pct_of_high_20d": 0.9843694195865659,
+              "obv": 198634434000.0,
+              "obv_ma20": 182734873200.0,
+              "obv_ma5": 192889692800.0,
+              "pct_of_high_20d": 0.988129841495408,
               "prev2_low": 7181.06005859375,
               "prev_3d_low": 7055.47021484375,
               "prev_5d_low": 6885.91015625,
@@ -139,50 +139,50 @@
               "prev_ma5": 7142.92607421875,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": 0.007330253889493488,
+              "return_20d": 0.011178389234612673,
               "same_time_vol_ratio": null,
-              "today_return": -0.008019956043021526,
-              "vol_ratio": 0.19555630448021985,
-              "volume": 1052356000.0,
+              "today_return": -0.004230460538379943,
+              "vol_ratio": 0.4904056324944755,
+              "volume": 2678926000.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 7136.0240234375,
-            "ma20": 7218.722998046875,
-            "ma240": 7303.907383219401,
-            "ma5": 7222.278125,
+            "ma10": 7138.808984375,
+            "ma20": 7220.115478515625,
+            "ma240": 7304.0234232584635,
+            "ma5": 7227.848046875,
             "name": "S&P 500",
             "status": "ok",
             "symbol": "^GSPC",
-            "today_return": -0.008019956043021526
+            "today_return": -0.004230460538379943
           },
           {
             "above_all_mas": false,
             "as_of": "2026-12-22",
-            "close": 24614.23828125,
+            "close": 24745.98046875,
             "indicators": {
               "big_bull_low": 15270.2802734375,
-              "close": 24614.23828125,
-              "d": 60.04280373165267,
+              "close": 24745.98046875,
+              "d": 60.730273041058496,
               "d_prev": 53.342086791094516,
               "high_20d": 25017.279296875,
               "high_5d": 25017.279296875,
-              "k": 73.44423761276897,
+              "k": 75.50664554098647,
               "k_prev": 73.31980235753807,
-              "ma10": 23978.923828125,
-              "ma20": 24100.91484375,
-              "ma240": 24929.436442057293,
-              "ma5": 24477.675390625,
-              "macd": -111.86547166326636,
-              "macd_hist": 185.1590855667838,
+              "ma10": 23992.098046875,
+              "ma20": 24107.501953125,
+              "ma240": 24929.98536783854,
+              "ma5": 24504.023828125,
+              "macd": -101.35612337266866,
+              "macd_hist": 193.56656419926196,
               "macd_prev": -160.14058587294494,
-              "macd_signal": -297.02455723005016,
+              "macd_signal": -294.9226875719306,
               "macd_signal_prev": -343.3143286217461,
-              "obv": 431604592000.0,
-              "obv_ma20": 404906857600.0,
-              "obv_ma5": 421800792400.0,
-              "pct_of_high_20d": 0.9838894945032913,
+              "obv": 428208731000.0,
+              "obv_ma20": 404737064550.0,
+              "obv_ma5": 421121620200.0,
+              "pct_of_high_20d": 0.9891555422591901,
               "prev2_low": 24312.740234375,
               "prev_3d_low": 23860.509765625,
               "prev_5d_low": 23045.119140625,
@@ -194,50 +194,50 @@
               "prev_ma5": 24176.113671875,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": 0.021780294968604785,
+              "return_20d": 0.027249144732121477,
               "same_time_vol_ratio": null,
-              "today_return": -0.01611050549670867,
-              "vol_ratio": 0.38915325511454013,
-              "volume": 3635178000.0,
+              "today_return": -0.010844457740809887,
+              "vol_ratio": 0.7392500136249509,
+              "volume": 7031039000.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 23978.923828125,
-            "ma20": 24100.91484375,
-            "ma240": 24929.436442057293,
-            "ma5": 24477.675390625,
+            "ma10": 23992.098046875,
+            "ma20": 24107.501953125,
+            "ma240": 24929.98536783854,
+            "ma5": 24504.023828125,
             "name": "NASDAQ",
             "status": "ok",
             "symbol": "^IXIC",
-            "today_return": -0.01611050549670867
+            "today_return": -0.010844457740809887
           },
           {
             "above_all_mas": false,
             "as_of": "2026-12-22",
-            "close": 9550.283203125,
+            "close": 9662.634765625,
             "indicators": {
               "big_bull_low": null,
-              "close": 9550.283203125,
-              "d": 63.72251944414031,
+              "close": 9662.634765625,
+              "d": 64.59778124744682,
               "d_prev": 60.30949184202886,
               "high_20d": 10194.41015625,
               "high_5d": 10194.41015625,
-              "k": 70.54857464836321,
+              "k": 73.17436005828272,
               "k_prev": 78.97279795293495,
-              "ma10": 9433.74736328125,
-              "ma20": 9368.534228515626,
-              "ma240": 10548.266560872396,
-              "ma5": 9884.0546875,
-              "macd": -66.86224616121945,
-              "macd_hist": 150.6884337947627,
+              "ma10": 9444.98251953125,
+              "ma20": 9374.151806640624,
+              "ma240": 10548.734692382812,
+              "ma5": 9906.525,
+              "macd": -57.89972835495246,
+              "macd_hist": 157.85844803977628,
               "macd_prev": -70.7656864757264,
-              "macd_signal": -217.55067995598213,
+              "macd_signal": -215.75817639472874,
               "macd_signal_prev": -255.22278840467277,
               "obv": 0.0,
               "obv_ma20": 0.0,
               "obv_ma5": 0.0,
-              "pct_of_high_20d": 0.9368156721916767,
+              "pct_of_high_20d": 0.9478365709762052,
               "prev2_low": 9844.5,
               "prev_3d_low": 9747.9296875,
               "prev_5d_low": 8838.2998046875,
@@ -249,41 +249,41 @@
               "prev_ma5": 9742.0361328125,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": -0.0039389242162714,
+              "return_20d": 0.007778950094839532,
               "same_time_vol_ratio": null,
-              "today_return": -0.0568199189189319,
+              "today_return": -0.04572414787481671,
               "vol_ratio": null,
               "volume": 0.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 9433.74736328125,
-            "ma20": 9368.534228515626,
-            "ma240": 10548.266560872396,
-            "ma5": 9884.0546875,
+            "ma10": 9444.98251953125,
+            "ma20": 9374.151806640624,
+            "ma240": 10548.734692382812,
+            "ma5": 9906.525,
             "name": "\u8cbb\u534a",
             "status": "ok",
             "symbol": "^SOX",
-            "today_return": -0.0568199189189319
+            "today_return": -0.04572414787481671
           }
         ],
         "strategy": {
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-21",
           "benchmark": "SPY",
           "benchmark_name": "SPDR S&P 500 ETF",
-          "close": 725.8900146484375,
-          "drawdown_120d": -0.06828480711241414,
+          "close": 731.47998046875,
+          "drawdown_120d": -0.06110981368723256,
           "label": "\u5340\u9593\u9707\u76ea",
-          "ma10": 711.9590026855469,
-          "ma20": 720.3490020751954,
-          "ma240": 728.3215822855632,
-          "ma5": 720.010009765625,
-          "ma60": 745.3803304036459,
+          "ma10": 711.8059997558594,
+          "ma20": 720.1690002441406,
+          "ma240": 728.1699989318847,
+          "ma5": 712.5460083007813,
+          "ma60": 746.0423299153646,
           "market": "us",
-          "prev_ma5": 712.5460083007813,
+          "prev_ma5": 705.7360107421875,
           "reason": "\u672a\u9054\u6025\u8dcc\u6216\u5f37\u591a\u982d\u689d\u4ef6\uff0c\u7dad\u6301\u9ad8\u6301\u80a1\u7684\u5340\u9593\u9707\u76ea\u6b0a\u91cd\u3002",
-          "return_60d": -0.05188016282844832,
+          "return_60d": -0.05168859321853381,
           "strategy": "range",
           "thresholds": {
             "bear_downtrend_close_below_ma240": true,
@@ -64384,7 +64384,7 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 16.2791,
         "margins": null,
-        "pb": 1.3795316,
+        "pb": 1.2692492,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -64407,9 +64407,9 @@
         "macd_prev": -5.827286060632893,
         "macd_signal": -6.720604541545501,
         "macd_signal_prev": -7.015469684160162,
-        "obv": -85615500.0,
-        "obv_ma20": -69816125.0,
-        "obv_ma5": -80601340.0,
+        "obv": -85659500.0,
+        "obv_ma20": -69818325.0,
+        "obv_ma5": -80610140.0,
         "pct_of_high_20d": 0.7853881763717473,
         "prev2_low": 34.83000183105469,
         "prev_3d_low": 31.09000015258789,
@@ -64425,8 +64425,8 @@
         "return_20d": 0.04464018241967871,
         "same_time_vol_ratio": null,
         "today_return": -0.02824858635299654,
-        "vol_ratio": 0.6963269332373245,
-        "volume": 7136700.0,
+        "vol_ratio": 0.7004696493554697,
+        "volume": 7180700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -64462,7 +64462,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-80601340 OBV_MA20=-69816125",
+          "detail": "OBV_MA5=-80610140 OBV_MA20=-69818325",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -64623,8 +64623,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 3.6372,
         "margins": null,
-        "pb": 44.342022,
-        "pe": 37.054173,
+        "pb": 44.281086,
+        "pe": 38.03341,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -64646,9 +64646,9 @@
         "macd_prev": -4.225639739174937,
         "macd_signal": -2.3426621165805526,
         "macd_signal_prev": -2.022344879964169,
-        "obv": 1023523500.0,
-        "obv_ma20": 990693080.0,
-        "obv_ma5": 890832740.0,
+        "obv": 1023910000.0,
+        "obv_ma20": 990712405.0,
+        "obv_ma5": 890910040.0,
         "pct_of_high_20d": 0.9538963619530739,
         "prev2_low": 324.9599914550781,
         "prev_3d_low": 323.20001220703125,
@@ -64664,8 +64664,8 @@
         "return_20d": -0.0016055225271148776,
         "same_time_vol_ratio": null,
         "today_return": 0.012582898736144488,
-        "vol_ratio": 0.8170751482873163,
-        "volume": 38697300.0,
+        "vol_ratio": 0.8248993221519125,
+        "volume": 39083800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -64701,7 +64701,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=890832740 OBV_MA20=990693080",
+          "detail": "OBV_MA5=890910040 OBV_MA20=990712405",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -64841,8 +64841,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 8.5761,
         "margins": null,
-        "pb": 11.712839,
-        "pe": 34.356216,
+        "pb": 11.676786,
+        "pe": 34.636024,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -65059,8 +65059,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": -1.1634,
         "margins": null,
-        "pb": 6.44762,
-        "pe": 10.945975,
+        "pb": 6.5519986,
+        "pe": 11.269294,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -65082,9 +65082,9 @@
         "macd_prev": -9.289457092251354,
         "macd_signal": -8.70823098280915,
         "macd_signal_prev": -8.610228460341968,
-        "obv": -117742200.0,
-        "obv_ma20": -110099400.0,
-        "obv_ma5": -123565300.0,
+        "obv": -117785500.0,
+        "obv_ma20": -110101565.0,
+        "obv_ma5": -123573960.0,
         "pct_of_high_20d": 0.8629413791218764,
         "prev2_low": 198.61000061035156,
         "prev_3d_low": 194.88999938964844,
@@ -65100,8 +65100,8 @@
         "return_20d": -0.06935834659801066,
         "same_time_vol_ratio": null,
         "today_return": -0.012092231565762002,
-        "vol_ratio": 0.7386599728888374,
-        "volume": 4337500.0,
+        "vol_ratio": 0.7457588455446067,
+        "volume": 4380800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -65131,13 +65131,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.74 return=-1.21%",
+          "detail": "vol_ratio=0.75 return=-1.21%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-123565300 OBV_MA20=-110099400",
+          "detail": "OBV_MA5=-123573960 OBV_MA20=-110101565",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -65211,7 +65211,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.74 return=-1.21%",
+          "detail": "vol_ratio=0.75 return=-1.21%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -65298,8 +65298,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 3.516,
         "margins": null,
-        "pb": 5.2414913,
-        "pe": 35.64569,
+        "pb": 5.075942,
+        "pe": 34.925564,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -65537,8 +65537,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 8.6509,
         "margins": null,
-        "pb": 19.619822,
-        "pe": 88.73123,
+        "pb": 18.210102,
+        "pe": 82.355736,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -65560,9 +65560,9 @@
         "macd_prev": -4.538376106633336,
         "macd_signal": -10.028316128513303,
         "macd_signal_prev": -11.812103404872085,
-        "obv": 44432800.0,
-        "obv_ma20": 39686840.0,
-        "obv_ma5": 41617180.0,
+        "obv": 44419300.0,
+        "obv_ma20": 39686165.0,
+        "obv_ma5": 41614480.0,
         "pct_of_high_20d": 0.9329648825893802,
         "prev2_low": 218.47999572753906,
         "prev_3d_low": 191.91000366210938,
@@ -65578,8 +65578,8 @@
         "return_20d": 0.24474631492007481,
         "same_time_vol_ratio": null,
         "today_return": -0.06703511741061985,
-        "vol_ratio": 0.9341294261005825,
-        "volume": 4745200.0,
+        "vol_ratio": 0.9366625430446109,
+        "volume": 4758700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -65609,13 +65609,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.93 return=-6.70%",
+          "detail": "vol_ratio=0.94 return=-6.70%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=41617180 OBV_MA20=39686840",
+          "detail": "OBV_MA5=41614480 OBV_MA20=39686165",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -65689,7 +65689,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.93 return=-6.70%",
+          "detail": "vol_ratio=0.94 return=-6.70%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -65776,8 +65776,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 0.6168,
         "margins": null,
-        "pb": 9.615384,
-        "pe": 25.039402,
+        "pb": 9.07659,
+        "pe": 23.767433,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -65799,9 +65799,9 @@
         "macd_prev": -14.906614414189221,
         "macd_signal": -17.660243159080064,
         "macd_signal_prev": -18.642875750775303,
-        "obv": 225714700.0,
-        "obv_ma20": 211919760.0,
-        "obv_ma5": 216769800.0,
+        "obv": 225704000.0,
+        "obv_ma20": 211919225.0,
+        "obv_ma5": 216767660.0,
         "pct_of_high_20d": 0.9160492532444338,
         "prev2_low": 317.7699890136719,
         "prev_3d_low": 297.739990234375,
@@ -65817,8 +65817,8 @@
         "return_20d": 0.04996198286102671,
         "same_time_vol_ratio": null,
         "today_return": -0.03201733215425495,
-        "vol_ratio": 0.8555739614036147,
-        "volume": 6939000.0,
+        "vol_ratio": 0.8568367427455468,
+        "volume": 6949700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -65854,7 +65854,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=216769800 OBV_MA20=211919760",
+          "detail": "OBV_MA5=216767660 OBV_MA20=211919225",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -66015,8 +66015,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 6.0698,
         "margins": null,
-        "pb": 12.1085825,
-        "pe": 107.893166,
+        "pb": 11.405962,
+        "pe": 101.632484,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66038,9 +66038,9 @@
         "macd_prev": -6.897184542008176,
         "macd_signal": -14.987670346691468,
         "macd_signal_prev": -18.10778048941317,
-        "obv": 2050976000.0,
-        "obv_ma20": 1994055920.0,
-        "obv_ma5": 2027252140.0,
+        "obv": 2050928400.0,
+        "obv_ma20": 1994053540.0,
+        "obv_ma5": 2027242620.0,
         "pct_of_high_20d": 0.9845955385688159,
         "prev2_low": 471.9200134277344,
         "prev_3d_low": 429.7300109863281,
@@ -66056,8 +66056,8 @@
         "return_20d": 0.18980179790444862,
         "same_time_vol_ratio": null,
         "today_return": -0.015404461431184124,
-        "vol_ratio": 0.6649770854724399,
-        "volume": 19914900.0,
+        "vol_ratio": 0.6665135257588906,
+        "volume": 19962500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -66087,13 +66087,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.66 return=-1.54%",
+          "detail": "vol_ratio=0.67 return=-1.54%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=2027252140 OBV_MA20=1994055920",
+          "detail": "OBV_MA5=2027242620 OBV_MA20=1994053540",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -66167,7 +66167,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.66 return=-1.54%",
+          "detail": "vol_ratio=0.67 return=-1.54%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -66254,8 +66254,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -4.5825,
         "margins": null,
-        "pb": 1.6732924,
-        "pe": 13.504166,
+        "pb": 1.561774,
+        "pe": 12.19758,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66493,8 +66493,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -5.6415,
         "margins": null,
-        "pb": 4.7504272,
-        "pe": 21.796282,
+        "pb": 4.806984,
+        "pe": 22.055779,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66516,9 +66516,9 @@
         "macd_prev": -0.03805660772388819,
         "macd_signal": -0.23119744327167044,
         "macd_signal_prev": -0.5464896821141096,
-        "obv": 621550200.0,
-        "obv_ma20": 511166825.0,
-        "obv_ma5": 525443440.0,
+        "obv": 622183000.0,
+        "obv_ma20": 511198465.0,
+        "obv_ma5": 525570000.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 253.8699951171875,
         "prev_3d_low": 245.55999755859375,
@@ -66534,8 +66534,8 @@
         "return_20d": 0.0923749579304527,
         "same_time_vol_ratio": null,
         "today_return": 0.019819918819873106,
-        "vol_ratio": 0.9476191298320827,
-        "volume": 41440100.0,
+        "vol_ratio": 0.961393909085643,
+        "volume": 42072900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -66565,13 +66565,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.95 return=1.98%",
+          "detail": "vol_ratio=0.96 return=1.98%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=525443440 OBV_MA20=511166825",
+          "detail": "OBV_MA5=525570000 OBV_MA20=511198465",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -66638,7 +66638,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.95 return=1.98%",
+          "detail": "vol_ratio=0.96 return=1.98%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -66710,18 +66710,6 @@
             "target_price": 550.0,
             "upside_pct": 0.10851337459791766,
             "url": "https://finnhub.io/api/news?id=ee14e0c30ae7ced876d7c8cf5ddb52d1655c9248b55d272f39b9746312595ac1"
-          },
-          {
-            "date": "2026-12-15",
-            "firm": "Benzinga",
-            "headline": "BTIG Maintains Buy on AppLovin, Raises Price Target to $550",
-            "previous_target": null,
-            "published_at": "2026-12-15T08:35:23+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 550.0,
-            "upside_pct": 0.10851337459791766,
-            "url": "https://finnhub.io/api/news?id=0184631d6ee1cc2d4e6c6b00fe7c8a3cbcf7ebd28bb530435774212b6e9e1e8c"
           }
         ]
       },
@@ -66748,8 +66736,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 5.4051,
         "margins": null,
-        "pb": 49.835274,
-        "pe": 30.309101,
+        "pb": 49.97991,
+        "pe": 33.508415,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66845,7 +66833,7 @@
           "weight": 0.75
         },
         {
-          "detail": "2026-12-18 Benzinga target 600.00, upside=+20.93%\uff1b 2026-12-17 Benzinga target 550.00, upside=+10.85%\uff1b 2026-12-15 Benzinga target 550.00, upside=+10.85%",
+          "detail": "2026-12-18 Benzinga target 600.00, upside=+20.93%\uff1b 2026-12-17 Benzinga target 550.00, upside=+10.85%",
           "passed": true,
           "rule": "\u6cd5\u4eba\u76ee\u6a19\u50f9\u4e0a\u8abf\u4e14\u9ad8\u65bc\u73fe\u50f910%\uff087\u65e5\u5167\uff09",
           "weight": 2.0
@@ -66966,8 +66954,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 8.4463,
         "margins": null,
-        "pb": 23.219122,
-        "pe": 226.66666,
+        "pb": 22.03344,
+        "pe": 215.09196,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67205,8 +67193,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 17.1037,
         "margins": null,
-        "pb": 1209.4586,
-        "pe": 34.762093,
+        "pb": 1159.1761,
+        "pe": 33.31688,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67444,8 +67432,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 0.5503,
         "margins": null,
-        "pb": 16.984877,
-        "pe": 42.71261,
+        "pb": 16.541487,
+        "pe": 41.77658,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67467,9 +67455,9 @@
         "macd_prev": 10.850406503999068,
         "macd_signal": 5.141721960983293,
         "macd_signal_prev": 2.967227036200779,
-        "obv": 980003700.0,
-        "obv_ma20": 700458240.0,
-        "obv_ma5": 872019780.0,
+        "obv": 980067600.0,
+        "obv_ma20": 700461435.0,
+        "obv_ma5": 872032560.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 368.0,
         "prev_3d_low": 352.07000732421875,
@@ -67485,8 +67473,8 @@
         "return_20d": 0.3133274325264386,
         "same_time_vol_ratio": null,
         "today_return": 0.022350136874522253,
-        "vol_ratio": 0.7940714020505493,
-        "volume": 28925500.0,
+        "vol_ratio": 0.7957558079847334,
+        "volume": 28989400.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -67516,13 +67504,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.79 return=2.24%",
+          "detail": "vol_ratio=0.80 return=2.24%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=872019780 OBV_MA20=700458240",
+          "detail": "OBV_MA5=872032560 OBV_MA20=700461435",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -67596,7 +67584,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.79 return=2.24%",
+          "detail": "vol_ratio=0.80 return=2.24%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -67683,8 +67671,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -59.0271,
         "margins": null,
-        "pb": 19.513315,
-        "pe": 15.709551,
+        "pb": 19.493946,
+        "pe": 16.617132,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67922,8 +67910,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 33.9795,
         "margins": null,
-        "pb": 32.220184,
-        "pe": 126.939766,
+        "pb": 31.652905,
+        "pe": 124.70482,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67945,9 +67933,9 @@
         "macd_prev": 0.06681412232654793,
         "macd_signal": -2.164111451747341,
         "macd_signal_prev": -3.039648488925914,
-        "obv": 86063000.0,
-        "obv_ma20": 61395885.0,
-        "obv_ma5": 77852720.0,
+        "obv": 86033500.0,
+        "obv_ma20": 61394410.0,
+        "obv_ma5": 77846820.0,
         "pct_of_high_20d": 0.9273831532815933,
         "prev2_low": 202.25,
         "prev_3d_low": 182.3000030517578,
@@ -67963,8 +67951,8 @@
         "return_20d": 0.47987921991677585,
         "same_time_vol_ratio": null,
         "today_return": -0.010100032629308697,
-        "vol_ratio": 0.574421651663617,
-        "volume": 8700400.0,
+        "vol_ratio": 0.5763131905274943,
+        "volume": 8729900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -67994,13 +67982,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.57 return=-1.01%",
+          "detail": "vol_ratio=0.58 return=-1.01%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=77852720 OBV_MA20=61395885",
+          "detail": "OBV_MA5=77846820 OBV_MA20=61394410",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -68067,7 +68055,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.57 return=-1.01%",
+          "detail": "vol_ratio=0.58 return=-1.01%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -68140,8 +68128,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 0.6261,
         "margins": null,
-        "pb": 12.384766,
-        "pe": 22.354479,
+        "pb": 12.2331085,
+        "pe": 22.540031,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -68358,8 +68346,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": -11.2634,
         "margins": null,
-        "pb": 13.275448,
-        "pe": 50.52668,
+        "pb": 12.298647,
+        "pe": 46.80895,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -68597,8 +68585,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 9.2245,
         "margins": null,
-        "pb": 4.938918,
-        "pe": 22.960377,
+        "pb": 4.597183,
+        "pe": 18.894077,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -68815,8 +68803,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 3.8045,
         "margins": null,
-        "pb": 4.9456835,
-        "pe": 59.527195,
+        "pb": 4.32152,
+        "pe": 51.476192,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -69016,7 +69004,7 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 1.8390216,
+        "pb": 1.8437697,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -69039,9 +69027,9 @@
         "macd_prev": -10.454998844216519,
         "macd_signal": -11.191949601695244,
         "macd_signal_prev": -11.572987980361509,
-        "obv": -136157000.0,
-        "obv_ma20": -135908135.0,
-        "obv_ma5": -151998140.0,
+        "obv": -136130900.0,
+        "obv_ma20": -135906830.0,
+        "obv_ma5": -151992920.0,
         "pct_of_high_20d": 0.8835660650312096,
         "prev2_low": 88.86000061035156,
         "prev_3d_low": 84.69999694824219,
@@ -69057,8 +69045,8 @@
         "return_20d": -0.05040697585678611,
         "same_time_vol_ratio": null,
         "today_return": 0.03373549400961795,
-        "vol_ratio": 0.8531590905883515,
-        "volume": 9068100.0,
+        "vol_ratio": 0.8555096327381868,
+        "volume": 9094200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69088,13 +69076,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.85 return=3.37%",
+          "detail": "vol_ratio=0.86 return=3.37%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-151998140 OBV_MA20=-135908135",
+          "detail": "OBV_MA5=-151992920 OBV_MA20=-135906830",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -69161,7 +69149,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.85 return=3.37%",
+          "detail": "vol_ratio=0.86 return=3.37%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -69217,8 +69205,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 19.16394,
-        "pe": 47.014603,
+        "pb": 19.482668,
+        "pe": 46.814117,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -69418,8 +69406,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 3.0187912,
-        "pe": 13.845811,
+        "pb": 3.0059657,
+        "pe": 13.786987,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -69441,9 +69429,9 @@
         "macd_prev": -13.886426631105337,
         "macd_signal": -12.983601507162541,
         "macd_signal_prev": -12.743866258044113,
-        "obv": -440073300.0,
-        "obv_ma20": -364229665.0,
-        "obv_ma5": -423323320.0,
+        "obv": -440084400.0,
+        "obv_ma20": -364230220.0,
+        "obv_ma5": -423325540.0,
         "pct_of_high_20d": 0.7837646982565135,
         "prev2_low": 155.8300018310547,
         "prev_3d_low": 153.52999877929688,
@@ -69459,8 +69447,8 @@
         "return_20d": -0.13990693000116916,
         "same_time_vol_ratio": null,
         "today_return": -0.014651766490786367,
-        "vol_ratio": 0.8891468132565578,
-        "volume": 9162200.0,
+        "vol_ratio": 0.8901760691855636,
+        "volume": 9173300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69496,7 +69484,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-423323320 OBV_MA20=-364229665",
+          "detail": "OBV_MA5=-423325540 OBV_MA20=-364230220",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -69640,8 +69628,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 44.64354,
-        "pe": 1970.1539,
+        "pb": 44.179886,
+        "pe": 2112.1667,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -69663,9 +69651,9 @@
         "macd_prev": 1.7214817881785507,
         "macd_signal": 1.2886264162049168,
         "macd_signal_prev": 0.8988471167443379,
-        "obv": 142839400.0,
-        "obv_ma20": 102292475.0,
-        "obv_ma5": 113988260.0,
+        "obv": 142855600.0,
+        "obv_ma20": 102293285.0,
+        "obv_ma5": 113991500.0,
         "pct_of_high_20d": 0.9429349816705773,
         "prev2_low": 234.61000061035156,
         "prev_3d_low": 228.0,
@@ -69681,8 +69669,8 @@
         "return_20d": 0.11628309096882394,
         "same_time_vol_ratio": null,
         "today_return": 0.0038410117185994075,
-        "vol_ratio": 0.7017877090238422,
-        "volume": 9938900.0,
+        "vol_ratio": 0.7028913928971614,
+        "volume": 9955100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69718,7 +69706,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=113988260 OBV_MA20=102292475",
+          "detail": "OBV_MA5=113991500 OBV_MA20=102293285",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -69862,7 +69850,7 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 7.5512733,
+        "pb": 7.19477,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -69885,9 +69873,9 @@
         "macd_prev": -1.4265119644383972,
         "macd_signal": -2.4333280711377716,
         "macd_signal_prev": -2.859256985260695,
-        "obv": -146304600.0,
-        "obv_ma20": -259719835.0,
-        "obv_ma5": -215689220.0,
+        "obv": -146452000.0,
+        "obv_ma20": -259727205.0,
+        "obv_ma5": -215718700.0,
         "pct_of_high_20d": 0.9882904390049405,
         "prev2_low": 49.91999816894531,
         "prev_3d_low": 42.95800018310547,
@@ -69903,8 +69891,8 @@
         "return_20d": 0.3885093126023371,
         "same_time_vol_ratio": null,
         "today_return": -0.011709560995059487,
-        "vol_ratio": 0.617747859164628,
-        "volume": 35911700.0,
+        "vol_ratio": 0.620204784485068,
+        "volume": 36059100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -69940,7 +69928,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-215689220 OBV_MA20=-259719835",
+          "detail": "OBV_MA5=-215718700 OBV_MA20=-259727205",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -70084,8 +70072,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 10.026688,
-        "pe": 34.973404,
+        "pb": 9.959588,
+        "pe": 34.73936,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70107,9 +70095,9 @@
         "macd_prev": 6.318180184990851,
         "macd_signal": 4.652096190340821,
         "macd_signal_prev": 4.0798511919605875,
-        "obv": 1124261500.0,
-        "obv_ma20": 879645675.0,
-        "obv_ma5": 1023719600.0,
+        "obv": 1125216700.0,
+        "obv_ma20": 879693435.0,
+        "obv_ma5": 1023910640.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 120.23999786376953,
         "prev_3d_low": 117.52999877929688,
@@ -70125,8 +70113,8 @@
         "return_20d": 0.45079436104914605,
         "same_time_vol_ratio": null,
         "today_return": 0.004046718900183599,
-        "vol_ratio": 1.069204795466447,
-        "volume": 32699100.0,
+        "vol_ratio": 1.0987223638480665,
+        "volume": 33654300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -70156,13 +70144,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.07 return=0.40%",
+          "detail": "vol_ratio=1.10 return=0.40%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1023719600 OBV_MA20=879645675",
+          "detail": "OBV_MA5=1023910640 OBV_MA20=879693435",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -70236,7 +70224,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.07 return=0.40%",
+          "detail": "vol_ratio=1.10 return=0.40%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -70306,8 +70294,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 15.62854,
-        "pe": 279.64383,
+        "pb": 15.039809,
+        "pe": 269.1096,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70528,8 +70516,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": -491.9502,
-        "pe": 14.80766,
+        "pb": -482.32367,
+        "pe": 14.517901,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70551,9 +70539,9 @@
         "macd_prev": -12.084133062341323,
         "macd_signal": -16.27158162799863,
         "macd_signal_prev": -18.010074098377434,
-        "obv": 207551500.0,
-        "obv_ma20": 193812885.0,
-        "obv_ma5": 193401520.0,
+        "obv": 207573200.0,
+        "obv_ma20": 193813970.0,
+        "obv_ma5": 193405860.0,
         "pct_of_high_20d": 0.9455048104653765,
         "prev2_low": 336.5,
         "prev_3d_low": 309.239990234375,
@@ -70569,8 +70557,8 @@
         "return_20d": 0.2793324463382034,
         "same_time_vol_ratio": null,
         "today_return": 0.004036676572424236,
-        "vol_ratio": 0.4434457941913096,
-        "volume": 4459200.0,
+        "vol_ratio": 0.4455556792961634,
+        "volume": 4480900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -70600,13 +70588,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.44 return=0.40%",
+          "detail": "vol_ratio=0.45 return=0.40%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=193401520 OBV_MA20=193812885",
+          "detail": "OBV_MA5=193405860 OBV_MA20=193813970",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -70673,7 +70661,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.44 return=0.40%",
+          "detail": "vol_ratio=0.45 return=0.40%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -70729,8 +70717,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 5.640659,
-        "pe": 57.229034,
+        "pb": 5.489635,
+        "pe": 57.172188,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70930,8 +70918,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 17.00517,
-        "pe": 13.69462,
+        "pb": 17.176817,
+        "pe": 14.019343,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71131,8 +71119,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 20.59566,
-        "pe": 39.018997,
+        "pb": 20.518402,
+        "pe": 39.761143,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71353,8 +71341,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 19.118898,
-        "pe": 21.58493,
+        "pb": 18.584751,
+        "pe": 20.981886,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71376,9 +71364,9 @@
         "macd_prev": -12.661622483400834,
         "macd_signal": -20.55382366619979,
         "macd_signal_prev": -24.01612761588041,
-        "obv": 77493000.0,
-        "obv_ma20": 63451370.0,
-        "obv_ma5": 71168800.0,
+        "obv": 77714400.0,
+        "obv_ma20": 63462440.0,
+        "obv_ma5": 71213080.0,
         "pct_of_high_20d": 0.9771568102738751,
         "prev2_low": 790.0,
         "prev_3d_low": 737.0,
@@ -71394,8 +71382,8 @@
         "return_20d": 0.17565378693666323,
         "same_time_vol_ratio": null,
         "today_return": 0.005515752163189003,
-        "vol_ratio": 0.6049357084527122,
-        "volume": 2185300.0,
+        "vol_ratio": 0.6641884134763987,
+        "volume": 2406700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -71425,13 +71413,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.60 return=0.55%",
+          "detail": "vol_ratio=0.66 return=0.55%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=71168800 OBV_MA20=63451370",
+          "detail": "OBV_MA5=71213080 OBV_MA20=63462440",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -71498,7 +71486,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.60 return=0.55%",
+          "detail": "vol_ratio=0.66 return=0.55%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -71554,8 +71542,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 1.2359414,
-        "pe": 20.006563,
+        "pb": 1.2071483,
+        "pe": 19.163092,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71577,9 +71565,9 @@
         "macd_prev": -0.1690184840037574,
         "macd_signal": -0.12063600577003748,
         "macd_signal_prev": -0.2731840146890215,
-        "obv": 199617200.0,
-        "obv_ma20": 121009070.0,
-        "obv_ma5": 136991360.0,
+        "obv": 199958200.0,
+        "obv_ma20": 121026120.0,
+        "obv_ma5": 137059560.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 81.69999694824219,
         "prev_3d_low": 80.33000183105469,
@@ -71595,8 +71583,8 @@
         "return_20d": 0.16160591244642042,
         "same_time_vol_ratio": null,
         "today_return": 0.0743831015811316,
-        "vol_ratio": 1.3383607343429516,
-        "volume": 14123500.0,
+        "vol_ratio": 1.3684633276520983,
+        "volume": 14464500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -71626,13 +71614,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.34 return=7.44%",
+          "detail": "vol_ratio=1.37 return=7.44%",
           "passed": true,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=136991360 OBV_MA20=121009070",
+          "detail": "OBV_MA5=137059560 OBV_MA20=121026120",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -71699,7 +71687,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.34 return=7.44%",
+          "detail": "vol_ratio=1.37 return=7.44%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -71755,8 +71743,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 5.328822,
-        "pe": 14.750774,
+        "pb": 5.3316183,
+        "pe": 14.758514,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71778,9 +71766,9 @@
         "macd_prev": -6.405362857877492,
         "macd_signal": -6.7110561479099715,
         "macd_signal_prev": -7.162461246892448,
-        "obv": 132449100.0,
-        "obv_ma20": 102887845.0,
-        "obv_ma5": 67235520.0,
+        "obv": 132506700.0,
+        "obv_ma20": 102890725.0,
+        "obv_ma5": 67247040.0,
         "pct_of_high_20d": 0.9638232947892008,
         "prev2_low": 266.9100036621094,
         "prev_3d_low": 255.8249969482422,
@@ -71796,8 +71784,8 @@
         "return_20d": 0.08284089059540722,
         "same_time_vol_ratio": null,
         "today_return": 0.026057966861682935,
-        "vol_ratio": 0.9440125119444048,
-        "volume": 23715100.0,
+        "vol_ratio": 0.9461968857060695,
+        "volume": 23772700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -71827,13 +71815,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.94 return=2.61%",
+          "detail": "vol_ratio=0.95 return=2.61%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=67235520 OBV_MA20=102887845",
+          "detail": "OBV_MA5=67247040 OBV_MA20=102890725",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -71907,7 +71895,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.94 return=2.61%",
+          "detail": "vol_ratio=0.95 return=2.61%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -71977,8 +71965,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 5.408791,
-        "pe": 15.010864,
+        "pb": 5.4043174,
+        "pe": 14.998448,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -72000,9 +71988,9 @@
         "macd_prev": -6.03108689454001,
         "macd_signal": -6.374201943163494,
         "macd_signal_prev": -6.837640982462287,
-        "obv": 259646200.0,
-        "obv_ma20": 220213590.0,
-        "obv_ma5": 172190400.0,
+        "obv": 259746700.0,
+        "obv_ma20": 220218615.0,
+        "obv_ma5": 172210500.0,
         "pct_of_high_20d": 0.9672644610821542,
         "prev2_low": 270.9100036621094,
         "prev_3d_low": 259.0,
@@ -72018,8 +72006,8 @@
         "return_20d": 0.09374644470628923,
         "same_time_vol_ratio": null,
         "today_return": 0.027151452061613846,
-        "vol_ratio": 1.008377062278151,
-        "volume": 37730500.0,
+        "vol_ratio": 1.0109272386783417,
+        "volume": 37831000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -72055,7 +72043,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=172190400 OBV_MA20=220213590",
+          "detail": "OBV_MA5=172210500 OBV_MA20=220218615",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -72178,8 +72166,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 6.7612615,
-        "pe": 33.355556,
+        "pb": 6.784684,
+        "pe": 34.705067,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -72201,9 +72189,9 @@
         "macd_prev": -3.0540981568364174,
         "macd_signal": -3.8404981917566725,
         "macd_signal_prev": -4.202237647828302,
-        "obv": 832331200.0,
-        "obv_ma20": 777703085.0,
-        "obv_ma5": 793696220.0,
+        "obv": 832402300.0,
+        "obv_ma20": 777706640.0,
+        "obv_ma5": 793710440.0,
         "pct_of_high_20d": 0.9950942041080578,
         "prev2_low": 67.0199966430664,
         "prev_3d_low": 62.900001525878906,
@@ -72219,8 +72207,8 @@
         "return_20d": 0.20717396271769917,
         "same_time_vol_ratio": null,
         "today_return": 0.026114351627677168,
-        "vol_ratio": 0.7845966705400991,
-        "volume": 15148000.0,
+        "vol_ratio": 0.7881342020238951,
+        "volume": 15219100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -72250,13 +72238,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.78 return=2.61%",
+          "detail": "vol_ratio=0.79 return=2.61%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=793696220 OBV_MA20=777703085",
+          "detail": "OBV_MA5=793710440 OBV_MA20=777706640",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -72323,7 +72311,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.78 return=2.61%",
+          "detail": "vol_ratio=0.79 return=2.61%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -72379,8 +72367,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 2.3143418,
-        "pe": 15.785016,
+        "pb": 2.3176847,
+        "pe": 15.807817,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -72580,8 +72568,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 7.485107,
-        "pe": 24.01365,
+        "pb": 7.467022,
+        "pe": 23.955631,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -72781,7 +72769,7 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 2.7355483,
+        "pb": 2.627882,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -72804,9 +72792,9 @@
         "macd_prev": -3.2124985767043412,
         "macd_signal": -4.0402898316599245,
         "macd_signal_prev": -4.366987223502087,
-        "obv": 1761565600.0,
-        "obv_ma20": 1518812575.0,
-        "obv_ma5": 1539916640.0,
+        "obv": 1761894500.0,
+        "obv_ma20": 1518829020.0,
+        "obv_ma5": 1539982420.0,
         "pct_of_high_20d": 0.9387884470933986,
         "prev2_low": 54.869998931884766,
         "prev_3d_low": 51.56999969482422,
@@ -72822,8 +72810,8 @@
         "return_20d": 0.15444622020623178,
         "same_time_vol_ratio": null,
         "today_return": 0.006802747127023556,
-        "vol_ratio": 0.7310409341029469,
-        "volume": 76046800.0,
+        "vol_ratio": 0.7340866138334194,
+        "volume": 76375700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -72859,7 +72847,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1539916640 OBV_MA20=1518812575",
+          "detail": "OBV_MA5=1539982420 OBV_MA20=1518829020",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73003,8 +72991,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 9.320729,
-        "pe": 53.07407,
+        "pb": 9.3601885,
+        "pe": 52.20314,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73026,9 +73014,9 @@
         "macd_prev": -5.695333656245225,
         "macd_signal": -5.378524087995948,
         "macd_signal_prev": -5.7516403143975765,
-        "obv": 28262500.0,
-        "obv_ma20": 17531445.0,
-        "obv_ma5": 21404340.0,
+        "obv": 28281000.0,
+        "obv_ma20": 17532370.0,
+        "obv_ma5": 21408040.0,
         "pct_of_high_20d": 0.9895042175383709,
         "prev2_low": 401.9599914550781,
         "prev_3d_low": 399.25,
@@ -73044,8 +73032,8 @@
         "return_20d": 0.0773086256038702,
         "same_time_vol_ratio": null,
         "today_return": 0.029725272347589815,
-        "vol_ratio": 0.8429332645873858,
-        "volume": 1978200.0,
+        "vol_ratio": 0.85048110302292,
+        "volume": 1996700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -73075,13 +73063,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.84 return=2.97%",
+          "detail": "vol_ratio=0.85 return=2.97%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=21404340 OBV_MA20=17531445",
+          "detail": "OBV_MA5=21408040 OBV_MA20=17532370",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73148,7 +73136,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.84 return=2.97%",
+          "detail": "vol_ratio=0.85 return=2.97%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -73204,8 +73192,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 7.5119576,
-        "pe": 38.375565,
+        "pb": 7.5116625,
+        "pe": 38.60698,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73405,8 +73393,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 2.3124485,
-        "pe": 12.620874,
+        "pb": 2.3243158,
+        "pe": 12.89849,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73606,8 +73594,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 10.680326,
-        "pe": 27.20821,
+        "pb": 10.737884,
+        "pe": 27.354837,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73629,9 +73617,9 @@
         "macd_prev": -0.5269655724435438,
         "macd_signal": -0.1857905272388803,
         "macd_signal_prev": -0.08013271099189867,
-        "obv": 113099700.0,
-        "obv_ma20": 152288120.0,
-        "obv_ma5": 111429000.0,
+        "obv": 111151100.0,
+        "obv_ma20": 152190690.0,
+        "obv_ma5": 111039280.0,
         "pct_of_high_20d": 0.9504199566573499,
         "prev2_low": 91.80000305175781,
         "prev_3d_low": 91.69000244140625,
@@ -73647,8 +73635,8 @@
         "return_20d": -0.043406528273007616,
         "same_time_vol_ratio": null,
         "today_return": -0.006425342597652817,
-        "vol_ratio": 0.7096848200776551,
-        "volume": 14662500.0,
+        "vol_ratio": 0.8002260332276553,
+        "volume": 16611100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -73678,13 +73666,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.71 return=-0.64%",
+          "detail": "vol_ratio=0.80 return=-0.64%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=111429000 OBV_MA20=152288120",
+          "detail": "OBV_MA5=111039280 OBV_MA20=152190690",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -73751,7 +73739,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.71 return=-0.64%",
+          "detail": "vol_ratio=0.80 return=-0.64%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -73807,7 +73795,7 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 13.647315,
+        "pb": 12.539528,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -74029,8 +74017,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 29.08956,
-        "pe": 42.99869,
+        "pb": 29.250004,
+        "pe": 42.89906,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -74230,8 +74218,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 13.937878,
-        "pe": 20.69257,
+        "pb": 14.050558,
+        "pe": 21.830256,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -74452,8 +74440,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 9.864831,
-        "pe": 22.078432,
+        "pb": 9.744681,
+        "pe": 21.809525,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -74653,8 +74641,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 17.166338,
-        "pe": 28.484352,
+        "pb": 16.173882,
+        "pe": 26.837557,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -74676,9 +74664,9 @@
         "macd_prev": -9.942467905260116,
         "macd_signal": -11.98913939223009,
         "macd_signal_prev": -12.704265477259959,
-        "obv": 391907400.0,
-        "obv_ma20": 421019620.0,
-        "obv_ma5": 408555140.0,
+        "obv": 391894700.0,
+        "obv_ma20": 421018985.0,
+        "obv_ma5": 408552600.0,
         "pct_of_high_20d": 0.9060870516293065,
         "prev2_low": 194.24000549316406,
         "prev_3d_low": 178.91000366210938,
@@ -74694,8 +74682,8 @@
         "return_20d": 0.04288754529991934,
         "same_time_vol_ratio": null,
         "today_return": -0.0306825642443177,
-        "vol_ratio": 0.8654255948857582,
-        "volume": 11696400.0,
+        "vol_ratio": 0.8663245741014152,
+        "volume": 11709100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -74731,7 +74719,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=408555140 OBV_MA20=421019620",
+          "detail": "OBV_MA5=408552600 OBV_MA20=421018985",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -74875,8 +74863,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 85.10784,
-        "pe": 34.48404,
+        "pb": 86.514275,
+        "pe": 35.053898,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75076,8 +75064,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": -20.387295,
-        "pe": 39.992023,
+        "pb": -20.351717,
+        "pe": 40.94274,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75277,8 +75265,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": -579.3004,
-        "pe": 22.133648,
+        "pb": -584.17694,
+        "pe": 22.461233,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75478,8 +75466,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 7.5211496,
-        "pe": 181.29413,
+        "pb": 7.6613336,
+        "pe": 189.63086,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75700,8 +75688,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 6.7796783,
-        "pe": 24.649948,
+        "pb": 6.869293,
+        "pe": 24.975777,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75723,9 +75711,9 @@
         "macd_prev": 15.432717257770719,
         "macd_signal": 9.287373100261927,
         "macd_signal_prev": 6.976488613705387,
-        "obv": 85053400.0,
-        "obv_ma20": 37283130.0,
-        "obv_ma5": 52520840.0,
+        "obv": 85072700.0,
+        "obv_ma20": 37284095.0,
+        "obv_ma5": 52524700.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 687.5,
         "prev_3d_low": 661.5499877929688,
@@ -75741,8 +75729,8 @@
         "return_20d": 0.28822829262962757,
         "same_time_vol_ratio": null,
         "today_return": 0.014077938343751262,
-        "vol_ratio": 0.9186724909877892,
-        "volume": 14068500.0,
+        "vol_ratio": 0.9198748148046577,
+        "volume": 14087800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -75778,7 +75766,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=52520840 OBV_MA20=37283130",
+          "detail": "OBV_MA5=52524700 OBV_MA20=37284095",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -75922,8 +75910,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 23.191435,
-        "pe": 27.080408,
+        "pb": 23.14386,
+        "pe": 27.589554,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -76123,8 +76111,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 8.05471,
-        "pe": 109.31249,
+        "pb": 7.438979,
+        "pe": 101.591194,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -76146,9 +76134,9 @@
         "macd_prev": -1.9622878362902156,
         "macd_signal": -6.120367989182934,
         "macd_signal_prev": -7.539752501079869,
-        "obv": 1079245600.0,
-        "obv_ma20": 1038422840.0,
-        "obv_ma5": 1095639980.0,
+        "obv": 1079113000.0,
+        "obv_ma20": 1038416210.0,
+        "obv_ma5": 1095613460.0,
         "pct_of_high_20d": 0.9898692143291159,
         "prev2_low": 164.6199951171875,
         "prev_3d_low": 151.6999969482422,
@@ -76164,8 +76152,8 @@
         "return_20d": 0.43032381127318553,
         "same_time_vol_ratio": null,
         "today_return": -0.0017123462156590774,
-        "vol_ratio": 0.5707234348812268,
-        "volume": 16113600.0,
+        "vol_ratio": 0.5752848680271117,
+        "volume": 16246200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76195,13 +76183,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.57 return=-0.17%",
+          "detail": "vol_ratio=0.58 return=-0.17%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1095639980 OBV_MA20=1038422840",
+          "detail": "OBV_MA5=1095613460 OBV_MA20=1038416210",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -76275,7 +76263,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.57 return=-0.17%",
+          "detail": "vol_ratio=0.58 return=-0.17%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -76345,8 +76333,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 7.241559,
-        "pe": 23.943634,
+        "pb": 7.2439265,
+        "pe": 23.951462,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -76368,9 +76356,9 @@
         "macd_prev": -19.689322077976044,
         "macd_signal": -18.603743676683244,
         "macd_signal_prev": -18.902101361118824,
-        "obv": 242503900.0,
-        "obv_ma20": 198057685.0,
-        "obv_ma5": 161531960.0,
+        "obv": 242558300.0,
+        "obv_ma20": 198060405.0,
+        "obv_ma5": 161542840.0,
         "pct_of_high_20d": 0.9246770105629584,
         "prev2_low": 430.9100036621094,
         "prev_3d_low": 418.6700134277344,
@@ -76386,8 +76374,8 @@
         "return_20d": -0.0531659783541355,
         "same_time_vol_ratio": null,
         "today_return": 0.014619077647613388,
-        "vol_ratio": 0.9740967120663224,
-        "volume": 28457500.0,
+        "vol_ratio": 0.9758679589067516,
+        "volume": 28511900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76417,13 +76405,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.97 return=1.46%",
+          "detail": "vol_ratio=0.98 return=1.46%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=161531960 OBV_MA20=198057685",
+          "detail": "OBV_MA5=161542840 OBV_MA20=198060405",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -76497,7 +76485,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.97 return=1.46%",
+          "detail": "vol_ratio=0.98 return=1.46%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -76567,8 +76555,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 4.929508,
-        "pe": 7.694527,
+        "pb": 4.7687755,
+        "pe": 6.981012,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -76590,9 +76578,9 @@
         "macd_prev": 6.846798122803989,
         "macd_signal": -9.693700359937498,
         "macd_signal_prev": -14.468655720818248,
-        "obv": 959579200.0,
-        "obv_ma20": 964765100.0,
-        "obv_ma5": 994846340.0,
+        "obv": 958133800.0,
+        "obv_ma20": 964692830.0,
+        "obv_ma5": 994557260.0,
         "pct_of_high_20d": 0.9304381226917312,
         "prev2_low": 811.6699829101562,
         "prev_3d_low": 764.3800048828125,
@@ -76608,8 +76596,8 @@
         "return_20d": 0.3456459720760392,
         "same_time_vol_ratio": null,
         "today_return": -0.00789959343199742,
-        "vol_ratio": 0.6892910485973037,
-        "volume": 28538800.0,
+        "vol_ratio": 0.7229395552398663,
+        "volume": 29984200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76639,13 +76627,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.69 return=-0.79%",
+          "detail": "vol_ratio=0.72 return=-0.79%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=994846340 OBV_MA20=964765100",
+          "detail": "OBV_MA5=994557260 OBV_MA20=964692830",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -76719,7 +76707,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.69 return=-0.79%",
+          "detail": "vol_ratio=0.72 return=-0.79%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -76789,7 +76777,7 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 97.334305,
+        "pb": 95.03301,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -76812,9 +76800,9 @@
         "macd_prev": 12.925827159485323,
         "macd_signal": 11.61894661679455,
         "macd_signal_prev": 10.487020703073426,
-        "obv": 189681900.0,
-        "obv_ma20": 169841055.0,
-        "obv_ma5": 178810300.0,
+        "obv": 189701500.0,
+        "obv_ma20": 169842035.0,
+        "obv_ma5": 178814220.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 353.8500061035156,
         "prev_3d_low": 339.4540100097656,
@@ -76830,8 +76818,8 @@
         "return_20d": 0.44748331527724705,
         "same_time_vol_ratio": null,
         "today_return": 0.06181472736378124,
-        "vol_ratio": 0.7213328278851855,
-        "volume": 4452600.0,
+        "vol_ratio": 0.7243930725721283,
+        "volume": 4472200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -76867,7 +76855,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=178810300 OBV_MA20=169841055",
+          "detail": "OBV_MA5=178814220 OBV_MA20=169842035",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77001,18 +76989,35 @@
     },
     "NFLX": {
       "analyst": {
-        "rating": null,
-        "rating_score": null,
+        "rating": "Buy",
+        "rating_score": 2.107142857142857,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": null,
-        "eps_period": null,
-        "eps_surprise_pct": null,
+        "eps_actuals": [
+          {
+            "eps": 0.87,
+            "period": "2026-09-30"
+          },
+          {
+            "eps": 0.8,
+            "period": "2026-06-30"
+          },
+          {
+            "eps": 0.7,
+            "period": "2026-03-31"
+          },
+          {
+            "eps": 0.56,
+            "period": "2025-12-31"
+          }
+        ],
+        "eps_period": "2026-09-30",
+        "eps_surprise_pct": 3.6825,
         "margins": null,
-        "pb": 8.843242,
-        "pe": 17.470915,
+        "pb": 8.861469,
+        "pe": 18.265896,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -77034,9 +77039,9 @@
         "macd_prev": -0.6468157069549179,
         "macd_signal": -0.9135105179123773,
         "macd_signal_prev": -1.0505431609014004,
-        "obv": -575014300.0,
-        "obv_ma20": -793927075.0,
-        "obv_ma5": -692929760.0,
+        "obv": -574939700.0,
+        "obv_ma20": -793923345.0,
+        "obv_ma5": -692914840.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 59.22999954223633,
         "prev_3d_low": 58.52000045776367,
@@ -77052,8 +77057,8 @@
         "return_20d": 0.11175745115012159,
         "same_time_vol_ratio": null,
         "today_return": 0.025028456786602593,
-        "vol_ratio": 1.0823690466933864,
-        "volume": 45936500.0,
+        "vol_ratio": 1.0840315207437112,
+        "volume": 46011100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -77089,7 +77094,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-692929760 OBV_MA20=-793927075",
+          "detail": "OBV_MA5=-692914840 OBV_MA20=-793923345",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77202,8 +77207,8 @@
     },
     "NOW": {
       "analyst": {
-        "rating": null,
-        "rating_score": null,
+        "rating": "Buy",
+        "rating_score": 1.8653846153846154,
         "target_price_events": []
       },
       "chip": null,
@@ -77229,8 +77234,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -3.2976,
         "margins": null,
-        "pb": 6.2284036,
-        "pe": 56.539566,
+        "pb": 6.252972,
+        "pe": 56.762592,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -77252,9 +77257,9 @@
         "macd_prev": -7.774939796431454,
         "macd_signal": -8.294233111451856,
         "macd_signal_prev": -8.512922457246553,
-        "obv": -357359700.0,
-        "obv_ma20": -296581475.0,
-        "obv_ma5": -364286620.0,
+        "obv": -357422400.0,
+        "obv_ma20": -296584610.0,
+        "obv_ma5": -364299160.0,
         "pct_of_high_20d": 0.8468749326878603,
         "prev2_low": 76.61000061035156,
         "prev_3d_low": 74.23999786376953,
@@ -77270,8 +77275,8 @@
         "return_20d": -0.102956331578831,
         "same_time_vol_ratio": null,
         "today_return": -0.011322198390561478,
-        "vol_ratio": 1.035898945973856,
-        "volume": 20298300.0,
+        "vol_ratio": 1.0389325441371569,
+        "volume": 20361000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -77307,7 +77312,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-364286620 OBV_MA20=-296581475",
+          "detail": "OBV_MA5=-364299160 OBV_MA20=-296584610",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77468,8 +77473,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 6.1302,
         "margins": null,
-        "pb": 12.76304,
-        "pe": 14.794979,
+        "pb": 12.1756,
+        "pe": 14.493017,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -77491,9 +77496,9 @@
         "macd_prev": -12.081946574231637,
         "macd_signal": -13.55409123877397,
         "macd_signal_prev": -14.28392576441059,
-        "obv": -825591300.0,
-        "obv_ma20": -1293242555.0,
-        "obv_ma5": -1461342740.0,
+        "obv": -821394600.0,
+        "obv_ma20": -1293032720.0,
+        "obv_ma5": -1460503400.0,
         "pct_of_high_20d": 0.8569524376019082,
         "prev2_low": 130.35000610351562,
         "prev_3d_low": 118.25,
@@ -77509,8 +77514,8 @@
         "return_20d": 0.12674264173364547,
         "same_time_vol_ratio": null,
         "today_return": 0.0015578616258422606,
-        "vol_ratio": 0.7508786691446834,
-        "volume": 235451500.0,
+        "vol_ratio": 0.7637512793487735,
+        "volume": 239648200.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -77540,13 +77545,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.75 return=0.16%",
+          "detail": "vol_ratio=0.76 return=0.16%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-1461342740 OBV_MA20=-1293242555",
+          "detail": "OBV_MA5=-1460503400 OBV_MA20=-1293032720",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77620,7 +77625,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.75 return=0.16%",
+          "detail": "vol_ratio=0.76 return=0.16%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -77707,8 +77712,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 0.6109,
         "margins": null,
-        "pb": 5.6789274,
-        "pe": 21.32733,
+        "pb": 5.5265026,
+        "pe": 20.852873,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -77730,9 +77735,9 @@
         "macd_prev": 2.305056414349963,
         "macd_signal": 1.926974174649512,
         "macd_signal_prev": 1.6058236929616059,
-        "obv": -19858200.0,
-        "obv_ma20": -36289650.0,
-        "obv_ma5": -25218500.0,
+        "obv": -20848400.0,
+        "obv_ma20": -36339160.0,
+        "obv_ma5": -25416540.0,
         "pct_of_high_20d": 0.9495502376012899,
         "prev2_low": 258.7300109863281,
         "prev_3d_low": 247.11000061035156,
@@ -77748,8 +77753,8 @@
         "return_20d": 0.1581969516163675,
         "same_time_vol_ratio": null,
         "today_return": -0.004532293764292428,
-        "vol_ratio": 0.5749337916428228,
-        "volume": 3024100.0,
+        "vol_ratio": 0.7560712846224258,
+        "volume": 4014300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -77779,13 +77784,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.57 return=-0.45%",
+          "detail": "vol_ratio=0.76 return=-0.45%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-25218500 OBV_MA20=-36289650",
+          "detail": "OBV_MA5=-25416540 OBV_MA20=-36339160",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -77859,7 +77864,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.57 return=-0.45%",
+          "detail": "vol_ratio=0.76 return=-0.45%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -77946,7 +77951,7 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 12.3157,
         "margins": null,
-        "pb": 1.170429,
+        "pb": 1.0907242,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -77969,9 +77974,9 @@
         "macd_prev": -1.2480031744844418,
         "macd_signal": -1.5290750404221718,
         "macd_signal_prev": -1.6624644024266215,
-        "obv": 491746100.0,
-        "obv_ma20": 482922780.0,
-        "obv_ma5": 489167980.0,
+        "obv": 491678100.0,
+        "obv_ma20": 482919380.0,
+        "obv_ma5": 489154380.0,
         "pct_of_high_20d": 0.9488291269512587,
         "prev2_low": 19.5,
         "prev_3d_low": 17.639999389648438,
@@ -77987,8 +77992,8 @@
         "return_20d": 0.10226693905718554,
         "same_time_vol_ratio": null,
         "today_return": -0.00045684007129598303,
-        "vol_ratio": 1.7853210634871364,
-        "volume": 16190800.0,
+        "vol_ratio": 1.7921473681541888,
+        "volume": 16258800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -78024,7 +78029,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=489167980 OBV_MA20=482922780",
+          "detail": "OBV_MA5=489154380 OBV_MA20=482919380",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -78189,8 +78194,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 9.152,
         "margins": null,
-        "pb": 5.557263,
-        "pe": 121.86413,
+        "pb": 5.6647525,
+        "pe": 100.87054,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78428,8 +78433,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -0.277,
         "margins": null,
-        "pb": 3.6588757,
-        "pe": 42.053253,
+        "pb": 3.5039127,
+        "pe": 41.0,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78667,7 +78672,7 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 28.8256,
         "margins": null,
-        "pb": 1.283969,
+        "pb": 1.1742707,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -78690,9 +78695,9 @@
         "macd_prev": -0.27877052221197474,
         "macd_signal": -0.3479899692911332,
         "macd_signal_prev": -0.39082664546432655,
-        "obv": 1551459700.0,
-        "obv_ma20": 1458999580.0,
-        "obv_ma5": 1437268820.0,
+        "obv": 1551811300.0,
+        "obv_ma20": 1459017160.0,
+        "obv_ma5": 1437339140.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 3.9100000858306885,
         "prev_3d_low": 3.4800000190734863,
@@ -78708,8 +78713,8 @@
         "return_20d": 0.369680879901523,
         "same_time_vol_ratio": null,
         "today_return": 0.10042741116844356,
-        "vol_ratio": 1.7732576836435798,
-        "volume": 68099000.0,
+        "vol_ratio": 1.7815975727800304,
+        "volume": 68450600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -78739,13 +78744,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.77 return=10.04%",
+          "detail": "vol_ratio=1.78 return=10.04%",
           "passed": true,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1437268820 OBV_MA20=1458999580",
+          "detail": "OBV_MA5=1437339140 OBV_MA20=1459017160",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -78819,7 +78824,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.77 return=10.04%",
+          "detail": "vol_ratio=1.78 return=10.04%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -78906,8 +78911,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 5.5791,
         "margins": null,
-        "pb": 4.978396,
-        "pe": 20.47039,
+        "pb": 4.858236,
+        "pe": 20.146757,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78929,9 +78934,9 @@
         "macd_prev": -1.6872098813400243,
         "macd_signal": -3.9573007162664133,
         "macd_signal_prev": -4.80104437674144,
-        "obv": -513668300.0,
-        "obv_ma20": -778046960.0,
-        "obv_ma5": -592677140.0,
+        "obv": -513555300.0,
+        "obv_ma20": -778041310.0,
+        "obv_ma5": -592654540.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 116.48999786376953,
         "prev_3d_low": 106.61000061035156,
@@ -78947,8 +78952,8 @@
         "return_20d": 0.19557268937696382,
         "same_time_vol_ratio": null,
         "today_return": 0.004316821155679218,
-        "vol_ratio": 0.6803084590481694,
-        "volume": 27067300.0,
+        "vol_ratio": 0.68305159860079,
+        "volume": 27180300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -78984,7 +78989,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-592677140 OBV_MA20=-778046960",
+          "detail": "OBV_MA5=-592654540 OBV_MA20=-778041310",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79194,8 +79199,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 5.9857,
         "margins": null,
-        "pb": 14.093143,
-        "pe": 822.1,
+        "pb": 14.082286,
+        "pe": 864.7018,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -79217,9 +79222,9 @@
         "macd_prev": 27.613121678747632,
         "macd_signal": 25.123231463504645,
         "macd_signal_prev": 24.065218044468363,
-        "obv": 62012500.0,
-        "obv_ma20": 17726350.0,
-        "obv_ma5": 42912060.0,
+        "obv": 62054900.0,
+        "obv_ma20": 17728470.0,
+        "obv_ma5": 42920540.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 451.7300109863281,
         "prev_3d_low": 439.70001220703125,
@@ -79235,8 +79240,8 @@
         "return_20d": 0.43673540499435104,
         "same_time_vol_ratio": null,
         "today_return": 0.011919165890031946,
-        "vol_ratio": 0.8547865615097076,
-        "volume": 7450200.0,
+        "vol_ratio": 0.859442210236775,
+        "volume": 7492600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -79266,13 +79271,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.85 return=1.19%",
+          "detail": "vol_ratio=0.86 return=1.19%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=42912060 OBV_MA20=17726350",
+          "detail": "OBV_MA5=42920540 OBV_MA20=17728470",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79346,7 +79351,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.85 return=1.19%",
+          "detail": "vol_ratio=0.86 return=1.19%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -79433,8 +79438,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -6.1799,
         "margins": null,
-        "pb": 3.7742112,
-        "pe": 81.84,
+        "pb": 3.8184838,
+        "pe": 86.25001,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -79651,8 +79656,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 5.2128,
         "margins": null,
-        "pb": 44.419655,
-        "pe": 138.95302,
+        "pb": 44.14289,
+        "pe": 135.36185,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -79674,9 +79679,9 @@
         "macd_prev": 4.837345766821471,
         "macd_signal": 2.903124131144783,
         "macd_signal_prev": 2.06067416202068,
-        "obv": 1910653100.0,
-        "obv_ma20": 1834496715.0,
-        "obv_ma5": 1856702420.0,
+        "obv": 1910942100.0,
+        "obv_ma20": 1834511165.0,
+        "obv_ma5": 1856760220.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 186.74000549316406,
         "prev_3d_low": 177.22999572753906,
@@ -79692,8 +79697,8 @@
         "return_20d": 0.44288790410560197,
         "same_time_vol_ratio": null,
         "today_return": 0.01361009915822664,
-        "vol_ratio": 1.031693655986405,
-        "volume": 21190900.0,
+        "vol_ratio": 1.0450286350368887,
+        "volume": 21479900.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -79723,13 +79728,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.03 return=1.36%",
+          "detail": "vol_ratio=1.05 return=1.36%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1856702420 OBV_MA20=1834496715",
+          "detail": "OBV_MA5=1856760220 OBV_MA20=1834511165",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -79803,7 +79808,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.03 return=1.36%",
+          "detail": "vol_ratio=1.05 return=1.36%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -79890,8 +79895,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -1.4174,
         "margins": null,
-        "pb": 5.823548,
-        "pe": 13.003937,
+        "pb": 5.705067,
+        "pe": 12.739369,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -80129,7 +80134,7 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -12.0448,
         "margins": null,
-        "pb": 6.7327604,
+        "pb": 6.195197,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -80152,9 +80157,9 @@
         "macd_prev": 0.3613438793480981,
         "macd_signal": 0.06858793511916732,
         "macd_signal_prev": -0.08888956354041076,
-        "obv": 974215500.0,
-        "obv_ma20": 911289500.0,
-        "obv_ma5": 936466800.0,
+        "obv": 974294200.0,
+        "obv_ma20": 911293435.0,
+        "obv_ma5": 936482540.0,
         "pct_of_high_20d": 1.0,
         "prev2_low": 54.97999954223633,
         "prev_3d_low": 50.52000045776367,
@@ -80170,8 +80175,8 @@
         "return_20d": 0.3456627343872043,
         "same_time_vol_ratio": null,
         "today_return": 0.019856476233093057,
-        "vol_ratio": 1.6426058713195455,
-        "volume": 28308300.0,
+        "vol_ratio": 1.646796471225006,
+        "volume": 28387000.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -80201,13 +80206,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=1.64 return=1.99%",
+          "detail": "vol_ratio=1.65 return=1.99%",
           "passed": true,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=936466800 OBV_MA20=911289500",
+          "detail": "OBV_MA5=936482540 OBV_MA20=911293435",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -80281,7 +80286,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=1.64 return=1.99%",
+          "detail": "vol_ratio=1.65 return=1.99%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -80368,8 +80373,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 0.3456,
         "margins": null,
-        "pb": 4.0026894,
-        "pe": 32.553093,
+        "pb": 4.0305543,
+        "pe": 33.63252,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -80391,9 +80396,9 @@
         "macd_prev": 1.0043123112622823,
         "macd_signal": 1.617097831588231,
         "macd_signal_prev": 1.7022760258148713,
-        "obv": 275987000.0,
-        "obv_ma20": 270601710.0,
-        "obv_ma5": 270729580.0,
+        "obv": 275998600.0,
+        "obv_ma20": 270602290.0,
+        "obv_ma5": 270731900.0,
         "pct_of_high_20d": 0.9958790319627474,
         "prev2_low": 195.0500030517578,
         "prev_3d_low": 194.32000732421875,
@@ -80409,8 +80414,8 @@
         "return_20d": 0.0801388528153899,
         "same_time_vol_ratio": null,
         "today_return": 0.01839368750619874,
-        "vol_ratio": 0.85647278085263,
-        "volume": 3566100.0,
+        "vol_ratio": 0.8591390839003574,
+        "volume": 3577700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -80446,7 +80451,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=270729580 OBV_MA20=270601710",
+          "detail": "OBV_MA5=270731900 OBV_MA20=270602290",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -80632,8 +80637,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 4.6114,
         "margins": null,
-        "pb": 17.520935,
-        "pe": 102.14705,
+        "pb": 17.759054,
+        "pe": 107.98159,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -80871,8 +80876,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": 5.0098,
         "margins": null,
-        "pb": 5.83508,
-        "pe": 6.1438127,
+        "pb": 5.4850388,
+        "pe": 5.52046,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -80894,9 +80899,9 @@
         "macd_prev": -7.880128685454551,
         "macd_signal": -10.176723044612672,
         "macd_signal_prev": -10.912346777798724,
-        "obv": 2888653000.0,
-        "obv_ma20": 2815426950.0,
-        "obv_ma5": 2981377180.0,
+        "obv": 2888190800.0,
+        "obv_ma20": 2815403840.0,
+        "obv_ma5": 2981284740.0,
         "pct_of_high_20d": 0.8964473872227522,
         "prev2_low": 93.0999984741211,
         "prev_3d_low": 85.81999969482422,
@@ -80912,8 +80917,8 @@
         "return_20d": 0.15913681158890047,
         "same_time_vol_ratio": null,
         "today_return": -0.005091001107634052,
-        "vol_ratio": 0.8290573743604549,
-        "volume": 95852600.0,
+        "vol_ratio": 0.8328885962168195,
+        "volume": 96314800.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -80949,7 +80954,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=2981377180 OBV_MA20=2815426950",
+          "detail": "OBV_MA5=2981284740 OBV_MA20=2815403840",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -81089,7 +81094,7 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": -6.3578,
         "margins": null,
-        "pb": 76.03586,
+        "pb": 75.43918,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -81328,8 +81333,8 @@
         "eps_period": "2026-12-31",
         "eps_surprise_pct": 5.0206,
         "margins": null,
-        "pb": 2.941356,
-        "pe": 113.32614,
+        "pb": 2.627222,
+        "pe": 102.70073,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81351,9 +81356,9 @@
         "macd_prev": 6.25328319638561,
         "macd_signal": 1.0223084419111923,
         "macd_signal_prev": -0.6321982769824686,
-        "obv": -36564500.0,
-        "obv_ma20": -40845390.0,
-        "obv_ma5": -39082540.0,
+        "obv": -36576300.0,
+        "obv_ma20": -40845980.0,
+        "obv_ma5": -39084900.0,
         "pct_of_high_20d": 0.9827191867530054,
         "prev2_low": 462.3999938964844,
         "prev_3d_low": 443.80999755859375,
@@ -81369,8 +81374,8 @@
         "return_20d": 0.1928464833455159,
         "same_time_vol_ratio": null,
         "today_return": -0.017280813246994597,
-        "vol_ratio": 0.6090154469992454,
-        "volume": 1339700.0,
+        "vol_ratio": 0.6142148820425656,
+        "volume": 1351500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -81406,7 +81411,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-39082540 OBV_MA20=-40845390",
+          "detail": "OBV_MA5=-39084900 OBV_MA20=-40845980",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -81529,8 +81534,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 11.658474,
-        "pe": 659.86957,
+        "pb": 11.549394,
+        "pe": 626.4584,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81552,9 +81557,9 @@
         "macd_prev": 2.9456433292447457,
         "macd_signal": 1.1264578615888474,
         "macd_signal_prev": 0.5861136500066813,
-        "obv": 396370600.0,
-        "obv_ma20": -259226480.0,
-        "obv_ma5": 222451360.0,
+        "obv": 395863800.0,
+        "obv_ma20": -259251820.0,
+        "obv_ma5": 222350000.0,
         "pct_of_high_20d": 0.9855195082627334,
         "prev2_low": 145.7100067138672,
         "prev_3d_low": 144.3300018310547,
@@ -81570,8 +81575,8 @@
         "return_20d": 0.18765164085713582,
         "same_time_vol_ratio": null,
         "today_return": -0.01448049173726662,
-        "vol_ratio": 0.8385435462375685,
-        "volume": 96906700.0,
+        "vol_ratio": 0.8427441500876778,
+        "volume": 97413500.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -81601,7 +81606,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=222451360 OBV_MA20=-259226480",
+          "detail": "OBV_MA5=222350000 OBV_MA20=-259251820",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -81741,8 +81746,8 @@
         "eps_period": "2026-09-30",
         "eps_surprise_pct": -13.1774,
         "margins": null,
-        "pb": 12.790961,
-        "pe": 36.226437,
+        "pb": 12.949607,
+        "pe": 37.72683,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81963,8 +81968,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 35.866558,
-        "pe": 392.57574,
+        "pb": 35.279625,
+        "pe": 386.1515,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82154,48 +82159,18 @@
     },
     "TSLA": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.2962962962962963,
-        "target_price_events": [
-          {
-            "date": "2026-12-18",
-            "firm": "Benzinga",
-            "headline": "Seaport Global Maintains Buy on Tesla, Raises Price Target to $483",
-            "previous_target": null,
-            "published_at": "2026-12-18T12:02:45+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 483.0,
-            "upside_pct": 0.23359041083686538,
-            "url": "https://finnhub.io/api/news?id=e6c24ddcf6928ce90664dc0507848a2916cabecad3ee81675ae5e5254e49d954"
-          }
-        ]
+        "rating": null,
+        "rating_score": null,
+        "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.48,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.33,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.41,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.5,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 10.1423,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
-        "pb": 17.333984,
-        "pe": 412.14737,
+        "pb": 17.361431,
+        "pe": 435.73334,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82217,9 +82192,9 @@
         "macd_prev": -3.526888098325628,
         "macd_signal": -2.9831312699913153,
         "macd_signal_prev": -3.24113140083638,
-        "obv": 1068196500.0,
-        "obv_ma20": 1040424920.0,
-        "obv_ma5": 1050210720.0,
+        "obv": 1068126100.0,
+        "obv_ma20": 1040421400.0,
+        "obv_ma5": 1050196640.0,
         "pct_of_high_20d": 0.921791128032431,
         "prev2_low": 371.0799865722656,
         "prev_3d_low": 358.92999267578125,
@@ -82235,8 +82210,8 @@
         "return_20d": 0.1322075075252629,
         "same_time_vol_ratio": null,
         "today_return": -0.004550830316658039,
-        "vol_ratio": 0.737903294019164,
-        "volume": 27044200.0,
+        "vol_ratio": 0.7397531155210487,
+        "volume": 27114600.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -82272,7 +82247,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=1050210720 OBV_MA20=1040424920",
+          "detail": "OBV_MA5=1050196640 OBV_MA20=1040421400",
           "passed": true,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -82291,8 +82266,8 @@
           "weight": 0.75
         },
         {
-          "detail": "2026-12-18 Benzinga target 483.00, upside=+23.36%",
-          "passed": true,
+          "detail": "no 7d target raise with target >= close * 1.10",
+          "passed": false,
           "rule": "\u6cd5\u4eba\u76ee\u6a19\u50f9\u4e0a\u8abf\u4e14\u9ad8\u65bc\u73fe\u50f910%\uff087\u65e5\u5167\uff09",
           "weight": 2.0
         },
@@ -82353,7 +82328,7 @@
           "weight": 0.0
         }
       ],
-      "score": 4.25,
+      "score": 2.25,
       "score_regime": {
         "as_of": "2026-12-21",
         "benchmark": "SPY",
@@ -82385,22 +82360,9 @@
     },
     "TSM": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.7619047619047619,
-        "target_price_events": [
-          {
-            "date": "2026-12-18",
-            "firm": "TSMC Stock Gains as Goldman",
-            "headline": "TSMC Stock Gains as Goldman Raises Price Target to $700",
-            "previous_target": null,
-            "published_at": "2026-12-18T13:49:09+00:00",
-            "raise_pct": null,
-            "source": "Yahoo",
-            "target_price": 700.0,
-            "upside_pct": 0.9550887702321507,
-            "url": "https://finnhub.io/api/news?id=1bfb8b4ca9992f9a925dac1ab7d03ed9fe9b6ad6a930c522d6fe3d219cb504c4"
-          }
-        ]
+        "rating": null,
+        "rating_score": null,
+        "target_price_events": []
       },
       "chip": null,
       "fundamental": {
@@ -82408,8 +82370,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 68.77291,
-        "pe": 23.340286,
+        "pb": 66.66962,
+        "pe": 22.49449,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82431,9 +82393,9 @@
         "macd_prev": -12.236862122865602,
         "macd_signal": -14.121728989211377,
         "macd_signal_prev": -15.103883578733534,
-        "obv": 89222200.0,
-        "obv_ma20": 94119915.0,
-        "obv_ma5": 79683600.0,
+        "obv": 89445500.0,
+        "obv_ma20": 94131080.0,
+        "obv_ma5": 79728260.0,
         "pct_of_high_20d": 0.9463945908577946,
         "prev2_low": 343.6000061035156,
         "prev_3d_low": 326.0899963378906,
@@ -82449,8 +82411,8 @@
         "return_20d": 0.12340377818179338,
         "same_time_vol_ratio": null,
         "today_return": 0.008392978670700213,
-        "vol_ratio": 0.6848335719691881,
-        "volume": 10450800.0,
+        "vol_ratio": 0.6989548843058465,
+        "volume": 10674100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -82480,13 +82442,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.68 return=0.84%",
+          "detail": "vol_ratio=0.70 return=0.84%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=79683600 OBV_MA20=94119915",
+          "detail": "OBV_MA5=79728260 OBV_MA20=94131080",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -82505,8 +82467,8 @@
           "weight": 0.75
         },
         {
-          "detail": "2026-12-18 TSMC Stock Gains as Goldman target 700.00, upside=+95.51%",
-          "passed": true,
+          "detail": "no 7d target raise with target >= close * 1.10",
+          "passed": false,
           "rule": "\u6cd5\u4eba\u76ee\u6a19\u50f9\u4e0a\u8abf\u4e14\u9ad8\u65bc\u73fe\u50f910%\uff087\u65e5\u5167\uff09",
           "weight": 2.0
         },
@@ -82560,7 +82522,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.68 return=0.84%",
+          "detail": "vol_ratio=0.70 return=0.84%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -82574,7 +82536,7 @@
           "weight": 0.0
         }
       ],
-      "score": 1.9100000000000001,
+      "score": 0.0,
       "score_regime": {
         "as_of": "2026-12-21",
         "benchmark": "SPY",
@@ -82630,8 +82592,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 14.246308,
-        "pe": 37.708702,
+        "pb": 13.904716,
+        "pe": 37.854733,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82852,7 +82814,7 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 7.393799,
+        "pb": 7.034558,
         "pe": null,
         "revenues": null,
         "source": "yfinance/finnhub"
@@ -82875,9 +82837,9 @@
         "macd_prev": 0.43930635348615255,
         "macd_signal": 1.0078301166462338,
         "macd_signal_prev": 1.0689645659548486,
-        "obv": 228894000.0,
-        "obv_ma20": 211613685.0,
-        "obv_ma5": 205201760.0,
+        "obv": 228910100.0,
+        "obv_ma20": 211614490.0,
+        "obv_ma5": 205204980.0,
         "pct_of_high_20d": 0.9996306471431194,
         "prev2_low": 45.5,
         "prev_3d_low": 45.5,
@@ -82893,8 +82855,8 @@
         "return_20d": 0.20960896241598292,
         "same_time_vol_ratio": null,
         "today_return": 0.08390073201094062,
-        "vol_ratio": 1.8068693213866875,
-        "volume": 17810600.0,
+        "vol_ratio": 1.8083549698137495,
+        "volume": 17826700.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -82930,7 +82892,7 @@
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=205201760 OBV_MA20=211613685",
+          "detail": "OBV_MA5=205204980 OBV_MA20=211614490",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -83074,8 +83036,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 4.4547668,
-        "pe": 35.541176,
+        "pb": 4.4916315,
+        "pe": 36.698795,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83097,9 +83059,9 @@
         "macd_prev": -2.3134002191686207,
         "macd_signal": -1.997066311015723,
         "macd_signal_prev": -1.9506269193731314,
-        "obv": -298594300.0,
-        "obv_ma20": -291621845.0,
-        "obv_ma5": -353248580.0,
+        "obv": -298565400.0,
+        "obv_ma20": -291620400.0,
+        "obv_ma5": -353242800.0,
         "pct_of_high_20d": 0.9067987492051998,
         "prev2_low": 58.42300033569336,
         "prev_3d_low": 56.130001068115234,
@@ -83115,8 +83077,8 @@
         "return_20d": -0.048054245991773215,
         "same_time_vol_ratio": null,
         "today_return": 0.009861212098181582,
-        "vol_ratio": 0.9645366120384374,
-        "volume": 21935400.0,
+        "vol_ratio": 0.9657460312574885,
+        "volume": 21964300.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -83146,13 +83108,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.96 return=0.99%",
+          "detail": "vol_ratio=0.97 return=0.99%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-353248580 OBV_MA20=-291621845",
+          "detail": "OBV_MA5=-353242800 OBV_MA20=-291620400",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -83226,7 +83188,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.96 return=0.99%",
+          "detail": "vol_ratio=0.97 return=0.99%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -83296,8 +83258,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 3.1852725,
-        "pe": 19.92743,
+        "pb": 3.1430736,
+        "pe": 19.64098,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83319,9 +83281,9 @@
         "macd_prev": -9.361749684811343,
         "macd_signal": -9.762308381876343,
         "macd_signal_prev": -10.037248748032605,
-        "obv": -202084300.0,
-        "obv_ma20": -193806235.0,
-        "obv_ma5": -205204460.0,
+        "obv": -201961000.0,
+        "obv_ma20": -193800070.0,
+        "obv_ma5": -205179800.0,
         "pct_of_high_20d": 0.9607681345938107,
         "prev2_low": 337.1700134277344,
         "prev_3d_low": 325.25,
@@ -83337,8 +83299,8 @@
         "return_20d": 0.026129188534155023,
         "same_time_vol_ratio": null,
         "today_return": 0.004175340394287241,
-        "vol_ratio": 0.8400489690948644,
-        "volume": 5722800.0,
+        "vol_ratio": 0.8573722708023979,
+        "volume": 5846100.0,
         "volume_projection_capped": false,
         "volume_projection_reliable": false,
         "volume_projection_source": null
@@ -83368,13 +83330,13 @@
           "weight": 0.75
         },
         {
-          "detail": "vol_ratio=0.84 return=0.42%",
+          "detail": "vol_ratio=0.86 return=0.42%",
           "passed": false,
           "rule": "\u653e\u91cf\u4e0a\u6f32 (vol>1.2x & up day)",
           "weight": 2.25
         },
         {
-          "detail": "OBV_MA5=-205204460 OBV_MA20=-193806235",
+          "detail": "OBV_MA5=-205179800 OBV_MA20=-193800070",
           "passed": false,
           "rule": "OBV 5d > OBV 20d",
           "weight": 0.5
@@ -83441,7 +83403,7 @@
           "weight": 0.0
         },
         {
-          "detail": "vol_ratio=0.84 return=0.42%",
+          "detail": "vol_ratio=0.86 return=0.42%",
           "passed": false,
           "rule": "\u8ce3\u58d3\u6263\u5206\uff1a\u653e\u91cf\u4e0b\u8dcc (vol>1.3x)",
           "score": 0.0,
@@ -83497,8 +83459,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 22.57526,
-        "pe": 34.75502,
+        "pb": 22.889341,
+        "pe": 35.61039,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83698,8 +83660,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 13.6515045,
-        "pe": 36.46355,
+        "pb": 12.715886,
+        "pe": 34.414772,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83899,8 +83861,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 6.300895,
-        "pe": 33.487854,
+        "pb": 6.2959437,
+        "pe": 33.46154,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -84121,8 +84083,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 9.83588,
-        "pe": 44.079712,
+        "pb": 9.717809,
+        "pe": 46.745247,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -84322,8 +84284,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 1.9401487,
-        "pe": 96.73684,
+        "pb": 1.9599408,
+        "pe": 97.72368,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
