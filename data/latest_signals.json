@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-23T01:27:30.013221+00:00",
+  "generated_at": "2026-12-23T02:20:17.199691+00:00",
   "last_run": {
     "tw": "2026-12-22T17:57:53.475662+00:00",
     "tw_eod": "2026-12-22T17:57:53.475662+00:00",
     "tw_intraday": "2026-10-21T04:19:39.406345+00:00",
-    "us": "2026-12-23T01:27:30.013221+00:00",
-    "us_eod": "2026-12-23T01:27:30.013221+00:00",
+    "us": "2026-12-23T02:20:17.199691+00:00",
+    "us_eod": "2026-12-23T02:20:17.199691+00:00",
     "us_intraday": "2026-08-31T02:38:16.095797+00:00"
   },
   "market_regime": {
-    "generated_at": "2026-12-23T01:29:38.085304+00:00",
+    "generated_at": "2026-12-23T02:21:36.696950+00:00",
     "markets": {
       "tw": {
         "indexes": [
           {
             "above_all_mas": false,
             "as_of": "2026-12-23",
-            "close": 38396.19140625,
+            "close": 37823.3515625,
             "indicators": {
               "big_bull_low": null,
-              "close": 38396.19140625,
-              "d": 50.108839493228956,
+              "close": 37823.3515625,
+              "d": 48.7754097763692,
               "d_prev": 41.747407726882045,
               "high_20d": 42043.08984375,
               "high_5d": 39520.69140625,
-              "k": 66.83170302592278,
+              "k": 62.83141387534352,
               "k_prev": 63.07937528734772,
-              "ma10": 37894.604296875,
-              "ma20": 39019.130078125,
-              "ma240": 40438.10795084635,
-              "ma5": 38297.60234375,
-              "macd": -976.8073504950589,
-              "macd_hist": 209.5258364498659,
+              "ma10": 37837.3203125,
+              "ma20": 38990.4880859375,
+              "ma240": 40435.72111816406,
+              "ma5": 38183.034375,
+              "macd": -1022.5039762073066,
+              "macd_hist": 172.96853588006798,
               "macd_prev": -1047.422598681027,
-              "macd_signal": -1186.3331869449248,
+              "macd_signal": -1195.4725120873745,
               "macd_signal_prev": -1238.7146460573913,
               "obv": 255858700.0,
               "obv_ma20": 241499460.0,
               "obv_ma5": 250294820.0,
-              "pct_of_high_20d": 0.9132580775805625,
+              "pct_of_high_20d": 0.8996330122992305,
               "prev2_low": 38131.2890625,
               "prev_3d_low": 37487.8515625,
               "prev_5d_low": 34847.87890625,
@@ -50,23 +50,23 @@
               "prev_ma5": 37838.77578125,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": -0.043022407436939525,
+              "return_20d": -0.05729973220584461,
               "same_time_vol_ratio": null,
-              "today_return": -0.028453449572548917,
+              "today_return": -0.04294813130424069,
               "vol_ratio": 0.0,
               "volume": 0.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 37894.604296875,
-            "ma20": 39019.130078125,
-            "ma240": 40438.10795084635,
-            "ma5": 38297.60234375,
+            "ma10": 37837.3203125,
+            "ma20": 38990.4880859375,
+            "ma240": 40435.72111816406,
+            "ma5": 38183.034375,
             "name": "\u52a0\u6b0a\u6307\u6578",
             "status": "ok",
             "symbol": "^TWII",
-            "today_return": -0.028453449572548917
+            "today_return": -0.04294813130424069
           },
           {
             "error": "no OHLCV data for ^TWOII",
@@ -79,18 +79,18 @@
           "as_of": "2026-12-23",
           "benchmark": "0050.TW",
           "benchmark_name": "\u5143\u5927\u53f0\u706350",
-          "close": 89.8499984741211,
-          "drawdown_120d": -0.22875537790453992,
+          "close": 88.5,
+          "drawdown_120d": -0.24034334763948495,
           "label": "\u7a7a\u982d / \u6025\u8dcc",
-          "ma10": 88.73499984741211,
-          "ma20": 91.89750022888184,
-          "ma240": 93.69562486012777,
-          "ma5": 88.25999908447265,
-          "ma60": 100.7066665649414,
+          "ma10": 88.6,
+          "ma20": 91.83000030517579,
+          "ma240": 93.68999986648559,
+          "ma5": 87.98999938964843,
+          "ma60": 100.68416659037273,
           "market": "tw",
           "prev_ma5": 87.7,
           "reason": "0050.TW \u8ddd 120 \u65e5\u9ad8\u9ede\u56de\u64a4\u9054 12% \u4ee5\u4e0a\uff0c\u4fdd\u7559\u73fe\u91d1\u3001\u964d\u4f4e\u8ffd\u50f9\u3002",
-          "return_60d": -0.19669200089520045,
+          "return_60d": -0.20876172367157986,
           "strategy": "bear_crash",
           "thresholds": {
             "bear_downtrend_close_below_ma240": true,
@@ -68586,7 +68586,7 @@
         "eps_surprise_pct": 9.2245,
         "margins": null,
         "pb": 4.597183,
-        "pe": 18.894077,
+        "pe": 21.371696,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -69206,7 +69206,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 19.482668,
-        "pe": 46.814117,
+        "pe": 47.79653,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71543,7 +71543,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 1.2071483,
-        "pe": 19.163092,
+        "pe": 19.540482,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75065,7 +75065,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": -20.351717,
-        "pe": 40.94274,
+        "pe": 39.922237,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -76112,7 +76112,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 7.438979,
-        "pe": 101.591194,
+        "pe": 100.956245,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -76989,32 +76989,15 @@
     },
     "NFLX": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.107142857142857,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.87,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.8,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.7,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.56,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 3.6825,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 8.861469,
         "pe": 18.265896,
@@ -77207,32 +77190,15 @@
     },
     "NOW": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.8653846153846154,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 1.0,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.9,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.97,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.92,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -3.2976,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 6.252972,
         "pe": 56.762592,
@@ -77446,32 +77412,15 @@
     },
     "NVDA": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.9295774647887325,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 2.68,
-            "period": "2026-12-31"
-          },
-          {
-            "eps": 2.22,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 1.87,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 1.62,
-            "period": "2026-03-31"
-          }
-        ],
-        "eps_period": "2026-12-31",
-        "eps_surprise_pct": 6.1302,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 12.1756,
         "pe": 14.493017,
@@ -77685,35 +77634,18 @@
     },
     "NXPI": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.108108108108108,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 4.2,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 3.61,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 3.05,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 3.35,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 0.6109,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.5265026,
-        "pe": 20.852873,
+        "pe": 20.754894,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -77924,32 +77856,15 @@
     },
     "OKLO": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.193548387096774,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": -0.22,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": -0.28,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": -0.19,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": -0.27,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 12.3157,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 1.0907242,
         "pe": null,
@@ -78142,60 +78057,18 @@
     },
     "OKTA": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.9803921568627452,
-        "target_price_events": [
-          {
-            "date": "2026-12-18",
-            "firm": "Benzinga",
-            "headline": "Wells Fargo Maintains Overweight on Okta, Raises Price Target to $245",
-            "previous_target": null,
-            "published_at": "2026-12-18T11:30:02+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 245.0,
-            "upside_pct": 0.0926281258895374,
-            "url": "https://finnhub.io/api/news?id=5c7c2ab933d40eeed2004e610d2777a5ab5c6926a5527ed833cd9d62c2b49776"
-          },
-          {
-            "date": "2026-12-16",
-            "firm": "Benzinga",
-            "headline": "Stifel Maintains Buy on Okta, Raises Price Target to $240",
-            "previous_target": null,
-            "published_at": "2026-12-16T10:59:08+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 240.0,
-            "upside_pct": 0.07032959270811845,
-            "url": "https://finnhub.io/api/news?id=1676279f2d8a811244622e0967fbb64de2c286d0d3ae9fed09eed709e07df677"
-          }
-        ]
+        "rating": null,
+        "rating_score": null,
+        "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 1.04,
-            "period": "2026-12-31"
-          },
-          {
-            "eps": 1.05,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.91,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.9,
-            "period": "2026-03-31"
-          }
-        ],
-        "eps_period": "2026-12-31",
-        "eps_surprise_pct": 9.152,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
-        "pb": 5.6647525,
-        "pe": 100.87054,
+        "pb": 5.599891,
+        "pe": 122.79891,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78406,35 +78279,18 @@
     },
     "ON": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.3076923076923075,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.9,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.74,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.64,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.64,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -0.277,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 3.5039127,
-        "pe": 41.0,
+        "pe": 40.272186,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78645,32 +78501,15 @@
     },
     "ONDS": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.75,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": -0.1,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": -0.14,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": -0.07,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": -0.08,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 28.8256,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 1.1742707,
         "pe": null,
@@ -78884,32 +78723,15 @@
     },
     "ORCL": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.851063829787234,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 2.04,
-            "period": "2026-12-31"
-          },
-          {
-            "eps": 1.92,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 2.03,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 1.79,
-            "period": "2026-03-31"
-          }
-        ],
-        "eps_period": "2026-12-31",
-        "eps_surprise_pct": 5.5791,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 4.858236,
         "pe": 20.146757,
@@ -79123,81 +78945,15 @@
     },
     "PANW": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.9672131147540983,
-        "target_price_events": [
-          {
-            "date": "2026-12-21",
-            "firm": "Benzinga",
-            "headline": "Citizens Maintains Market Outperform on Palo Alto Networks, Raises Price Target to $525",
-            "previous_target": null,
-            "published_at": "2026-12-21T10:26:25+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 525.0,
-            "upside_pct": 0.06434738192025025,
-            "url": "https://finnhub.io/api/news?id=7651cece4409b65c4a1ad4964186205436fe43a9bf061100a4b3b77ed27c0d77"
-          },
-          {
-            "date": "2026-12-18",
-            "firm": "Benzinga",
-            "headline": "Wells Fargo Maintains Overweight on Palo Alto Networks, Raises Price Target to $540",
-            "previous_target": null,
-            "published_at": "2026-12-18T11:57:19+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 540.0,
-            "upside_pct": 0.0947573071179717,
-            "url": "https://finnhub.io/api/news?id=de06f64b6a567ec744f2a2ee339969e02ceb94a6ea04adbc8a38d4c6e5769d71"
-          },
-          {
-            "date": "2026-12-16",
-            "firm": "Benzinga",
-            "headline": "JP Morgan Maintains Overweight on Palo Alto Networks, Raises Price Target to $493",
-            "previous_target": null,
-            "published_at": "2026-12-16T15:09:05+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 493.0,
-            "upside_pct": -0.0005271251682221756,
-            "url": "https://finnhub.io/api/news?id=00835df4e1b92856a5455e3b5ac0091cb2f1c02b4e687ce616992b6b42a2e170"
-          },
-          {
-            "date": "2026-12-16",
-            "firm": "Benzinga",
-            "headline": "Stifel Maintains Buy on Palo Alto Networks, Raises Price Target to $510",
-            "previous_target": null,
-            "published_at": "2026-12-16T11:05:55+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 510.0,
-            "upside_pct": 0.03393745672252879,
-            "url": "https://finnhub.io/api/news?id=1da5d4cff5955acadd27aa721302a8c909d287d5bf99892a506b152b98961592"
-          }
-        ]
+        "rating": null,
+        "rating_score": null,
+        "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 1.05,
-            "period": "2026-12-31"
-          },
-          {
-            "eps": 1.02,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.85,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 1.03,
-            "period": "2026-03-31"
-          }
-        ],
-        "eps_period": "2026-12-31",
-        "eps_surprise_pct": 5.9857,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 14.082286,
         "pe": 864.7018,
@@ -79411,32 +79167,15 @@
     },
     "PINS": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.3333333333333335,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.46,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.43,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.27,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.67,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -6.1799,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 3.8184838,
         "pe": 86.25001,
@@ -79629,35 +79368,18 @@
     },
     "PLTR": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.0238095238095237,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.44,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.41,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.33,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.25,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 5.2128,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 44.14289,
-        "pe": 135.36185,
+        "pe": 138.08725,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -79868,32 +79590,15 @@
     },
     "QCOM": {
       "analyst": {
-        "rating": "Hold",
-        "rating_score": 2.5434782608695654,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 2.17,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 2.21,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 2.65,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 3.5,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -1.4174,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.705067,
         "pe": 12.739369,
@@ -80107,32 +79812,15 @@
     },
     "RKLB": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.967741935483871,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": -0.08,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": -0.08,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": -0.07,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": -0.09,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -12.0448,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 6.195197,
         "pe": null,
@@ -80346,35 +80034,18 @@
     },
     "RTX": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.1875,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 1.8,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 1.89,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 1.78,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 1.55,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 0.3456,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 4.0305543,
-        "pe": 33.63252,
+        "pe": 32.779713,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -80585,57 +80256,15 @@
     },
     "SHOP": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.0172413793103448,
-        "target_price_events": [
-          {
-            "date": "2026-12-17",
-            "firm": "Benzinga",
-            "headline": "Piper Sandler Maintains Overweight on Shopify, Raises Price Target to $190",
-            "previous_target": null,
-            "published_at": "2026-12-17T13:56:01+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 190.0,
-            "upside_pct": 0.09415494775808697,
-            "url": "https://finnhub.io/api/news?id=c62bb54a2e30f645be929f6fe7f76ca6e35f94c69fa424fbcefdf1d2b23d8f51"
-          },
-          {
-            "date": "2026-12-16",
-            "firm": "Benzinga",
-            "headline": "Mizuho Maintains Outperform on Shopify, Raises Price Target to $200",
-            "previous_target": null,
-            "published_at": "2026-12-16T13:44:47+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 200.0,
-            "upside_pct": 0.15174205027167065,
-            "url": "https://finnhub.io/api/news?id=cabf65d6bbc08323f745730ef117716935f422b3bf3dd7fd8f5bed56fc3be2a0"
-          }
-        ]
+        "rating": null,
+        "rating_score": null,
+        "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.49,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.42,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.36,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.48,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 4.6114,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 17.759054,
         "pe": 107.98159,
@@ -80734,8 +80363,8 @@
           "weight": 0.75
         },
         {
-          "detail": "2026-12-16 Benzinga target 200.00, upside=+15.17%",
-          "passed": true,
+          "detail": "no 7d target raise with target >= close * 1.10",
+          "passed": false,
           "rule": "\u6cd5\u4eba\u76ee\u6a19\u50f9\u4e0a\u8abf\u4e14\u9ad8\u65bc\u73fe\u50f910%\uff087\u65e5\u5167\uff09",
           "weight": 2.0
         },
@@ -80803,7 +80432,7 @@
           "weight": 0.0
         }
       ],
-      "score": 11.5,
+      "score": 9.5,
       "score_regime": {
         "as_of": "2026-12-21",
         "benchmark": "SPY",
@@ -80849,35 +80478,18 @@
     },
     "SNDK": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.8285714285714285,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 6.18875,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 4.90625,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 2.92625,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 6.2,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 5.0098,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.4850388,
-        "pe": 5.52046,
+        "pe": 5.7752504,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81067,32 +80679,15 @@
     },
     "SNOW": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.8771929824561404,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.57,
-            "period": "2026-12-31"
-          },
-          {
-            "eps": 0.62,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.39,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.32,
-            "period": "2026-03-31"
-          }
-        ],
-        "eps_period": "2026-12-31",
-        "eps_surprise_pct": -6.3578,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 75.43918,
         "pe": null,
@@ -81306,32 +80901,15 @@
     },
     "SNPS": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.7741935483870968,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 4.42,
-            "period": "2026-12-31"
-          },
-          {
-            "eps": 3.91,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 3.35,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 3.77,
-            "period": "2026-03-31"
-          }
-        ],
-        "eps_period": "2026-12-31",
-        "eps_surprise_pct": 5.0206,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 2.627222,
         "pe": 102.70073,
@@ -81535,7 +81113,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 11.549394,
-        "pe": 626.4584,
+        "pe": 653.6957,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81719,32 +81297,15 @@
     },
     "SPOT": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.020408163265306,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 2.48,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 2.61,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 3.45,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 4.43,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -13.1774,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 12.949607,
         "pe": 37.72683,
@@ -82170,7 +81731,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 17.361431,
-        "pe": 435.73334,
+        "pe": 412.80002,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83037,7 +82598,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 4.4916315,
-        "pe": 36.698795,
+        "pe": 35.835293,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83460,7 +83021,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 22.889341,
-        "pe": 35.61039,
+        "pe": 35.238556,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83661,7 +83222,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 12.715886,
-        "pe": 34.414772,
+        "pe": 33.96449,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -84083,8 +83644,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 9.717809,
-        "pe": 46.745247,
+        "pb": 9.939364,
+        "pe": 44.54348,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
