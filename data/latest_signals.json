@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T17:43:33.849637+00:00",
+  "generated_at": "2026-12-26T01:16:13.843863+00:00",
   "last_run": {
     "tw": "2026-12-25T17:43:33.849637+00:00",
     "tw_eod": "2026-12-25T17:43:33.849637+00:00",
     "tw_intraday": "2026-10-21T04:19:39.406345+00:00",
-    "us": "2026-12-25T03:04:14.821204+00:00",
-    "us_eod": "2026-12-25T03:04:14.821204+00:00",
+    "us": "2026-12-26T01:16:13.843863+00:00",
+    "us_eod": "2026-12-26T01:16:13.843863+00:00",
     "us_intraday": "2026-08-31T02:38:16.095797+00:00"
   },
   "market_regime": {
-    "generated_at": "2026-12-25T17:45:36.690006+00:00",
+    "generated_at": "2026-12-26T01:17:20.645778+00:00",
     "markets": {
       "tw": {
         "indexes": [
@@ -65775,7 +65775,7 @@
         "eps_surprise_pct": 0.6168,
         "margins": null,
         "pb": 9.003207,
-        "pe": 23.744612,
+        "pe": 23.575277,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66505,7 +66505,7 @@
         "eps_surprise_pct": -5.6415,
         "margins": null,
         "pb": 4.8312984,
-        "pe": 22.203238,
+        "pe": 22.16734,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66697,20 +66697,7 @@
       "analyst": {
         "rating": "Buy",
         "rating_score": 1.9189189189189189,
-        "target_price_events": [
-          {
-            "date": "2026-12-18",
-            "firm": "Benzinga",
-            "headline": "Evercore ISI Group Maintains Outperform on AppLovin, Raises Price Target to $600",
-            "previous_target": null,
-            "published_at": "2026-12-18T11:31:17+00:00",
-            "raise_pct": null,
-            "source": "Benzinga",
-            "target_price": 600.0,
-            "upside_pct": 0.18659153019357255,
-            "url": "https://finnhub.io/api/news?id=c975af6b6eaf48d13ba37b26ba45d1622f7729be91a884a45cbc169a9bfb3a57"
-          }
-        ]
+        "target_price_events": []
       },
       "chip": null,
       "fundamental": {
@@ -66736,7 +66723,7 @@
         "eps_surprise_pct": 5.4051,
         "margins": null,
         "pb": 50.788467,
-        "pe": 33.44246,
+        "pe": 34.050503,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66832,8 +66819,8 @@
           "weight": 0.75
         },
         {
-          "detail": "2026-12-18 Benzinga target 600.00, upside=+18.66%",
-          "passed": true,
+          "detail": "no 7d target raise with target >= close * 1.10",
+          "passed": false,
           "rule": "\u6cd5\u4eba\u76ee\u6a19\u50f9\u4e0a\u8abf\u4e14\u9ad8\u65bc\u73fe\u50f910%\uff087\u65e5\u5167\uff09",
           "weight": 2.0
         },
@@ -66894,7 +66881,7 @@
           "weight": 0.0
         }
       ],
-      "score": 6.25,
+      "score": 4.25,
       "score_regime": {
         "as_of": "2026-12-24",
         "benchmark": "SPY",
@@ -67193,7 +67180,7 @@
         "eps_surprise_pct": 17.1037,
         "margins": null,
         "pb": 1154.4879,
-        "pe": 33.454594,
+        "pe": 33.084156,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67671,7 +67658,7 @@
         "eps_surprise_pct": -59.0271,
         "margins": null,
         "pb": 19.639225,
-        "pe": 16.637949,
+        "pe": 16.74097,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70918,7 +70905,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 16.940535,
-        "pe": 13.658367,
+        "pe": 13.826495,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71743,7 +71730,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.3908963,
-        "pe": 14.922602,
+        "pe": 15.101829,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71965,7 +71952,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.460053,
-        "pe": 15.153131,
+        "pe": 15.295562,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -72166,7 +72153,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 6.9045043,
-        "pe": 34.83636,
+        "pe": 35.31797,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73192,7 +73179,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 7.6102753,
-        "pe": 38.87783,
+        "pe": 39.113808,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73393,7 +73380,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 2.3545508,
-        "pe": 12.962962,
+        "pe": 13.066275,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -74017,7 +74004,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 29.871645,
-        "pe": 43.138702,
+        "pe": 43.81078,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75265,7 +75252,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": -590.5967,
-        "pe": 22.529827,
+        "pe": 22.708069,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -80044,7 +80031,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 4.1190224,
-        "pe": 33.49921,
+        "pe": 34.37073,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81307,7 +81294,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 13.009885,
-        "pe": 37.35577,
+        "pe": 37.87934,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81931,7 +81918,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 66.86554,
-        "pe": 22.678175,
+        "pe": 22.560595,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82819,7 +82806,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 3.2000694,
-        "pe": 19.771446,
+        "pe": 19.997147,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
