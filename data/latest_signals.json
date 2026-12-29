@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-29T03:44:29.210099+00:00",
+  "generated_at": "2026-12-29T04:13:09.502943+00:00",
   "last_run": {
     "tw": "2026-12-28T21:29:10.562635+00:00",
     "tw_eod": "2026-12-28T21:29:10.562635+00:00",
     "tw_intraday": "2026-10-21T04:19:39.406345+00:00",
-    "us": "2026-12-29T03:44:29.210099+00:00",
-    "us_eod": "2026-12-29T03:44:29.210099+00:00",
+    "us": "2026-12-29T04:13:09.502943+00:00",
+    "us_eod": "2026-12-29T04:13:09.502943+00:00",
     "us_intraday": "2026-08-31T02:38:16.095797+00:00"
   },
   "market_regime": {
-    "generated_at": "2026-12-29T03:46:36.811251+00:00",
+    "generated_at": "2026-12-29T04:14:54.271931+00:00",
     "markets": {
       "tw": {
         "indexes": [
           {
             "above_all_mas": false,
             "as_of": "2026-12-29",
-            "close": 38865.33984375,
+            "close": 38662.609375,
             "indicators": {
               "big_bull_low": null,
-              "close": 38865.33984375,
-              "d": 63.44856478732885,
+              "close": 38662.609375,
+              "d": 62.9766583120835,
               "d_prev": 59.86137510139112,
               "high_20d": 42043.08984375,
-              "high_5d": 38865.33984375,
-              "k": 70.62294415920432,
+              "high_5d": 38667.48828125,
+              "k": 69.20722473346828,
               "k_prev": 63.8519592226768,
-              "ma10": 37990.81953125,
-              "ma20": 38746.29296875,
-              "ma240": 40595.908382161455,
-              "ma5": 38142.86328125,
-              "macd": -778.0843603613321,
-              "macd_hist": 225.2161095055567,
+              "ma10": 37970.546484375,
+              "ma20": 38736.1564453125,
+              "ma240": 40595.063671875,
+              "ma5": 38102.3171875,
+              "macd": -794.2565914866864,
+              "macd_hist": 212.27832460527316,
               "macd_prev": -896.3529916964762,
-              "macd_signal": -1003.3004698668888,
+              "macd_signal": -1006.5349160919595,
               "macd_signal_prev": -1059.6044972432778,
               "obv": 239147300.0,
               "obv_ma20": 235016665.0,
               "obv_ma5": 240310680.0,
-              "pct_of_high_20d": 0.9244168301661493,
+              "pct_of_high_20d": 0.9195948613359936,
               "prev2_low": 37460.48046875,
               "prev_3d_low": 37208.2890625,
               "prev_5d_low": 37208.2890625,
@@ -50,23 +50,23 @@
               "prev_ma5": 38273.93359375,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": -0.054820903795668174,
+              "return_20d": -0.059751173336512586,
               "same_time_vol_ratio": null,
-              "today_return": 0.02627385980968988,
+              "today_return": 0.020920581503066638,
               "vol_ratio": 0.0,
               "volume": 0.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 37990.81953125,
-            "ma20": 38746.29296875,
-            "ma240": 40595.908382161455,
-            "ma5": 38142.86328125,
+            "ma10": 37970.546484375,
+            "ma20": 38736.1564453125,
+            "ma240": 40595.063671875,
+            "ma5": 38102.3171875,
             "name": "\u52a0\u6b0a\u6307\u6578",
             "status": "ok",
             "symbol": "^TWII",
-            "today_return": 0.02627385980968988
+            "today_return": 0.020920581503066638
           },
           {
             "error": "no OHLCV data for ^TWOII",
@@ -79,18 +79,18 @@
           "as_of": "2026-12-29",
           "benchmark": "0050.TW",
           "benchmark_name": "\u5143\u5927\u53f0\u706350",
-          "close": 91.0,
-          "drawdown_120d": -0.2188841201716738,
+          "close": 90.55000305175781,
+          "drawdown_120d": -0.22274675492053375,
           "label": "\u7a7a\u982d / \u6025\u8dcc",
-          "ma10": 89.11999969482422,
-          "ma20": 90.98500022888183,
-          "ma240": 94.21916653315226,
-          "ma5": 89.31999969482422,
-          "ma60": 98.85333315531413,
+          "ma10": 89.075,
+          "ma20": 90.96250038146972,
+          "ma240": 94.21729154586792,
+          "ma5": 89.23000030517578,
+          "ma60": 98.84583320617676,
           "market": "tw",
           "prev_ma5": 89.75,
           "reason": "0050.TW \u8ddd 120 \u65e5\u9ad8\u9ede\u56de\u64a4\u9054 12% \u4ee5\u4e0a\uff0c\u4fdd\u7559\u73fe\u91d1\u3001\u964d\u4f4e\u8ffd\u50f9\u3002",
-          "return_60d": -0.19397698166424726,
+          "return_60d": -0.19796278274626977,
           "strategy": "bear_crash",
           "thresholds": {
             "bear_downtrend_close_below_ma240": true,
@@ -66723,7 +66723,7 @@
         "eps_surprise_pct": 5.4051,
         "margins": null,
         "pb": 50.126556,
-        "pe": 33.60673,
+        "pe": 33.160133,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67658,7 +67658,7 @@
         "eps_surprise_pct": -59.0271,
         "margins": null,
         "pb": 19.581114,
-        "pe": 16.691435,
+        "pe": 16.639917,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -68333,7 +68333,7 @@
         "eps_surprise_pct": -11.2634,
         "margins": null,
         "pb": 12.043141,
-        "pe": 45.83649,
+        "pe": 49.5,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -69192,7 +69192,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 19.582712,
-        "pe": 48.04197,
+        "pe": 47.054512,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70281,7 +70281,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 14.892818,
-        "pe": 270.18054,
+        "pe": 266.47943,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70905,7 +70905,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 16.758835,
-        "pe": 13.678195,
+        "pe": 13.535383,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71730,7 +71730,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.326772,
-        "pe": 14.9221945,
+        "pe": 14.914406,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -71952,7 +71952,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.408791,
-        "pe": 15.151958,
+        "pe": 15.1678,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -72153,7 +72153,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 6.6513515,
-        "pe": 34.02304,
+        "pe": 32.813335,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73179,7 +73179,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 7.650724,
-        "pe": 39.3217,
+        "pe": 39.501526,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73380,7 +73380,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 2.3539462,
-        "pe": 13.06292,
+        "pe": 13.057443,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -74004,7 +74004,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 29.792639,
-        "pe": 43.694904,
+        "pe": 43.58174,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75051,7 +75051,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": -20.641424,
-        "pe": 40.49053,
+        "pe": 41.525562,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75252,7 +75252,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": -592.20166,
-        "pe": 22.769777,
+        "pe": 22.82395,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -77631,7 +77631,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 5.670587,
-        "pe": 21.296007,
+        "pe": 21.39654,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -77848,26 +77848,9 @@
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": -0.22,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": -0.28,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": -0.19,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": -0.27,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 12.3157,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 1.0933989,
         "pe": null,
@@ -78060,35 +78043,18 @@
     },
     "OKTA": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.9803921568627452,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 1.04,
-            "period": "2026-12-31"
-          },
-          {
-            "eps": 1.05,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.91,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.9,
-            "period": "2026-03-31"
-          }
-        ],
-        "eps_period": "2026-12-31",
-        "eps_surprise_pct": 9.152,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
-        "pb": 5.7243056,
-        "pe": 125.527176,
+        "pb": 5.7906084,
+        "pe": 103.11161,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78299,35 +78265,18 @@
     },
     "ON": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.3076923076923075,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": 0.9,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": 0.74,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": 0.64,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": 0.64,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": -0.277,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 3.5620883,
-        "pe": 40.94083,
+        "pe": 42.189026,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78538,32 +78487,15 @@
     },
     "ONDS": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.75,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": [
-          {
-            "eps": -0.1,
-            "period": "2026-09-30"
-          },
-          {
-            "eps": -0.14,
-            "period": "2026-06-30"
-          },
-          {
-            "eps": -0.07,
-            "period": "2026-03-31"
-          },
-          {
-            "eps": -0.08,
-            "period": "2025-12-31"
-          }
-        ],
-        "eps_period": "2026-09-30",
-        "eps_surprise_pct": 28.8256,
+        "eps_actuals": null,
+        "eps_period": null,
+        "eps_surprise_pct": null,
         "margins": null,
         "pb": 1.231613,
         "pe": null,
@@ -78777,8 +78709,8 @@
     },
     "ORCL": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 1.851063829787234,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
@@ -78805,7 +78737,7 @@
         "eps_surprise_pct": 5.5791,
         "margins": null,
         "pb": 4.8438334,
-        "pe": 20.08703,
+        "pe": 19.683947,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -79501,7 +79433,7 @@
         "eps_surprise_pct": 5.2128,
         "margins": null,
         "pb": 44.372456,
-        "pe": 145.6479,
+        "pe": 136.0658,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -80709,7 +80641,7 @@
         "eps_surprise_pct": 5.0098,
         "margins": null,
         "pb": 5.5714374,
-        "pe": 5.8662205,
+        "pe": 5.6074166,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81367,7 +81299,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 11.865878,
-        "pe": 671.6087,
+        "pe": 643.625,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82032,7 +81964,7 @@
         "eps_surprise_pct": 10.1423,
         "margins": null,
         "pb": 17.081194,
-        "pe": 423.98898,
+        "pe": 428.69998,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82250,7 +82182,7 @@
         "eps_surprise_pct": 0.6464,
         "margins": null,
         "pb": 66.850174,
-        "pe": 22.55541,
+        "pe": 22.540804,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82489,7 +82421,7 @@
         "eps_surprise_pct": 7.3111,
         "margins": null,
         "pb": 14.063364,
-        "pe": 38.28664,
+        "pe": 38.48631,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82945,12 +82877,29 @@
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": null,
-        "eps_period": null,
-        "eps_surprise_pct": null,
+        "eps_actuals": [
+          {
+            "eps": 0.25,
+            "period": "2026-09-30"
+          },
+          {
+            "eps": 1.17,
+            "period": "2026-06-30"
+          },
+          {
+            "eps": 0.13,
+            "period": "2026-03-31"
+          },
+          {
+            "eps": 0.14,
+            "period": "2025-12-31"
+          }
+        ],
+        "eps_period": "2026-09-30",
+        "eps_surprise_pct": -74.534,
         "margins": null,
         "pb": 4.487208,
-        "pe": 35.8,
+        "pe": 36.66265,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83161,18 +83110,35 @@
     },
     "UNH": {
       "analyst": {
-        "rating": null,
-        "rating_score": null,
+        "rating": "Buy",
+        "rating_score": 1.9090909090909092,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": null,
-        "eps_period": null,
-        "eps_surprise_pct": null,
+        "eps_actuals": [
+          {
+            "eps": 4.69,
+            "period": "2026-09-30"
+          },
+          {
+            "eps": 6.38,
+            "period": "2026-06-30"
+          },
+          {
+            "eps": 7.23,
+            "period": "2026-03-31"
+          },
+          {
+            "eps": 2.11,
+            "period": "2025-12-31"
+          }
+        ],
+        "eps_period": "2026-09-30",
+        "eps_surprise_pct": 12.1768,
         "margins": null,
         "pb": 3.24446,
-        "pe": 20.274542,
+        "pe": 20.556133,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83362,18 +83328,35 @@
     },
     "V": {
       "analyst": {
-        "rating": null,
-        "rating_score": null,
+        "rating": "Buy",
+        "rating_score": 1.8571428571428572,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": null,
-        "eps_period": null,
-        "eps_surprise_pct": null,
+        "eps_actuals": [
+          {
+            "eps": 3.48,
+            "period": "2026-09-30"
+          },
+          {
+            "eps": 3.32,
+            "period": "2026-06-30"
+          },
+          {
+            "eps": 3.31,
+            "period": "2026-03-31"
+          },
+          {
+            "eps": 3.17,
+            "period": "2025-12-31"
+          }
+        ],
+        "eps_period": "2026-09-30",
+        "eps_surprise_pct": -0.7274,
         "margins": null,
         "pb": 23.325506,
-        "pe": 35.910038,
+        "pe": 36.28896,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83563,18 +83546,35 @@
     },
     "VRT": {
       "analyst": {
-        "rating": null,
-        "rating_score": null,
+        "rating": "Buy",
+        "rating_score": 1.9473684210526316,
         "target_price_events": []
       },
       "chip": null,
       "fundamental": {
-        "eps_actuals": null,
-        "eps_period": null,
-        "eps_surprise_pct": null,
+        "eps_actuals": [
+          {
+            "eps": 2.21,
+            "period": "2026-09-30"
+          },
+          {
+            "eps": 1.52,
+            "period": "2026-06-30"
+          },
+          {
+            "eps": 1.17,
+            "period": "2026-03-31"
+          },
+          {
+            "eps": 1.36,
+            "period": "2025-12-31"
+          }
+        ],
+        "eps_period": "2026-09-30",
+        "eps_surprise_pct": 19.537,
         "margins": null,
         "pb": 13.126662,
-        "pe": 35.061684,
+        "pe": 37.666668,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83764,8 +83764,8 @@
     },
     "WDAY": {
       "analyst": {
-        "rating": null,
-        "rating_score": null,
+        "rating": "Buy",
+        "rating_score": 2.326530612244898,
         "target_price_events": []
       },
       "chip": null,
@@ -83996,8 +83996,8 @@
         "eps_period": null,
         "eps_surprise_pct": null,
         "margins": null,
-        "pb": 10.051742,
-        "pe": 45.047104,
+        "pb": 9.827682,
+        "pe": 47.4542,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
