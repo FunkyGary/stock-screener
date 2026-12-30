@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-30T02:41:51.290610+00:00",
+  "generated_at": "2026-12-30T03:30:32.313768+00:00",
   "last_run": {
     "tw": "2026-12-29T18:49:13.998274+00:00",
     "tw_eod": "2026-12-29T18:49:13.998274+00:00",
     "tw_intraday": "2026-10-21T04:19:39.406345+00:00",
-    "us": "2026-12-30T02:41:51.290610+00:00",
-    "us_eod": "2026-12-30T02:41:51.290610+00:00",
+    "us": "2026-12-30T03:30:32.313768+00:00",
+    "us_eod": "2026-12-30T03:30:32.313768+00:00",
     "us_intraday": "2026-08-31T02:38:16.095797+00:00"
   },
   "market_regime": {
-    "generated_at": "2026-12-30T02:43:32.160597+00:00",
+    "generated_at": "2026-12-30T03:32:10.958845+00:00",
     "markets": {
       "tw": {
         "indexes": [
           {
             "above_all_mas": false,
             "as_of": "2026-12-30",
-            "close": 38551.5703125,
+            "close": 38827.73046875,
             "indicators": {
               "big_bull_low": null,
-              "close": 38551.5703125,
-              "d": 63.896532745420075,
+              "close": 38827.73046875,
+              "d": 65.16821133345518,
               "d_prev": 63.23697566848341,
               "high_20d": 42043.08984375,
-              "high_5d": 38774.44140625,
-              "k": 65.2156468992934,
+              "high_5d": 38827.73046875,
+              "k": 69.03068266339871,
               "k_prev": 69.98817680266802,
-              "ma10": 38226.680859375,
-              "ma20": 38592.324609375,
-              "ma240": 40635.47951660156,
-              "ma5": 38101.5,
-              "macd": -707.1852135630324,
-              "macd_hist": 238.0523902282705,
+              "ma10": 38254.296875,
+              "ma20": 38606.1326171875,
+              "ma240": 40636.63018391927,
+              "ma5": 38156.73203125,
+              "macd": -685.1553435487876,
+              "macd_hist": 255.6762862396663,
               "macd_prev": -785.3355177687408,
-              "macd_signal": -945.237603791303,
+              "macd_signal": -940.8316297884539,
               "macd_signal_prev": -1004.7507013483705,
               "obv": 241930800.0,
               "obv_ma20": 235453535.0,
               "obv_ma5": 240731500.0,
-              "pct_of_high_20d": 0.9169537837436313,
+              "pct_of_high_20d": 0.9235222866123864,
               "prev2_low": 37208.2890625,
               "prev_3d_low": 37208.2890625,
               "prev_5d_low": 37208.2890625,
@@ -50,23 +50,23 @@
               "prev_ma5": 38124.68359375,
               "projected_vol_ratio": null,
               "projected_volume": null,
-              "return_20d": -0.07194188588758021,
+              "return_20d": -0.0652938383054752,
               "same_time_vol_ratio": null,
-              "today_return": -0.005747886640452671,
+              "today_return": 0.0013743347567971576,
               "vol_ratio": 0.0,
               "volume": 0.0,
               "volume_projection_capped": false,
               "volume_projection_reliable": false,
               "volume_projection_source": null
             },
-            "ma10": 38226.680859375,
-            "ma20": 38592.324609375,
-            "ma240": 40635.47951660156,
-            "ma5": 38101.5,
+            "ma10": 38254.296875,
+            "ma20": 38606.1326171875,
+            "ma240": 40636.63018391927,
+            "ma5": 38156.73203125,
             "name": "\u52a0\u6b0a\u6307\u6578",
             "status": "ok",
             "symbol": "^TWII",
-            "today_return": -0.005747886640452671
+            "today_return": 0.0013743347567971576
           },
           {
             "error": "no OHLCV data for ^TWOII",
@@ -79,18 +79,18 @@
           "as_of": "2026-12-30",
           "benchmark": "0050.TW",
           "benchmark_name": "\u5143\u5927\u53f0\u706350",
-          "close": 90.19999694824219,
-          "drawdown_120d": -0.22575109915671943,
+          "close": 90.94999694824219,
+          "drawdown_120d": -0.21931333091637606,
           "label": "\u7a7a\u982d / \u6025\u8dcc",
-          "ma10": 89.03999938964844,
-          "ma20": 90.94500007629395,
-          "ma240": 94.21583318710327,
-          "ma5": 89.15999908447266,
-          "ma60": 98.83999977111816,
+          "ma10": 89.11499938964843,
+          "ma20": 90.98250007629395,
+          "ma240": 94.21895818710327,
+          "ma5": 89.30999908447265,
+          "ma60": 98.85249977111816,
           "market": "tw",
           "prev_ma5": 89.75,
           "reason": "0050.TW \u8ddd 120 \u65e5\u9ad8\u9ede\u56de\u64a4\u9054 12% \u4ee5\u4e0a\uff0c\u4fdd\u7559\u73fe\u91d1\u3001\u964d\u4f4e\u8ffd\u50f9\u3002",
-          "return_60d": -0.20106292533958403,
+          "return_60d": -0.1944198784851685,
           "strategy": "bear_crash",
           "thresholds": {
             "bear_downtrend_close_below_ma240": true,
@@ -66253,7 +66253,7 @@
         "eps_surprise_pct": -4.5825,
         "margins": null,
         "pb": 1.5609996,
-        "pe": 12.191532,
+        "pe": 12.545643,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -66710,7 +66710,7 @@
         "eps_surprise_pct": 5.4051,
         "margins": null,
         "pb": 49.612293,
-        "pe": 33.26195,
+        "pe": 33.60136,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -67645,7 +67645,7 @@
         "eps_surprise_pct": -59.0271,
         "margins": null,
         "pb": 19.475786,
-        "pe": 16.601652,
+        "pe": 16.687757,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -68777,7 +68777,7 @@
         "eps_surprise_pct": 3.8045,
         "margins": null,
         "pb": 4.314046,
-        "pe": 51.387165,
+        "pe": 52.142853,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -70892,7 +70892,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 16.699944,
-        "pe": 13.630129,
+        "pe": 13.678235,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -72140,7 +72140,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 6.4927926,
-        "pe": 33.21198,
+        "pe": 33.995285,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73166,7 +73166,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 7.6705046,
-        "pe": 39.423367,
+        "pe": 39.30408,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73367,7 +73367,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 2.3522077,
-        "pe": 13.053272,
+        "pe": 13.064232,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -73991,7 +73991,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 29.88448,
-        "pe": 43.8296,
+        "pe": 43.687805,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75239,7 +75239,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": -596.9959,
-        "pe": 22.954115,
+        "pe": 22.773941,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -75440,7 +75440,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 7.5829716,
-        "pe": 187.69127,
+        "pe": 188.95946,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -76973,7 +76973,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 8.837633,
-        "pe": 18.216763,
+        "pe": 18.647928,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78707,7 +78707,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 4.743015,
-        "pe": 19.668941,
+        "pe": 20.080141,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -78929,7 +78929,7 @@
         "eps_surprise_pct": null,
         "margins": null,
         "pb": 14.506,
-        "pe": 890.7193,
+        "pe": 875.36206,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -79140,8 +79140,8 @@
     },
     "PINS": {
       "analyst": {
-        "rating": "Buy",
-        "rating_score": 2.3333333333333335,
+        "rating": null,
+        "rating_score": null,
         "target_price_events": []
       },
       "chip": null,
@@ -80325,7 +80325,7 @@
         "eps_surprise_pct": 4.6114,
         "margins": null,
         "pb": 17.887196,
-        "pe": 108.760735,
+        "pe": 107.44243,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -81211,8 +81211,8 @@
     },
     "SPCX": {
       "analyst": {
-        "rating": null,
-        "rating_score": null,
+        "rating": "Buy",
+        "rating_score": 1.9803921568627452,
         "target_price_events": []
       },
       "chip": null,
@@ -82092,7 +82092,7 @@
         "eps_surprise_pct": 0.6464,
         "margins": null,
         "pb": 65.80525,
-        "pe": 22.20285,
+        "pe": 22.553654,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -82331,7 +82331,7 @@
         "eps_surprise_pct": 7.3111,
         "margins": null,
         "pb": 13.911863,
-        "pe": 37.87419,
+        "pe": 38.271297,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
@@ -83048,7 +83048,7 @@
         "eps_surprise_pct": 12.1768,
         "margins": null,
         "pb": 3.232038,
-        "pe": 20.196918,
+        "pe": 20.277937,
         "revenues": null,
         "source": "yfinance/finnhub"
       },
